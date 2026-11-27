@@ -150,6 +150,7 @@ edges:
 - **OP-4 — the tolerance formula.** `F` and ρ are still parameterised. The band was measured; the formula was not derived. (C9, not started)
 - **The childhood dial belongs with OP-4.** Whether a network credits a child's learning time moves the reachable ceiling, and it was not written down before 2026-09-12.
 - **Who defines "essential"?** The network publishes its own list of recognised activities and their durations (A8). **Unassigned beyond that.**
+- **What a floor does to work and output at ρ = 1.0.** Author ruling 2026-11-23: simulations focus on ρ = 1.0 and try different floors. The research on unconditional money and a drafted run are in [`Problem_induced-demand-and-rho.md`](../02-research/Problem_induced-demand-and-rho.md).
 
 ---
 *Status: provisional — OP-4*
