@@ -19,7 +19,7 @@ edges:
   - {rel: related, to: op-28}
   - {rel: tested_by, to: 06-simulation/producer-side-splitting/RESULTS.md}
   - {rel: tested_by, to: 06-simulation/median-lifestyle/MEDIAN_LIFESTYLE_RESULT.md}
-  - {rel: source, to: "Foundations §3.5"}
+  - {rel: source, to: "Foundations §3.9"}
   - {rel: source, to: "Foundations §4.1"}
   - {rel: source, to: "Foundations §4.4"}
   - {rel: source, to: 02-research/Data_estimation-engine-sources.md}
@@ -49,7 +49,7 @@ The supply-chain propagation step is a solved problem in a discipline the projec
 The mature open implementation is **environmentally-extended input-output (EEIO)**:
 
 - [**USEEIO**](https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models) (US EPA) — 389 US sectors with satellite accounts for land, water, energy, minerals, air pollution, nutrients and toxics. Model paper: [Ingwersen et al., *Scientific Data* 2022](https://www.nature.com/articles/s41597-022-01293-7). Open-source code: [`useeior`](https://pmc.ncbi.nlm.nih.gov/articles/PMC9175389/).
-- [**EXIOBASE**](https://onlinelibrary.wiley.com/doi/10.1111/jiec.12715) (Stadler et al., 2018) — multi-regional, and the one mainstream dataset carrying **employment satellite accounts: hours worked by skill level**, sourced from [ILOSTAT](https://ilostat.ilo.org/), EUROSTAT and OECD.
+- [**EXIOBASE**](https://onlinelibrary.wiley.com/doi/10.1111/jiec.12715) (Stadler et al., 2018) — multi-regional, and the one mainstream dataset holding **employment satellite accounts: hours worked by skill level**, sourced from [ILOSTAT](https://ilostat.ilo.org/), EUROSTAT and OECD.
 
 **EXIOBASE's labor hours matter disproportionately to us.** Conventional LCA prices labor out as a cost; Aequitas counts it as activity ([time-as-yardstick](time-as-yardstick.md)). Almost nobody else needs embodied labor hours, so almost nobody else collects them.
 
@@ -63,7 +63,7 @@ Full source map with links: `../00-strategy/GLOSSARY.md#src-estimation-engine-da
 
 That collides directly with [cost-not-price](cost-not-price.md) and [material-flow-value](material-flow-value.md): we would be using price to compute the very quantity we claim should replace price.
 
-**[co-product-allocation](co-product-allocation.md) supplies the replacement, and it is not a different key. It is no key.** A joint process's cost is not divided among its outputs at all: every co-product carries the whole cost of the steps it passed through, against its own mass. Price allocation is therefore not merely undesirable but *wrong*, because it invents a fraction that does not exist. So:
+**[co-product-allocation](co-product-allocation.md) supplies the replacement, and it is not a different key. It is no key.** A joint process's cost is not divided among its outputs at all: every co-product has the whole cost of the steps it passed through, against its own mass. Price allocation is therefore not merely undesirable but *wrong*, because it invents a fraction that does not exist. So:
 
 - **USEEIO is unusable as a source of truth**, though still usable as data.
 - **Any price-derived sector split must be flagged `declared` basis, never `measured`.** Best available, honestly labelled — the same discipline the axioms apply to conventions, applied to imported data.
@@ -76,7 +76,7 @@ That collides directly with [cost-not-price](cost-not-price.md) and [material-fl
 
 ## What used to block this engine, and what blocks it now
 
-**Labour at product resolution no longer needs a convention.** EXIOBASE is sector-level, and going finer used to look as though it required splitting labour across a process's outputs, which no instrument can do. Under the current rule nothing is split: the farmer's 8 hours are the process's hours, and every co-product carries all 8 against its own mass, exactly as the energy does ([co-product-allocation](co-product-allocation.md)). **OP-18's co-product half dissolved on 2026-09-03.**
+**Labour at product resolution no longer needs a convention.** EXIOBASE is sector-level, and going finer used to look as though it required splitting labour across a process's outputs, which no instrument can do. Under the current rule nothing is split: the farmer's 8 hours are the process's hours, and every co-product has all 8 against its own mass, exactly as the energy does ([co-product-allocation](co-product-allocation.md)). **OP-18's co-product half dissolved on 2026-09-03.**
 
 **What blocks the engine now is data, in two places.**
 
@@ -129,7 +129,7 @@ For producers outside the system, use the finest-resolution data that exists —
 
 ## Why the two numbers must match before you subtract
 
-> **Moved here from Foundations §4.4 on 2026-08-27, when §4, §5 and §6 were consolidated. The rule and its three conditions stay in Foundations §4.4. This page carries the worked case.** It is conformance requirement **14a**.
+> **Moved here from Foundations §4.4 on 2026-08-27, when §4, §6 and §7 were consolidated. The rule and its three conditions stay in Foundations §4.4. This page has the worked case.** It is conformance requirement **14a**.
 
 **You may only subtract two numbers that measure the same thing.**
 
@@ -173,7 +173,7 @@ A region reports its wheat.
 
 > **Note what happened to the number.** The unchecked figure was 18,000 t and the checked one is 6,000 t. **Skipping this check made the unmeasured pool look three times larger than it is**, and every unmeasured producer's estimated share with it.
 
-**Where the check happens.** Both *N* and *Y* already carry the fields it needs. Extent, vintage and error bounds sit in the provenance block that every estimated record must have. **No new field was required.**
+**Where the check happens.** Both *N* and *Y* already have the fields it needs. Extent, vintage and error bounds sit in the provenance block that every estimated record must have. **No new field was required.**
 
 ## One method for `Z` that needs no headcount
 
@@ -181,7 +181,7 @@ A region reports its wheat.
 
 **Using that minimum assigns each unmeasured producer the most they plausibly could have made**, which is the conservative direction and the one that prompts them to come forward.
 
-> **This is a candidate method, not the method.** The capacity ceiling is itself a constant under Foundations §3.3a, though one bounded by physics rather than by opinion.
+> **This is a candidate method, not the method.** The capacity ceiling is itself a constant under Foundations §3.7, though one bounded by physics rather than by opinion.
 
 ---
 

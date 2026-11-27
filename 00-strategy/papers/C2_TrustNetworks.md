@@ -232,3 +232,135 @@ Three smaller items:
 Every ruling in this document was settled on **2026-08-22**, most of them in a single session, and is folded into Foundations v0.17 with entries in `Aequitas_Foundations_CHANGELOG.md`. The reasoning — including a proposal that was built, stress-tested and retracted — is in `C2_information_capture.md` and `03-journal/2026-08-22.md`.
 
 **The session began with an objection raised from outside the project**, by an AI agent on a public forum, against a claim this project had published. That is worth recording: **the trust-network design was largely settled by being argued with.**
+
+---
+
+## A network's own founding
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 4.7, on 2026-11-20. The words are unchanged.
+
+##### A network's own founding is recorded like any pre-existing thing
+
+**A network cannot be paid by an accounting that does not exist yet.** The network is created first, and **whether its founders take credit for creating it is the network's own decision.**
+
+**This is not a special case.** It is the ordinary treatment of a thing that existed before the ledger: an estimated entry, made after the fact, open to being superseded when better records appear.
+
+**A network may document its founding carefully, thinly, or not at all. All are permitted, and they differ in what they earn.** The founding record is the first thing about a network anyone can check, so it is a signal about all the rest. **Nobody has to forbid a bad founding record. It simply does not attract anyone.**
+
+**Three things bound the damage anyway.** Founding credit is capped at wall-clock hours multiplied by the number of founders, which anyone with a calendar can check. It is publicly recorded, so a later network re-computes it. **And because credit is non-transferable and consumption is gated by ratio, over-crediting founders only lets them carry more consumption, bounded like everyone else's** (§5.5).
+
+---
+
+## A special interest can control what a network does
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 2.3, on 2026-11-20. The words are unchanged.
+
+###### A special interest can control what a network does
+
+**The people who control a network decide what its fund releases and what its essential list holds. Aequitas does not prescribe who they are.** So a network can back research that some of its subscribers do not support. It can also leave out research that some of them want.
+
+A network has 1,000,000 subscribers, and ρ = 0.330. One group controls it. 400,000 subscribers each pledge 1 hour a year to its research fund. *(Illustrative digits.)*
+
+| What the network does | The result |
+|---|---|
+| It releases all 400,000 hours to research that many of the pledgers do not support | The researchers receive 400,000 h of backing, and may carry 0.330 × 400,000 = **132,000 h** more a year between them. The pledgers' budgets are spent, and nothing returns to them (§4.6) |
+| It releases nothing to the research that 300,000 subscribers want | They can pledge to those researchers by name. At 1 hour each, that is 300,000 h of backing |
+| It puts a kind of training that serves the group on its essential list | The learners and the teachers are credited, and nobody carries the hours |
+
+**Three things limit this, and each one comes from how trust networks are built.**
+
+| | |
+|---|---|
+| **Joining is voluntary** | A subscriber who does not accept what a network does can stop taking part, or can hold an account with another network (§4.1, §4.8). Nobody has to pledge to a network's fund (§4.6) |
+| **Networks are many, and no network governs another** | A seller chooses which network a sale is recorded on (§4.0). Another network re-computes a claim through its own rules, so it does not take over credit that it does not recognise (§4.2) |
+| **The rules are published** | A person can read a network's essential list before they join (§4.2), and a fund's criteria before they pledge (§4.6) |
+
+> **⚠️ Each limit works only as far as a subscriber can leave.** A person who leaves a network leaves their life history with it (§4.7). §4.8 expects networks to merge toward one, and with fewer networks there are fewer to move to. The re-computing by another network depends on OP-22 (minimum audit disclosure), which is open. **The research that a controlled network is least likely to back is the research that would raise its own subscribers' debit**, such as a replication that finds a cost constant too low (§3.3a, OP-24 (understatement drift)).
+
+---
+
+## What a network could decide: research, under pledges or on the essential list
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 2.3, on 2026-11-20. The words are unchanged.
+
+###### Example 3: research, under pledges or on the essential list
+
+**How research is supported is the network's decision too.** There are two ways. The first is a research fund, and a fund works by pledges (§4.6). The second is the essential list (below).
+
+**A network holds a research fund as a bank holds the money for a prize or a grant.** People pledge hours to the fund. The network decides when the pledged hours are released to a project, under the criteria that it published before anybody pledged. The researchers who are named receive backing. Research that only a special interest wants is done in the same way, under the pledges of the people who want it.
+
+A researcher works 1,000 hours in a year on a study of soil. *(Illustrative digits.)*
+
+| The case | Credit | Backing |
+|---|--:|--:|
+| 200 people pledge 5 hours each to the network's research fund, and the network releases the 1,000 hours to this project | **0 h** | 1,000 h |
+| 20 farmers who want the study pledge 50 hours each to the researcher by name | **0 h** | 1,000 h |
+| Nobody pledges, and the network's essential list does not hold this kind of research | **0 h** | 0 h |
+| The network's essential list holds this kind of research | **1,000 h** | — |
+
+**In plain words: under a fund, research earns the backing that people pledged for it.** A pledger's budget is spent on the day of the pledge, whether the fund releases the hours or not (§4.6).
+
+**A network can define a kind of research as essential, as it can for schooling.** It then credits the work in that field, and it needs no pledge fund for it. The researcher's 1,000 hours are credit, with no debit beside them. That is the lever of Example 2.
+
+---
+
+## What a network could decide: schooling on the essential list
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 2.3, on 2026-11-20. The words are unchanged.
+
+###### Example 2: schooling on the essential list
+
+**A network decides what work is essential** (§4.2). It can put a kind of enrichment on that list. Schooling for young children is the likely case. The student is then credited for the hours of study, the teacher is credited for the hours of teaching, and those hours add no debit to anybody.
+
+A teacher teaches a class of 25 children for a school day of 5 hours, in a network with `F` = 10 h/day. *(Illustrative digits.)*
+
+| | Schooling is on the essential list | Schooling is not on it |
+|---|--:|--:|
+| Each child's credit for the day | 10 + 5 = **15 h** | **15 h** |
+| The teacher's credit for the day | 10 + 5 = **15 h** | **15 h** |
+| Debit for the teacher's 5 hours | **0 h**, on anybody | 5 ÷ 25 = **0.2 h** for each child, on whoever asked for the schooling (§4.5) |
+
+**In plain words: with schooling on the list, the class adds 25 × 5 + 5 = 130 hours of credit for study and teaching that day, and 0 hours of debit.** What the school uses up stays with its members, as in any essential care (§4.5).
+
+> **⚠️ This is the essential list used as a lever** (§4.2). A network can argue that any kind of enrichment is essential. The learner and the teacher are then both credited, with no debit beside the credit. Two adults who each claim 7 hours a day of teaching the other, and 7 hours of study, reach the 24 hours of IC-7. At ρ = 0.330 each may carry 0.330 × 14 × 365 = **1,686 hours** more a year. The check is the evidence rule for each entry on the list, and the network writes that rule.
+
+---
+
+## What a network could decide: study, under a rule that rests on accreditation
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 2.3, on 2026-11-20. The words are unchanged.
+
+###### Example 1: study, under a rule that rests on accreditation
+
+**Accreditation** is a system that checks schools, and recognises the ones whose teaching and degrees are sound. It exists today for universities, for schools and for trades.
+
+**A network can write its rule for study on it:** a student's hours are credited when an accreditor on the network's published list recognises the school. Under that rule a person cannot open a school, invent degrees, and have its students credited. No accreditor on the list recognises that school, so the rule is not met.
+
+Four people each work 1,000 hours in a year, in a network with that rule. *(Illustrative digits.)*
+
+| The person | What shows that the work is real and wanted | Credit | Backing |
+|---|---|--:|--:|
+| A student at a school that an accreditor recognises | The accreditation, and the school's record of attendance | **1,000 h** | — |
+| A student at a school that no accreditor recognises | Nothing | **0 h** | — |
+| A mower who works for a city | The residents who consented to the city's services (§4.6) | **1,000 h** | — |
+| A mower on public verges under a pledge, with no receiver | The pledge shows that people wanted the work. Nobody received it | **0 h** | 1,000 h |
+
+**In plain words: credited work meets a rule that the network published.** For a service, the rule needs a receiver who asked. For study in this network, the rule needs an accreditor. The pledged mower's work is a service with no receiver, so the hours earn the backing and no credit (§4.6).
+
+**Which accreditors a network accepts is its published rule** (§2.6, §4.2). Where no accreditor exists, a network writes a different evidence rule for study, or it credits none.
+
+> **⚠️ Accreditation can be captured, and it has been.** In the United States the accreditor [ACICS](https://en.wikipedia.org/wiki/Accrediting_Council_for_Independent_Colleges_and_Schools) recognised Corinthian Colleges, which collapsed in 2015, and ITT Technical Institute, which closed in 2016. The Department of Education ended its recognition of ACICS in 2022. There are also [accreditation mills](https://en.wikipedia.org/wiki/Accreditation_mill), which recognise schools with no authority to do so. **A network that names an accreditor in its rule takes on that accreditor's faults.** A student's hours are credit with no debit beside them: at ρ = 0.330, 1,000 credited hours of study add 330 hours a year to what the student may carry. The defences are the three that guard the list of always-credited activities, above.
+
+---
+
+## Where the credit for self-care lands
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 4.5, on 2026-11-20. The words are unchanged.
+
+#### The floor is where self-care credit lands
+
+**§2.3 states it: self-continuance is an activity a network may recognise as work, and time spent on recognised work credits at the ordinary rate.** This section is what a network does with that.
+
+**It is verified by proof of life** (§4.2), which is the strongest evidence there is and costs almost nothing to check.
+
+**Its size is a network choice with a bound at each end, not a free dial.** Which activities count, and how many hours each takes, is set by each network (§5.5.1). **The value must be high enough that essentials stay affordable and low enough that the consumption gate still rations what is genuinely short.** Generosity here is product differentiation rather than a rule anyone imposes, **and it cannot be exported**, because a counterparty re-computes what stands behind it through its own model (§4.2).

@@ -18,9 +18,9 @@ edges:
   - {rel: open_under, to: OP-10}
   - {rel: open_under, to: OP-25}
   - {rel: source, to: "Foundations §3.2"}
-  - {rel: source, to: "Foundations §3.2a"}
-  - {rel: source, to: "Foundations §3.2b"}
-  - {rel: source, to: "Foundations §3.6"}
+  - {rel: source, to: "Foundations §3.3"}
+  - {rel: source, to: "Foundations §3.4"}
+  - {rel: source, to: "Foundations §3.10"}
   - {rel: source, to: "Foundations §4.5"}
 ---
 # Debit Taxonomy
@@ -28,7 +28,7 @@ edges:
 > **Version:** 0.2
 > **Date:** 2026-11-19
 
-> The master map of §3.2: **what kind of debit a thing carries, and how each kind behaves when the thing changes hands.** This is the engine room of the theory — most of what makes Aequitas different from money is a consequence of these distinctions. The reviewer (2026-08-09) flagged §3.2 as load-bearing but text-only; this is the visual.
+> The master map of §3.2: **what kind of debit a thing has, and how each kind behaves when the thing changes hands.** This is the engine room of the theory — most of what makes Aequitas different from money is a consequence of these distinctions. The reviewer (2026-08-09) flagged §3.2 as load-bearing but text-only; this is the visual.
 
 ![The debit taxonomy](assets/debit-taxonomy.svg)
 
@@ -40,7 +40,7 @@ edges:
 
 A debit is **not one number.** It is a bundle of physical quantities — kilograms of a substance, joules, labour-hours, cubic metres of water, land-area-years — stored separately and collapsed into a single comparable figure only when someone needs to compare two things, using the current [weighting model](retroactive-reweighting.md).
 
-> **The load-bearing rule (§3.2a): any division of a debit — across co-products, across a team, across holders — happens per-dimension, *before* collapsing.** Divide the collapsed number instead and whoever maintains the weighting model silently controls every allocation in history. Divide per dimension and the split is weighting-independent. This closed a side entrance to [OP-10](protocol-governance.md).
+> **The load-bearing rule (§3.3): any division of a debit — across co-products, across a team, across holders — happens per-dimension, *before* collapsing.** Divide the collapsed number instead and whoever maintains the weighting model silently controls every allocation in history. Divide per dimension and the split is weighting-independent. This closed a side entrance to [OP-10](protocol-governance.md).
 
 ---
 
@@ -52,15 +52,15 @@ A debit is **not one number.** It is a bundle of physical quantities — kilogra
 | **Term type** | *Current-holdings* — a snapshot of what you hold now | *Permanent-history* — locked into the record forever |
 | **Attaches to** | The **object** | The **causer** (a person, permanently) |
 | **On transfer** | See the split below | Never moves. Provenance travels; the debit doesn't |
-| **Weight** | Fixed by what was made | **Floats** with ambient stock (§3.3) — more pollution out there ⇒ every past unit re-weights up |
+| **Weight** | Fixed by what was made | **Floats** with ambient stock (§3.6) — more pollution out there ⇒ every past unit re-weights up |
 
 ### The third case the table above does not show: pollution that belongs to a thing
 
-**Two kinds of pollution are property debit and ride the object:** what a thing will give off when it is used, and what its own material gave off in becoming it (§3.2b, lines 3 and 4). The first is worked here, and the second under the components table below.
+**Two kinds of pollution are property debit and ride the object:** what a thing will give off when it is used, and what its own material gave off in becoming it (§3.4, lines 3 and 4). The first is worked here, and the second under the components table below.
 
 **A can of petrol has polluted nothing.** Nobody has caused an emission, so there is no consumption debit to attach to anybody. **But burning it will emit, and the accounting has to hold that somewhere.**
 
-> **A thing that will pollute when it is used carries that future pollution as part of its debit, in physical units, and it moves with the thing** (§3.2b).
+> **A thing that will pollute when it is used has that future pollution as part of its debit, in physical units, and it moves with the thing** (§3.4).
 
 **It is recorded at the hand-off rather than at the moment of use, because a purchase is an event the books see and a combustion mostly is not.** Sell the fuel on and it goes with the fuel. Burn it and it becomes ordinary consumption debit on the burner, permanently.
 
@@ -83,7 +83,7 @@ They are not the same quantity and they do not move together:
 |---|---|---|
 | **Embodied material** | The atoms you hold | 🟢 **Dischargeable.** Rides the object to the new holder; you are clear of it entirely. *(Effect: used goods enter cheap — the new holder has put in no time yet.)* |
 | **Creation-cost / labour** | The hours that *made* the thing | 🔴 **Permanent per holder.** Holding-time split: your share = your holding-duration ÷ the asset's whole life. Dilutes as later holders accrue time, but **never zeroes**. Clock starts at **deployment**, not purchase; transit carriers accrue **none**. (§4.5) |
-| **Pollution that belongs to the thing** | Two records. What the thing **will** give off when it is used. And what its own material **gave off** in becoming it | 🟡 **Rides the object.** It moves with the thing at every hand-off, in full, as the material does. **What the thing will give off converts on use into ordinary consumption debit, permanently, on whoever used it.** Recorded in litres or kilograms, never in hours. (§3.2b, lines 3 and 4) |
+| **Pollution that belongs to the thing** | Two records. What the thing **will** give off when it is used. And what its own material **gave off** in becoming it | 🟡 **Rides the object.** It moves with the thing at every hand-off, in full, as the material does. **What the thing will give off converts on use into ordinary consumption debit, permanently, on whoever used it.** Recorded in litres or kilograms, never in hours. (§3.4, lines 3 and 4) |
 
 **Worked, for the second record.** Firing 100 kg of limestone gives 56 kg of lime and 44 kg of CO₂. The 44 kg came out of the limestone itself, so they are part of the cement's debit and go to whoever holds what is built with it. The kiln's fuel gave off 30 kg more, and those stay with the kiln's people, because the kiln used the fuel up. *(The fuel figure is illustrative.)* [pollution-making-vs-using](pollution-making-vs-using.md) has the test that separates the two.
 
@@ -97,13 +97,13 @@ They are not the same quantity and they do not move together:
 
 **Self-work identity** → [self-work-identity](self-work-identity.md). While you hold a thing, working on it earns credit exactly equal to the property-debit it adds → **net zero** (bar materials used up). This is *why* property is a burden, not an engine: no rent, no appreciation, nothing earned by mere holding. Repair your own roof and you are credited the hours *and* the house's debit rises by the same hours — net effect on you, zero. **The identity is about hours that go into a thing.** A debit counts only what a person takes from the world or from other people (Foundations §2.2). The hours of self-care go into no thing, so the baseline is credit with no debit beside it: 10 hours of credit a day at `F` = 10, and 0 hours of debit.
 
-**Non-cascade** (§3.2b = §4.5, one rule read in two directions). **Cost attaches only to the causer and never cascades:**
-- **not onward** to a buyer — the mine keeps the pollution of the fuel and chemicals it used up, and the person wearing the ring carries none of it ([Ellerman responsibility-imputation](no-externalities.md)). Pollution that belongs to the thing is not such a flow: the gold's waste rock is part of the gold's record, and a buyer accepts it with the ring;
-- **not upstream** to the first human who ever built anything — an asset carries only the creation-cost knowable *within* Aequitas, and everything before genesis is out of scope (computational closure).
+**Non-cascade** (§3.4 = §4.5, one rule read in two directions). **Cost attaches only to the causer and never cascades:**
+- **not onward** to a buyer — the mine keeps the pollution of the fuel and chemicals it used up, and the person wearing the ring takes on none of it ([Ellerman responsibility-imputation](no-externalities.md)). Pollution that belongs to the thing is not such a flow: the gold's waste rock is part of the gold's record, and a buyer accepts it with the ring;
+- **not upstream** to the first human who ever built anything — an asset has only the creation-cost knowable *within* Aequitas, and everything before genesis is out of scope (computational closure).
 
 Either cascade breaks the books. This is the same constraint as the [Front-Loading Rule](front-loading-rule.md) below, seen from the ledger side.
 
-**End of life** → [consumption-debit](consumption-debit.md). Refuse to pass a worn-out thing on and you have *consumed* it: its property-debit becomes your permanent consumption debit, as if you had eaten it. A discarded object is itself a pollutant for as long as it sits (§3.6).
+**End of life** → [consumption-debit](consumption-debit.md). Refuse to pass a worn-out thing on and you have *consumed* it: its property-debit becomes your permanent consumption debit, as if you had eaten it. A discarded object is itself a pollutant for as long as it sits (§3.10).
 
 ---
 
@@ -112,7 +112,7 @@ Either cascade breaks the books. This is the same constraint as the [Front-Loadi
 *A named consolidation of §4.5 / §4.5 / §4.5 and objections B3 / B8 — the second thing §3.2 needs to be legible. Where the taxonomy above says how a cost **behaves**, this says **when it is paid and by whom**, for the one class of cost that would otherwise never terminate.*
 
 > ### 🔒 THE FRONT-LOADING RULE
-> **A large up-front cost with a diffuse benefit is carried when it is incurred, cushioned by the backing of the people who pledged for it. It is never amortized downstream onto whoever happens to consume the result.**
+> **A large up-front cost with a diffuse benefit stays where it is incurred, cushioned by the backing of the people who pledged for it. It is never amortized downstream onto whoever happens to consume the result.**
 
 **What it covers.** Four cases, one rule:
 
@@ -130,15 +130,15 @@ Either cascade breaks the books. This is the same constraint as the [Front-Loadi
 
 **The boundary is capital vs. consumption — not time.** A cost flows to a unit only if it is *consumed* producing that unit. Told apart by **physical fate**: does the thing survive the process? A drill bit that survives is capital (front-loaded); the oil it burned is consumption (flows to the unit). Auditable via [IC-4 fate closure](event-record.md), not the producer's say-so — which closes the *consumption-launderer* who reclassifies a used-up input as capital.
 
-**Who actually carries front-loaded capital — the waterfall (§4.5):**
+**Who actually takes on front-loaded capital — the waterfall (§4.5):**
 
-1. **Community pledges back the holders, so that they may carry it.** A [pledge](pledge-and-signal.md) does **not** draw the cost down: it is *permanent backing* of the co-op, drawn from the pledger's finite lifetime pledging-budget; their credit itself never moves. It cushions the bite (and, being permanent, can be relied on rather than re-exposed by withdrawal), and doubles as the construction authorization *and* the demand brake — a facility is built at the scale the community will pledge for.
+1. **Community pledges back the holders, so that they may take it on.** A [pledge](pledge-and-signal.md) does **not** draw the cost down: it is *permanent backing* of the co-op, drawn from the pledger's finite lifetime pledging-budget; their credit itself never moves. It cushions the bite (and, being permanent, can be relied on rather than re-exposed by withdrawal), and doubles as the construction authorization *and* the demand brake — a facility is built at the scale the community will pledge for.
 2. **The full cost is holding-time split** among the asset's holders (share = holding-duration ÷ total holder-years over its life) — pledges cushion the bite, they don't shrink the debit (nothing vanishes, [A1](material-flow-value.md)). Holding-duration is a [physical trace](physical-trace-test.md), so this is measured, not invented — and it passes the cooperative-game checklist an even split fails (**dummy:** a new hire bears ≈0, killing the entry-toll that would scare people off staffing hospitals; **symmetry;** progressive; final only at disposal).
-3. **The [basic-needs floor](debit-tolerance.md) caps how hard any residual bites** (§5.5).
+3. **The [basic-needs floor](debit-tolerance.md) caps how hard any residual bites** (§5).
 
 *A 30-year veteran among ~200 staff over a 60-year hospital holds ≈0.25% of it — not a crushing slab. A solo owner of expensive private capital holds a large share, correctly: they alone used it.*
 
-**What it dissolved.** OP-11 (training amortization), OP-5 (education), OP-21 (media reproduction) — all one malformed question (B3). And OP-23 (shared overhead) — capital accrues to the asset and its holders and **never allocates to co-products**; the barn stays on the operator, hide and beef carry only their own consumables (B8).
+**What it dissolved.** OP-11 (training amortization), OP-5 (education), OP-21 (media reproduction) — all one malformed question (B3). And OP-23 (shared overhead) — capital accrues to the asset and its holders and **never allocates to co-products**; the barn stays on the operator, hide and beef have only their own consumables (B8).
 
 **⚠️ Honest residues.**
 - **Cold start.** Pledges follow reputation, so a first-time creator attracts none — the same wall unknown creators hit with capital today, lower (attention, not money) but real.
@@ -161,5 +161,5 @@ Either cascade breaks the books. This is the same constraint as the [Front-Loadi
 - OP-25 — illicit dumping (escaping end-of-life debit by abandonment)
 
 ---
-*Status: settled (tracks Foundations v0.20 §3.2, §3.2a, §3.2b, §4.5, §4.5, §4.5)*
+*Status: settled (tracks Foundations v0.20 §3.2, §3.3, §3.4, §4.5, §4.5, §4.5)*
 *Source: highest-versioned `00-strategy/Aequitas_Foundations_v*.md`; objections B3, B8 in the current `Aequitas_Objections_v*.md`*

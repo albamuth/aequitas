@@ -1,6 +1,6 @@
 ---
 title: Integrity constraints IC-1 to IC-12
-summary: The twelve arithmetic checks a ledger must never violate, each a conformance row; nine check the log itself (mass and energy balance, origin and fate closure, one holder at a time, interval sanity, the 24-hour cap, pledges drawn from credit and no refund) and three check what any output carries (nothing negative, the union equals what went in, a coarser reading never lowers a figure).
+summary: The twelve arithmetic checks a ledger must never violate, each a conformance row; nine check the log itself (mass and energy balance, origin and fate closure, one holder at a time, interval sanity, the 24-hour cap, pledges drawn from credit and no refund) and three check what any output has (nothing negative, the union equals what went in, a coarser reading never lowers a figure).
 type: hub
 ids: []
 covers: [IC-1, IC-2, IC-3, IC-4, IC-5, IC-6, IC-7, IC-8, IC-9, IC-10, IC-11, IC-12]
@@ -51,11 +51,11 @@ edges:
 | **IC-7** | **No account claims more than 24 hours of activity in 24 hours** | 8 | [debit-tolerance](debit-tolerance.md), [disparity-ceiling](disparity-ceiling.md), [organisation-debit](organisation-debit.md) |
 | **IC-8** | A person's pledges never exceed the credit they earned in their life, one hour for one hour. Backing received never enlarges the budget | 9 | [pledge-and-signal](pledge-and-signal.md) |
 | **IC-9** | A pledge budget is spent when the pledge is made and is never returned; an unfulfilled pledge lapses | 9 | [pledge-and-signal](pledge-and-signal.md) |
-| **IC-10** | No quantity a product carries is negative. A negative result is a measurement error or a badly drawn boundary | 10b | [co-product-allocation](co-product-allocation.md) |
-| **IC-11** | The union of what every output carries is exactly what went into the process. Their naive total is never reported | 10c | [co-product-allocation](co-product-allocation.md) |
-| **IC-12** | Reading a process more coarsely never lowers what any output carries, and the parts of a finer reading reconcile against the coarser figure | 10d | [co-product-allocation](co-product-allocation.md) |
+| **IC-10** | No quantity a product has is negative. A negative result is a measurement error or a badly drawn boundary | 10b | [co-product-allocation](co-product-allocation.md) |
+| **IC-11** | The union of what every output has is exactly what went into the process. Their naive total is never reported | 10c | [co-product-allocation](co-product-allocation.md) |
+| **IC-12** | Reading a process more coarsely never lowers what any output has, and the parts of a finer reading reconcile against the coarser figure | 10d | [co-product-allocation](co-product-allocation.md) |
 
-**IC-1 to IC-9 check the log. IC-10 to IC-12 check what an output carries.** A ledger walk that unions parcels rather than summing them (row 10e) is what makes IC-11 hold.
+**IC-1 to IC-9 check the log. IC-10 to IC-12 check what an output has.** A ledger walk that unions parcels rather than summing them (row 10e) is what makes IC-11 hold.
 
 **Two more were proposed, tested and rejected on 2026-08-22.** *IC-13 (genesis admissibility)* refused the ordinary case of somebody joining. *IC-14 (citation closure)* demanded a citation rather than a true one. Both checked a self-asserted field against a constant, where every surviving constraint checks one recorded quantity against another.
 
@@ -71,7 +71,7 @@ edges:
 
 **IC-11 against a joint process.** A process consumes 100 MJ and yields 100 kg of A and 300 kg of B.
 
-| | What it carries |
+| | What it has |
 |---|--:|
 | Co-product A | 100 MJ |
 | Co-product B | 100 MJ |
@@ -82,7 +82,7 @@ edges:
 
 ## What a check costs
 
-A billion-event log re-checks all nine log constraints in about **100 seconds** on one ordinary machine, in 11.4 MB of memory, flat in the length of the log. IC-5 is a sort and about a fifth of that pass (Foundations §3.4a).
+A billion-event log re-checks all nine log constraints in about **100 seconds** on one ordinary machine, in 11.4 MB of memory, flat in the length of the log. IC-5 is a sort and about a fifth of that pass (Foundations §3.8).
 
 ## Depends on
 

@@ -89,6 +89,9 @@ Most are closed. The status line at the top of each file says which.
 | `C2_TrustNetworks.md` | Every settled ruling about trust networks, gathered in one place. They were decided across a dozen scattered sections. |
 | `Onboarding_the_wealthy.md` | What happens when a very rich person joins? 🟡 Ruled, not yet tested. |
 | `Shelf_life_and_custody.md` | When does holding a thing stop being your responsibility? 🟡 Two parts confirmed, one new. |
+| `Measurements.md` | **What the simulations found.** The reports that were in the body of Foundations until version 0.81: deployable hours, the rationing band by method and by pledge density, the clearing tolerance, the shares over the lock line. Foundations keeps one sentence and a footnote for each. |
+| `Joint_Production.md` | **The worked detail of joint production**, moved out of Foundations at version 1.0: the withdrawn rule, the cost of a re-weighting pass, the tests of a false step-passage claim. |
+| `Pledges.md` | The fourteen author rulings on pledges of 2026-09-18, in the words of that day. Foundations §2.4 and §4.6 state the current rule. |
 | `C2_information_capture.md` | Whoever tallies, holds. Does the network become the thing this project exists to dissolve? **Read §11 first** — sections 1–10 are kept unedited because the mistake in them is instructive. |
 
 ---

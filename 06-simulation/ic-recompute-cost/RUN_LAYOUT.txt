@@ -1,0 +1,45 @@
+machine: AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD · Windows 10 · Python 3.14.3 · numpy 2.5.1
+events 20,000,000 · reps 5 · seed 41 · accounts 1,000,000 · memory only
+    physical      k=1  rep 0: check   6.17s  reweight   0.27s  ratio 0.044
+    physical      k=1  rep 1: check   6.14s  reweight   0.27s  ratio 0.044
+    physical      k=1  rep 2: check   6.10s  reweight   0.28s  ratio 0.045
+    physical      k=1  rep 3: check   6.83s  reweight   0.28s  ratio 0.040
+    physical      k=1  rep 4: check  10.10s  reweight   0.29s  ratio 0.029
+    physical      k=3  rep 0: check  10.25s  reweight   0.81s  ratio 0.079
+    physical      k=3  rep 1: check   7.85s  reweight   0.79s  ratio 0.101
+    physical      k=3  rep 2: check   6.88s  reweight   0.77s  ratio 0.112
+    physical      k=3  rep 3: check   7.25s  reweight   0.82s  ratio 0.113
+    physical      k=3  rep 4: check   7.48s  reweight   0.85s  ratio 0.113
+    physical      k=10 rep 0: check   7.46s  reweight   2.75s  ratio 0.369
+    physical      k=10 rep 1: check   7.55s  reweight   2.64s  ratio 0.350
+    physical      k=10 rep 2: check   8.14s  reweight   3.09s  ratio 0.380
+    physical      k=10 rep 3: check   8.08s  reweight   3.19s  ratio 0.395
+    physical      k=10 rep 4: check   7.70s  reweight   3.07s  ratio 0.398
+    computational k=1  rep 0: check   7.66s  reweight   0.45s  ratio 0.059
+    computational k=1  rep 1: check   7.87s  reweight   0.46s  ratio 0.058
+    computational k=1  rep 2: check   7.84s  reweight   0.47s  ratio 0.060
+    computational k=1  rep 3: check   7.42s  reweight   0.47s  ratio 0.063
+    computational k=1  rep 4: check   7.58s  reweight   0.45s  ratio 0.060
+    computational k=3  rep 0: check   7.40s  reweight   1.06s  ratio 0.143
+    computational k=3  rep 1: check   7.36s  reweight   1.04s  ratio 0.142
+    computational k=3  rep 2: check   7.15s  reweight   1.09s  ratio 0.153
+    computational k=3  rep 3: check   7.19s  reweight   1.11s  ratio 0.154
+    computational k=3  rep 4: check   6.63s  reweight   1.03s  ratio 0.156
+    computational k=10 rep 0: check   6.64s  reweight   3.00s  ratio 0.451
+    computational k=10 rep 1: check   6.73s  reweight   2.99s  ratio 0.444
+    computational k=10 rep 2: check   6.80s  reweight   3.02s  ratio 0.445
+    computational k=10 rep 3: check   6.63s  reweight   3.02s  ratio 0.455
+    computational k=10 rep 4: check   6.68s  reweight   3.01s  ratio 0.450
+
+SUMMARY (medians; spread = max-min over reps)
+arm            k  B/event   check s  (spread)     rw s  (spread)  ratio  check M/s   rw M/s
+physical       1       34      6.17      3.99     0.28      0.02  0.045       3.24    72.51
+physical       3       34      7.48      3.38     0.81      0.08  0.108       2.67    24.70
+physical      10       62      7.70      0.68     3.07      0.55  0.398       2.60     6.52
+computational  1       62      7.66      0.45     0.46      0.02  0.060       2.61    43.60
+computational  3       62      7.19      0.77     1.06      0.07  0.147       2.78    18.88
+computational 10       62      6.68      0.16     3.01      0.03  0.450       2.99     6.65
+
+DOES THE RECORD-CHECK DENOMINATOR MOVE WITH k BEYOND REPEAT SPREAD?
+  physical      medians across k 6.17/7.48/7.70 s; move 1.53 s vs widest repeat spread 3.99 s -> within spread  (24.8% of fastest)
+  computational medians across k 7.66/7.19/6.68 s; move 0.98 s vs widest repeat spread 0.77 s -> MOVES  (14.7% of fastest)

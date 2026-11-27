@@ -4,7 +4,7 @@
 > **Version:** 0.5
 > **Date:** 2026-11-07
 > **Status:** Author ruling, 2026-08-23.
-> **Companions:** `Aequitas_Foundations.md` §2.6/§6 (scope, where the rest of the project lives), `Aequitas_Strategy.md` §2, `06-simulation/scenario-suite/scenario_suite_METHOD.md`.
+> **Companions:** `Aequitas_Foundations.md` §2.9/§7 (scope, where the rest of the project lives), `Aequitas_Strategy.md` §2, `06-simulation/scenario-suite/scenario_suite_METHOD.md`.
 
 ---
 
@@ -14,7 +14,7 @@
 >
 > **The code to build is a simulator of an economy — not a trust-network database, and not a set of one-off scripts.** It must be able to test any starting condition anyone thinks of, including thousands nobody has thought of yet.
 
-**A simulator is in scope for the same reason a schema is not.** Apply §2.6's dial test — *if a principle survives at both ends of a dial, the dial is not part of the principle*. A simulation is not a dial. **It is the instrument that tells you whether a principle survives one.**
+**A simulator is in scope for the same reason a schema is not.** Apply §2.9's dial test — *if a principle survives at both ends of a dial, the dial is not part of the principle*. A simulation is not a dial. **It is the instrument that tells you whether a principle survives one.**
 
 **The eight scenarios the author named are examples, not a backlog.** They are useful as a *coverage test on the engine's design*: if the engine can express all eight without special-casing any of them, it can probably express the ones nobody has named. **If it needs an exception for one, the design is wrong** — the same universality test applied to a mechanism (§2 of Foundations).
 
@@ -31,19 +31,19 @@ These are the system. They are the same in every scenario, and a scenario that n
 - Credit accrues as **time spent**, never rate-scaled (A2). Self-care floor plus productive hours, capped at 24 h/day (IC-7).
 - **Credit never transfers** (A3). Only debit moves, and only with the thing it attaches to.
 - Standing is **derived from an append-only event log**, never stored (A6).
-- **Debit is a vector** — mass, energy, labour-hours, land-area-years, water — collapsed only on demand, and **divided per dimension before collapsing** (§3.2a).
-- **Property debit** splits into dischargeable material and holding-time-permanent creation cost (§3.2, §4.5). **Consumption and pollution debit is permanent and stays on the causer** (§3.2b).
-- The gate `D ≤ ρ·(C + P)` is a **ratio re-checked at each event**, evaluated at transaction time (§3.3, §5.5).
+- **Debit is a vector** — mass, energy, labour-hours, land-area-years, water — collapsed only on demand, and **divided per dimension before collapsing** (§3.3).
+- **Property debit** splits into dischargeable material and holding-time-permanent creation cost (§3.2, §4.5). **Consumption and pollution debit is permanent and stays on the causer** (§3.4).
+- The gate `D ≤ ρ·(C + P)` is a **ratio re-checked at each event**, evaluated at transaction time (§3.6, §5).
 - **Pledges** are permanent, drawn 1:1 from lifetime earned credit (IC-8), with surplus committing to whoever the criteria name (§4.6). *(Until 2026-09-18 the surplus became a non-spendable contingent reserve; that reserve is withdrawn.)*
-- **Pollution weight floats with the ambient stock** above the natural-remediation baseline (§3.3).
-- **Retroactive re-weighting**: improve a constant, and every affected record recomputes (§3.3).
+- **Pollution weight floats with the ambient stock** above the natural-remediation baseline (§3.6).
+- **Retroactive re-weighting**: improve a constant, and every affected record recomputes (§3.6).
 - **Coverage** is estimated over the unmeasured residual, `(N − Y) / Z`, never over the whole population (§4.4), and the leftover is charged to no account (§4.4).
 
 ### 1b. The dials — set per scenario, and per network within a scenario
 
 | Dial | Range that matters | Where it comes from |
 |---|---|---|
-| **ρ** — the consumption gate multiplier | ~0.5 to ~3 | §3.5, A8 |
+| **ρ** — the consumption gate multiplier | ~0.5 to ~3 | §3.9, A8 |
 | **`F`** — the self-care floor, in hours/day | 2 to 14 | §4.5 |
 | **Verification cost** per unit checked | 0 to >0.4 of a median unit's debit | §4.7 (b) |
 | **Privacy practice** | full transparency ↔ pseudo-privacy | §4.7 |
@@ -107,7 +107,7 @@ The decomposition that does work:
 
 ## 3. The invariant set is the conformance list
 
-[`Aequitas_Conformance.md`](../00-strategy/Aequitas_Conformance.md) carries **16 requirements that must hold for an implementation to be Aequitas.** They were written for an implementer. **They are also exactly what the kernel should assert, every period, in every scenario.**
+[`Aequitas_Conformance.md`](../00-strategy/Aequitas_Conformance.md) has **16 requirements that must hold for an implementation to be Aequitas.** They were written for an implementer. **They are also exactly what the kernel should assert, every period, in every scenario.**
 
 **So `arithmetic_audits.py` is not a side artifact. It is the engine's test harness**, and IC-1 … IC-12 become continuous assertions rather than a one-off audit.
 
@@ -123,7 +123,7 @@ The decomposition that does work:
 
 The two, both already computed and both cheap to check:
 
-1. **The disparity ceiling.** At `F = 10 h`, equal age, the ratio between the highest and lowest **lifetime pledge budget per day lived** must come out at **2.40×**, and it must stay 2.40× across every ρ from 1 to 3. *(From `disparity_ceiling_sim.py`, N = 200,000.)* **⚠️ Restated 2026-09-18: this is not a check on consumption.** Consumption is gated by `D ≤ ρ·(C + P)` and committed backing has no per-account limit (Foundations §5.5.5).
+1. **The disparity ceiling.** At `F = 10 h`, equal age, the ratio between the highest and lowest **lifetime pledge budget per day lived** must come out at **2.40×**, and it must stay 2.40× across every ρ from 1 to 3. *(From `disparity_ceiling_sim.py`, N = 200,000.)* **⚠️ Restated 2026-09-18: this is not a check on consumption.** Consumption is gated by `D ≤ ρ·(C + P)` and committed backing has no per-account limit (Foundations §5.5).
 2. **The clearing rate.** Under the US production method, with each person's demand tied to the 1,380 h/yr anchor, the market-clearing ρ must land at **0.33** at `F` = 10 (0.92 at `F` = 2, 0.25 at `F` = 14), and the stable band's upper edge must read the same **0.330** at `F` = 10. *(From `rho_sweep_anchor.py` and `stable_band_kappa.py`. The two share one formula, so their agreement checks the code and not the economy.)* The figures `rho_sweep.py` printed before the anchor tie were 3.65× too high and are withdrawn.
 
 **If the new kernel cannot re-derive those numbers, it is wrong, and no result it produces afterwards is worth reading.** They cost nothing to check and they are unforgiving.
@@ -138,7 +138,7 @@ The two, both already computed and both cheap to check:
 
 | Step | What | Done when |
 |---|---|---|
-| **1** | **The kernel**, with a toy economy and one period. Agents, event log, debit vector, credit accrual, the gate, the §5.5 assertions. | It reproduces **2.40× at a 10-hour floor** on **pledge budgets per day lived**, and **ρ\* = 0.33 at `F` = 10** with demand tied to the 1,380 h/yr anchor (`../06-simulation/disparity-ceiling/RHO_SWEEP_ANCHOR_RESULTS.md`), and the floor sweep tracks `24/F`. **⚠️ `06-simulation/statera/` was retired on 2026-09-18** — it encoded the withdrawn pledge rule. A successor kernel is unbuilt. |
+| **1** | **The kernel**, with a toy economy and one period. Agents, event log, debit vector, credit accrual, the gate, the §5 assertions. | It reproduces **2.40× at a 10-hour floor** on **pledge budgets per day lived**, and **ρ\* = 0.33 at `F` = 10** with demand tied to the 1,380 h/yr anchor (`../06-simulation/disparity-ceiling/RHO_SWEEP_ANCHOR_RESULTS.md`), and the floor sweep tracks `24/F`. **⚠️ `06-simulation/statera/` was retired on 2026-09-18** — it encoded the withdrawn pledge rule. A successor kernel is unbuilt. |
 | **2** | **Periods.** Everything re-evaluated per period, credit accruing, stocks drawing down, the gate re-checked. | A ten-period run holds the invariants and the bound stays at `24/F` for whatever floor the scenario set. |
 | **3** | **The scenario config layer.** Dials, shocks-at-period-*t*, and a recorder. | Any of the author's eight is expressible as a config file **with no new code**. |
 | **4** | **The outside world plug.** Money economy, gift economy, second network with different dials, and a boundary agents cross. | Adoption and floor-shopping are both runnable. |
@@ -154,7 +154,7 @@ To show what "a scenario is a config" means concretely.
 
 **Adoption in one locality.** Population 50,000 · outside world = money economy · boundary open · join policy = compare estimated position under §4.4 against staying out · 240 periods · record participation rate over time. **The joining incentive is already computed and is the thing under test:** a person onboarding at forty arrives with roughly **146,000 hours** of estimated credit against roughly **55,000 hours** of estimated consumption. **Does that pull enough people, fast enough, to reach a working density?** *Validation targets exist and are unforgiving: WIR has run since 1934 with ~60,000 businesses, Sardex reached 4,000+, and Ithaca HOURS died when its founder left. A model that cannot produce all three outcomes from different settings is wrong.*
 
-**A pollutant discovered late.** Toy or MRIO economy · at period 120, add a pollutant with an ambient stock that has been accumulating unmeasured since period 0 · let §3.3 re-weight every affected record backwards · record how far ledgers move and whether the transaction-time rule holds. **Doubles as the first real test of component C4.**
+**A pollutant discovered late.** Toy or MRIO economy · at period 120, add a pollutant with an ambient stock that has been accumulating unmeasured since period 0 · let §3.6 re-weight every affected record backwards · record how far ledgers move and whether the transaction-time rule holds. **Doubles as the first real test of component C4.**
 
 **Floors that differ.** Two networks, `F = 10 h` and `F = 4 h` · both trading · counterparty re-computation on (§4.2) · record whether agents migrate to the low-floor network and whether the ceiling leaks past `24/F`. **This is OP-14 floor-shopping, and Foundations §4.8 condition 1 currently asserts the answer with no evidence behind it.**
 
@@ -172,6 +172,6 @@ That last one is the most valuable request available, and it is free to answer. 
 
 ## 8. Still not in scope
 
-- **A trust-network database.** Not ours (§2.6).
-- **A production implementation.** The simulator is an instrument for testing a theory. **It is not a first version of the system**, and the moment it starts being treated as one, §2.6 has been breached again.
+- **A trust-network database.** Not ours (§2.9).
+- **A production implementation.** The simulator is an instrument for testing a theory. **It is not a first version of the system**, and the moment it starts being treated as one, §2.9 has been breached again.
 - **Any scenario whose result turns on a design choice rather than a principle.** Apply the dial test before adding it.

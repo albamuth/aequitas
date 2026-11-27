@@ -7,7 +7,7 @@ status: settled
 edges:
   - {rel: source, to: 02-research/DeLanda_markets-antimarkets.md}
   - {rel: source, to: "Foundations §4.6"}
-  - {rel: source, to: "Overview §6"}
+  - {rel: source, to: "Overview §4"}
 ---
 # Markets vs Antimarkets
 

@@ -17,10 +17,10 @@ edges:
   - {rel: tested_by, to: 06-simulation/method-spread/RESULTS.md}
   - {rel: source, to: "Foundations §1"}
   - {rel: source, to: "Foundations §2.2"}
-  - {rel: source, to: "Foundations §2.4"}
+  - {rel: source, to: "Foundations §2.6"}
   - {rel: source, to: "Foundations §3.2"}
   - {rel: source, to: "Foundations §4.5"}
-  - {rel: source, to: "Foundations §5.1"}
+  - {rel: source, to: "Foundations §6.1"}
 ---
 # Cost, Not Price
 
@@ -60,11 +60,11 @@ Competition does not disappear — it moves. Producers compete on **quality**, *
 
 The axiom read *"the **price** of anything is its true, current-best-estimate material cost"* until v0.21, when an outside economist review put that sentence against the capital rule and found a contradiction. **Three defects:**
 
-1. **It said "price."** Nothing in Aequitas has a price. Things carry a **debit-cost**, and it moves.
+1. **It said "price."** Nothing in Aequitas has a price. Things have a **debit-cost**, and it moves.
 2. **It never said what counts as a cost *of the thing*** — so the capital boundary, which lived elsewhere, read as contradicting the axiom.
 3. **"True" reads as final**, which fights retroactive re-weighting and [derived-ledger](derived-ledger.md).
 
-**The ruling was not the error; the axiom's wording was.** Nothing about how capital is carried changed. Register entry: Objections **B8**.
+**The ruling was not the error; the axiom's wording was.** Nothing about how capital is held changed. Register entry: Objections **B8**.
 
 ## Who games this
 
@@ -102,4 +102,4 @@ The axiom read *"the **price** of anything is its true, current-best-estimate ma
 ---
 *Status: settled — wording repaired v0.21*
 *Supersedes `99-archive/price-equals-cost.md`*
-*Source: `00-strategy/Aequitas_Foundations.md` A5, §4.5, §5.1 · `99-archive/A5_repair_PLAN_v0.1.md`*
+*Source: `00-strategy/Aequitas_Foundations.md` A5, §4.5, §6.1 · `99-archive/A5_repair_PLAN_v0.1.md`*

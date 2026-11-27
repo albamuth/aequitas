@@ -22,7 +22,7 @@ edges:
   - {rel: open_under, to: OP-10}
   - {rel: source, to: "Foundations §2.3"}
   - {rel: source, to: "Foundations §4.2"}
-  - {rel: source, to: "Overview §6"}
+  - {rel: source, to: "Overview §4"}
 ---
 # The published evidence rule
 
@@ -72,7 +72,7 @@ edges:
 
 **Worked, at a floor of `F` = 10 hours a day and a debit tolerance of ρ = 0.330.** Two adults each claim 14 hours a day of care for the other. That is 14 × 365 = 5,110 hours a year on top of 3,650 hours of floor credit.
 
-| | Credit a year | New debit a year | Change in what each may carry |
+| | Credit a year | New debit a year | Change in what each may take on |
 |---|--:|--:|--:|
 | Honest, floor only | 3,650 h | — | — |
 | The pair, with the 14 hours on the essential list | 8,760 h | 0 h | 0.330 × 5,110 = **+1,686 h** |
@@ -116,3 +116,33 @@ edges:
 ---
 *Status: settled*
 *Source: `00-strategy/Aequitas_Foundations.md` §2.3 (the gate is the boundary), §4.2; `Aequitas_Conformance.md` rows 4a, 4b, 12c, 16d*
+
+---
+
+## What passing the three-category test does not license
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 2.3, on 2026-11-20. The words are unchanged.
+
+##### What passing the gate does not license
+
+**Passing the gate is not the same as being credited, and the gate was never the thing deciding the floor.**
+
+| The screen | What it does |
+|---|---|
+| **The gate** (the three categories above) | Says what a network **may** recognise. It is a wall, not a list |
+| **The published evidence rule** (§4.2) | **A network credits no kind of work for which it has published no rule.** This is what actually decides |
+| **The floor's own list** (§5.1) | Named activities with named durations, not a tally of a person's day |
+| **IC-7** | **No account may claim more than 24 hours of activity in 24 hours** |
+
+###### An example, with the numbers
+
+**A network with `F` = 10 h/day**, counting 8 hours of sleep, 1 of eating, 0.5 of washing and 0.5 of other upkeep.
+
+| | Hours recorded that day |
+|---|--:|
+| Someone who sleeps 8, eats 1, washes 1, and works 8 | 10 + 8 = **18** |
+| Someone who claims all 24 hours as self-continuance | **24**, capped by IC-7 — and credited only for the activities the network published a rule for |
+
+**In plain words: naming *oneself* in the service row moved neither figure.** The day was already 24 hours long, and the floor was already a published list.
+
+**This is where the basic-needs floor comes from, and it is not a grant.** Credit for no time worked would be exactly the abstract, issued quantity A1 forbids, so a floor could never have been written as an allowance. **Every living human spends time on these activities, and the network counts that time at a published duration for each one.** The duration is a declared convention (§2.8), not a tally of one person's day: in a network that counts 8 hours of sleep, a person who sleeps 6 is credited 8. How many hours a network counts, and the evidence behind that number, is §5.1. What the floor then does to an economy is §5.

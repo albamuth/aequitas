@@ -19,7 +19,7 @@ edges:
   - {rel: constrained_by, to: "Conformance row 7"}
   - {rel: supersedes, to: 99-archive/Aequitas_EventLog_v0.10.md}
   - {rel: source, to: "Foundations §3.1"}
-  - {rel: source, to: "Foundations §3.4a"}
+  - {rel: source, to: "Foundations §3.8"}
 ---
 # Event Record
 
@@ -74,7 +74,7 @@ Balance is checked *within* a resolution level — an item cannot be balanced ag
 
 ## Three axes of detail, not one
 
-Every quantity carries all three, mandatory. They are orthogonal, and collapsing them is the fastest way to make the log dishonest.
+Every quantity has all three, mandatory. They are orthogonal, and collapsing them is the fastest way to make the log dishonest.
 
 | Axis | Question | Values |
 |---|---|---|
@@ -90,7 +90,7 @@ Records improve by **supersession**, never edit — and only ever toward stronge
 
 ## Joint outputs need no field, because nothing is divided
 
-An event may have several outputs — milling yields flour *and* bran — and the schema **records them faithfully without dividing the debit among them.** There is nothing to divide: every output carries the whole cost of the steps it passed through, against its own mass ([co-product-allocation](co-product-allocation.md)). What the record has to carry is **passage**, whether a product went through a step, which is a binary fact off the flow sheet and never a share.
+An event may have several outputs — milling yields flour *and* bran — and the schema **records them faithfully without dividing the debit among them.** There is nothing to divide: every output has the whole cost of the steps it passed through, against its own mass ([co-product-allocation](co-product-allocation.md)). What the record has to have is **passage**, whether a product went through a step, which is a binary fact off the flow sheet and never a share.
 
 **There is no field for an allocation fraction, and that is a guarantee rather than an omission.** Someone wanting to assert a self-serving split has nowhere to put it. What is left to misstate is a passage, and a false passage is a false record, caught by the closure checks (conformance rows 7 and 10h) rather than by an allocation rule.
 
@@ -100,11 +100,11 @@ An event may have several outputs — milling yields flour *and* bran — and th
 
 **IC-1…IC-9 check the log** and are pure arithmetic — mass and energy balance, origin and fate closure, custody continuity, interval sanity, the 24-hours-per-24-hours cap, and pledges drawn from credit. No trust model, no authority, no inspection.
 
-**IC-10…IC-12 check what an output carries:**
+**IC-10…IC-12 check what an output has:**
 
-- **IC-10** — no quantity a product carries is negative. A negative result is a measurement error or a badly drawn boundary.
-- **IC-11** — the union of what every output carries equals what went into the process. Their naive total is never reported.
-- **IC-12** — reading a process more coarsely never lowers what any output carries. **The defence against boundary gerrymandering**, and a finer reading can only lower a figure by being truer.
+- **IC-10** — no quantity a product has is negative. A negative result is a measurement error or a badly drawn boundary.
+- **IC-11** — the union of what every output has equals what went into the process. Their naive total is never reported.
+- **IC-12** — reading a process more coarsely never lowers what any output has. **The defence against boundary gerrymandering**, and a finer reading can only lower a figure by being truer.
 
 The full table, one row each with its conformance row: [integrity-constraints](integrity-constraints.md).
 

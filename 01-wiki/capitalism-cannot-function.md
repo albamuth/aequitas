@@ -12,8 +12,8 @@ edges:
   - {rel: implies, to: no-taxation}
   - {rel: implies, to: regulator-inversion}
   - {rel: open_under, to: P4}
-  - {rel: source, to: "Foundations §5.1"}
-  - {rel: source, to: "Overview §3"}
+  - {rel: source, to: "Foundations §6.1"}
+  - {rel: source, to: "Overview §1"}
 ---
 # Capitalism Cannot Function
 
@@ -64,4 +64,4 @@ It converts the project's biggest political liability into an asset. "Anti-capit
 
 ---
 *Status: settled*
-*Source: `00-strategy/Aequitas_Foundations.md` §5.1*
+*Source: `00-strategy/Aequitas_Foundations.md` §6.1*

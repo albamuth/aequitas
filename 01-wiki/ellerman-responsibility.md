@@ -11,8 +11,8 @@ edges:
   - {rel: implies, to: capitalism-cannot-function}
   - {rel: implies, to: organisation-debit}
   - {rel: source, to: "Foundations §2.2"}
-  - {rel: source, to: "Foundations §3.2b"}
-  - {rel: source, to: "Foundations §5.1"}
+  - {rel: source, to: "Foundations §3.4"}
+  - {rel: source, to: "Foundations §6.1"}
   - {rel: source, to: "Objections B6"}
   - {rel: source, to: 02-research/Ellerman_labor-theory-of-property.md}
 ---
@@ -59,7 +59,7 @@ edges:
 
 **In plain words: the pollution of what the mine used up stays on the people whose hands were on the process. The gold and its waste rock travel with the ring. The owner of the drill is credited nothing for owning it** ([pollution-making-vs-using](pollution-making-vs-using.md)).
 
-**The buyer did not cause the mining, and the waste rock is not theirs on that ground.** It is theirs because it is part of what the gold is made from, and the buyer accepted the gold (Foundations §3.2b, line 4). **The cost of what a person used up never flows to somebody who did not use it up**, neither onward to a buyer nor back to the first human who ever built anything ([front-loading-rule](front-loading-rule.md)).
+**The buyer did not cause the mining, and the waste rock is not theirs on that ground.** It is theirs because it is part of what the gold is made from, and the buyer accepted the gold (Foundations §3.4, line 4). **The cost of what a person used up never flows to somebody who did not use it up**, neither onward to a buyer nor back to the first human who ever built anything ([front-loading-rule](front-loading-rule.md)).
 
 ## Also banked from the same adoption
 
@@ -72,4 +72,4 @@ edges:
 
 ---
 *Status: settled (adopted)*
-*Source: `00-strategy/Aequitas_Objections.md` B6; `00-strategy/Aequitas_Foundations.md` §2.2 (who a flow is attributed to, and why), §3.2b, §5.1; `02-research/Ellerman_labor-theory-of-property.md`*
+*Source: `00-strategy/Aequitas_Objections.md` B6; `00-strategy/Aequitas_Foundations.md` §2.2 (who a flow is attributed to, and why), §3.4, §6.1; `02-research/Ellerman_labor-theory-of-property.md`*

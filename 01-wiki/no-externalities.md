@@ -15,7 +15,7 @@ edges:
   - {rel: tested_by, to: 06-simulation/residual-attribution/RESULTS.md}
   - {rel: source, to: "Foundations §1"}
   - {rel: source, to: "Foundations §2.2"}
-  - {rel: source, to: "Foundations §3.3"}
+  - {rel: source, to: "Foundations §3.6"}
   - {rel: source, to: "Foundations §4.4"}
 ---
 # No Externalities
@@ -82,4 +82,4 @@ Note the honest limitation: **A4 is a claim about the model, not about measureme
 
 ---
 *Status: settled (axiom) / provisional (the "measurement lag" framing above)*
-*Source: `00-strategy/Aequitas_Foundations.md` A4, §5.2*
+*Source: `00-strategy/Aequitas_Foundations.md` A4, §6.2*

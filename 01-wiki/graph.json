@@ -14,15 +14,15 @@
   "related": "a body link, untyped"
  },
  "counts": {
-  "nodes": 301,
-  "edges": 1186
+  "nodes": 300,
+  "edges": 1188
  },
  "nodes": [
   {
    "id": "answered-1",
    "type": "answered-question",
    "title": "How is one process's cost divided among several outputs?",
-   "summary": "It is not divided. Every co-product carries the whole process cost against its own output mass. No basis, no routing model, no boundary to choose",
+   "summary": "It is not divided. Every co-product has the whole process cost against its own output mass. No basis, no routing model, no boundary to choose",
    "source": "00-strategy/Aequitas_Question_Index.md#2-answered",
    "in": 0,
    "out": 3
@@ -94,7 +94,7 @@
    "id": "answered-17",
    "type": "answered-question",
    "title": "Does re-weighting make past purchases retroactively illegal?",
-   "summary": "No. `D ≤ ρ·(C + P)` is evaluated at the moment of the transaction. A revision changes what a person may carry in future and never invalidates a completed act",
+   "summary": "No. `D ≤ ρ·(C + P)` is evaluated at the moment of the transaction. A revision changes what a person may take on in future and never invalidates a completed act",
    "source": "00-strategy/Aequitas_Question_Index.md#2-answered",
    "in": 0,
    "out": 1
@@ -120,7 +120,7 @@
   {
    "id": "answered-2",
    "type": "answered-question",
-   "title": "Then do the books inflate, if two products both carry 100 MJ?",
+   "title": "Then do the books inflate, if two products both have 100 MJ?",
    "summary": "No. A3: a debit is a unique record of one specific event — a pointer at an identified parcel, not an amount. Both point at the same 100 MJ. The ledger walk is a union over parcels, never a sum",
    "source": "00-strategy/Aequitas_Question_Index.md#2-answered",
    "in": 0,
@@ -139,7 +139,7 @@
    "id": "answered-3",
    "type": "answered-question",
    "title": "Does reading a chain more finely change the figures?",
-   "summary": "Yes, one way only. A coarse reading is a ceiling on a fine reading — a product carries the steps it passed through ÷ its own mass, and those steps are a subset. A producer wanting a lower figure must buy more measurement",
+   "summary": "Yes, one way only. A coarse reading is a ceiling on a fine reading — a product has the steps it passed through ÷ its own mass, and those steps are a subset. A producer wanting a lower figure must buy more measurement",
    "source": "00-strategy/Aequitas_Question_Index.md#2-answered",
    "in": 0,
    "out": 0
@@ -184,7 +184,7 @@
    "id": "answered-8",
    "type": "answered-question",
    "title": "Whose are a power station's emissions?",
-   "summary": "The generating company's. It bought the fuel, held it and burned it, so the emission is its members' debit, divided by hours worked. A kilowatt-hour carries only the labour and materials the plant consumed; the household never held the fuel. Transmission losses stay with the generator",
+   "summary": "The generating company's. It bought the fuel, held it and burned it, so the emission is its members' debit, divided by hours worked. A kilowatt-hour has only the labour and materials the plant consumed; the household never held the fuel. Transmission losses stay with the generator",
    "source": "00-strategy/Aequitas_Question_Index.md#2-answered",
    "in": 0,
    "out": 2
@@ -258,7 +258,7 @@
    "id": "non-fungibility",
    "type": "axiom",
    "title": "Non-fungibility",
-   "summary": "Every credit and debit is a unique record of one event; credit cannot be transferred, lent or traded, and only debit moves, attached to a thing.",
+   "summary": "Every credit, debit and pledge is a unique record of one event; credit cannot be transferred, lent or traded; backing from a pledge only rises and never changes hands; only debit moves, attached to a thing.",
    "status": "settled",
    "ids": [
     "A3"
@@ -266,7 +266,7 @@
    "file": "01-wiki/non-fungibility.md",
    "glossary": "00-strategy/GLOSSARY.md#a3",
    "in": 21,
-   "out": 15
+   "out": 16
   },
   {
    "id": "protocol-governance",
@@ -380,7 +380,7 @@
    "id": "no-taxation",
    "type": "consequence",
    "title": "No taxation",
-   "summary": "A civil servant's work is a service to the people who consented to it; the worker is credited and those people carry the hours in equal parts, so no credit moves to the city and there is nothing to collect.",
+   "summary": "A civil servant's work is a service to the people who consented to it; the worker is credited and those people take on the hours in equal parts, so no credit moves to the city and there is nothing to collect.",
    "status": "provisional",
    "ids": [
     "§5.4"
@@ -1014,7 +1014,7 @@
    "id": "components",
    "type": "hub",
    "title": "Components C1 to C12",
-   "summary": "The twelve build items of the specification, from the event-log schema to the energetics registry, each with its current status and the wiki page that carries it.",
+   "summary": "The twelve build items of the specification, from the event-log schema to the energetics registry, each with its current status and the wiki page that has it.",
    "status": "provisional",
    "file": "01-wiki/components.md",
    "in": 1,
@@ -1024,7 +1024,7 @@
    "id": "integrity-constraints",
    "type": "hub",
    "title": "Integrity constraints IC-1 to IC-12",
-   "summary": "The twelve arithmetic checks a ledger must never violate, each a conformance row; nine check the log itself (mass and energy balance, origin and fate closure, one holder at a time, interval sanity, the 24-hour cap, pledges drawn from credit and no refund) and three check what any output carries (nothing negative, the union equals what went in, a coarser reading never lowers a figure).",
+   "summary": "The twelve arithmetic checks a ledger must never violate, each a conformance row; nine check the log itself (mass and energy balance, origin and fate closure, one holder at a time, interval sanity, the 24-hour cap, pledges drawn from credit and no refund) and three check what any output has (nothing negative, the union equals what went in, a coarser reading never lowers a figure).",
    "status": "settled",
    "file": "01-wiki/integrity-constraints.md",
    "in": 2,
@@ -1034,7 +1034,7 @@
    "id": "open-problems",
    "type": "hub",
    "title": "Open problems OP-1 to OP-28",
-   "summary": "Every open problem the project has registered, its current status, the mechanism it sits under, and the paper or register section that carries it; five are live and have their own node page, the rest are dissolved, closed, answered or stated-not-worked.",
+   "summary": "Every open problem the project has registered, its current status, the mechanism it sits under, and the paper or register section that has it; five are live and have their own node page, the rest are dissolved, closed, answered or stated-not-worked.",
    "status": "provisional",
    "file": "01-wiki/open-problems.md",
    "in": 9,
@@ -1144,7 +1144,7 @@
    "id": "co-product-allocation",
    "type": "mechanism",
    "title": "Co-product allocation",
-   "summary": "A joint process's cost is not divided; every co-product carries the whole cost of the steps it passed through against its own mass, a ledger walk unions parcels rather than summing them, and a finer reading can only lower a figure.",
+   "summary": "A joint process's cost is not divided; every co-product has the whole cost of the steps it passed through against its own mass, a ledger walk unions parcels rather than summing them, and a finer reading can only lower a figure.",
    "status": "settled",
    "ids": [
     "§3.4a",
@@ -1259,7 +1259,7 @@
    "id": "education-as-credited-work",
    "type": "mechanism",
    "title": "Education as credited work",
-   "summary": "Study is work, and a student is credited under the evidence rule that their network publishes for study; teachers are credited for teaching; the cost of training is carried during the training years, cushioned by pledges, and never charged to whoever uses the skill later; a network can put schooling on its essential list, and then nobody's debit holds the teacher's hours.",
+   "summary": "Study is work, and a student is credited under the evidence rule that their network publishes for study; teachers are credited for teaching; the cost of training is taken on during the training years, cushioned by pledges, and never charged to whoever uses the skill later; a network can put schooling on its essential list, and then nobody's debit holds the teacher's hours.",
    "status": "settled",
    "ids": [
     "§4.5"
@@ -1272,7 +1272,7 @@
    "id": "end-of-life-debit",
    "type": "mechanism",
    "title": "End-of-life debit",
-   "summary": "An object nobody will take on has been consumed by its last holder, who carries its end-of-life debit permanently; a discarded object is itself a pollutant for as long as it persists; recycled material carries its property debit forward but never the original producer's process pollution.",
+   "summary": "An object nobody will take on has been consumed by its last holder, who takes on its end-of-life debit permanently; a discarded object is itself a pollutant for as long as it persists; recycled material keeps its property debit but never the original producer's process pollution.",
    "status": "settled",
    "ids": [
     "§3.6"
@@ -1343,7 +1343,7 @@
    "id": "front-loading-rule",
    "type": "mechanism",
    "title": "The front-loading rule",
-   "summary": "A large up-front cost with a diffuse benefit is carried where it is incurred, cushioned at that time by the backing of the people who pledged for it, and never charged onward to whoever happens to consume the result; it covers education, media, research, infrastructure, tooling and capital, and a durable asset's cost is shared among its holders by holding time.",
+   "summary": "A large up-front cost with a diffuse benefit stays where it is incurred, cushioned at that time by the backing of the people who pledged for it, and never charged onward to whoever happens to consume the result; it covers education, media, research, infrastructure, tooling and capital, and a durable asset's cost is shared among its holders by holding time.",
    "status": "settled",
    "ids": [
     "§4.5"
@@ -1499,13 +1499,13 @@
    "file": "01-wiki/pledge-and-signal.md",
    "glossary": "00-strategy/GLOSSARY.md#c8",
    "in": 22,
-   "out": 32
+   "out": 33
   },
   {
    "id": "pollution-making-vs-using",
    "type": "mechanism",
    "title": "Pollution from making stays with the maker",
-   "summary": "Pollution goes with the thing that causes it, to whoever uses that thing up; pollution from what a maker uses up stays permanently with the maker; pollution caused by using a thing belongs to whoever used it; a thing that will pollute when used carries that future pollution in physical units; and pollution that a thing's own material gives off in becoming that thing moves with the thing to whoever holds it.",
+   "summary": "Pollution goes with the thing that causes it, to whoever uses that thing up; pollution from what a maker uses up stays permanently with the maker; pollution caused by using a thing belongs to whoever used it; a thing that will pollute when used has that future pollution in physical units; and pollution that a thing's own material gives off in becoming that thing moves with the thing to whoever holds it.",
    "status": "settled",
    "ids": [
     "§3.2b"
@@ -1631,7 +1631,7 @@
    "id": "service-credit",
    "type": "mechanism",
    "title": "Service",
-   "summary": "A service is work done for a person, an organisation or oneself, often with nothing to hand over; it credits one hour for one hour like any other work, the check is the confirmation of a receiver who asked for it, that receiver carries the hours unless the service is essential, and keeping yourself alive is a service a network may recognise.",
+   "summary": "A service is work done for a person, an organisation or oneself, often with nothing to hand over; it credits one hour for one hour like any other work, the check is the confirmation of a receiver who asked for it, that receiver takes on the hours unless the service is essential, and keeping yourself alive is a service a network may recognise.",
    "status": "settled",
    "ids": [
     "§2.3"
@@ -1659,7 +1659,7 @@
    "id": "unassigned-residual",
    "type": "mechanism",
    "title": "The unassigned residual",
-   "summary": "A network says how much of a region's output it did not see as one subtraction, R = N − Y, computed and published whole; the leftover is debit on no account, it is never divided by a count of producers, a figure built from two incomplete readings carries a floor, ceiling or not-identified label, and the outside total must be a physical measurement.",
+   "summary": "A network says how much of a region's output it did not see as one subtraction, R = N − Y, computed and published whole; the leftover is debit on no account, it is never divided by a count of producers, a figure built from two incomplete readings has a floor, ceiling or not-identified label, and the outside total must be a physical measurement.",
    "status": "settled",
    "ids": [
     "§4.4"
@@ -1711,7 +1711,7 @@
    "id": "index",
    "type": "nav",
    "title": "Aequitas Wiki — Index",
-   "summary": "Reference layer. One concept per page. Start at [material-flow-value](material-flow-value.md). An agent answering a question starts at [AGENT_GUIDE](AGENT_GUIDE.md): every page carries typed relations in its frontmatter, [graph.md](graph.md) is the generated node table and `graph.json` the machine-readable graph. Both are generated by `bin/graph.py`; never edit them by hand.",
+   "summary": "Reference layer. One concept per page. Start at [material-flow-value](material-flow-value.md). An agent answering a question starts at [AGENT_GUIDE](AGENT_GUIDE.md): every page has typed relations in its frontmatter, [graph.md](graph.md) is the generated node table and `graph.json` the machine-readable graph. Both are generated by `bin/graph.py`; never edit them by hand.",
    "status": "provisional. Pages track `00-strategy/Aequitas_Foundations.md` unless their own footer says otherwise — check the frontmatter `status` and the footer, several bodies predate the current version.",
    "file": "01-wiki/index.md",
    "in": 0,
@@ -2018,7 +2018,7 @@
    "type": "open-question",
    "title": "The \"natural state\" baseline",
    "summary": "What the natural state of an already-urban plot is",
-   "status": "Open sub-question of §3.7",
+   "status": "Open sub-question of §3.11",
    "source": "00-strategy/Aequitas_Question_Index.md#3-open",
    "in": 0,
    "out": 1
@@ -2064,7 +2064,7 @@
   {
    "id": "refused-11",
    "type": "refused-proposal",
-   "title": "Add up what several co-products carry, to get the process total",
+   "title": "Add up what several co-products have, to get the process total",
    "summary": "A debit is a unique record, not an amount. A parcel reached by two paths is counted once. Summing overstates a real refinery by 7.00× and gives a different answer at every level of detail",
    "source": "00-strategy/Aequitas_Question_Index.md#1-refused",
    "in": 2,
@@ -2092,7 +2092,7 @@
    "id": "refused-14",
    "type": "refused-proposal",
    "title": "Charge a patient for the doctor's training",
-   "summary": "Training is paid when it happens. A large up-front cost with a diffuse benefit is carried where it is incurred, never charged onward",
+   "summary": "Training is paid when it happens. A large up-front cost with a diffuse benefit stays where it is incurred, never charged onward",
    "source": "00-strategy/Aequitas_Question_Index.md#1-refused",
    "in": 1,
    "out": 0
@@ -2236,7 +2236,7 @@
    "id": "refused-8",
    "type": "refused-proposal",
    "title": "Make a joint process's cost depend on what people want, or on which cut is desirable",
-   "summary": "Two identical steers in two towns would carry different figures. Fails universality, and it is price allocation in costume. *(Yield left this ban on 2026-09-03: output mass is physical and a scale reads it — see §2)*",
+   "summary": "Two identical steers in two towns would have different figures. Fails universality, and it is price allocation in costume. *(Yield left this ban on 2026-09-03: output mass is physical and a scale reads it — see §2)*",
    "source": "00-strategy/Aequitas_Question_Index.md#1-refused",
    "in": 1,
    "out": 0
@@ -2661,6 +2661,34 @@
    "doc": "Foundations",
    "section": "2.4",
    "pages": [
+    "non-fungibility",
+    "pledge-and-signal"
+   ],
+   "in": 2,
+   "out": 0
+  },
+  {
+   "id": "foundations-2.5",
+   "type": "section",
+   "title": "Foundations §2.5",
+   "doc": "Foundations",
+   "section": "2.5",
+   "pages": [
+    "books-never-balance",
+    "debit-tolerance",
+    "derived-ledger",
+    "pledge-and-signal"
+   ],
+   "in": 4,
+   "out": 0
+  },
+  {
+   "id": "foundations-2.6",
+   "type": "section",
+   "title": "Foundations §2.6",
+   "doc": "Foundations",
+   "section": "2.6",
+   "pages": [
     "cost-not-price",
     "end-of-life-debit",
     "property-debit"
@@ -2669,11 +2697,11 @@
    "out": 1
   },
   {
-   "id": "foundations-2.5",
+   "id": "foundations-2.8",
    "type": "section",
-   "title": "Foundations §2.5",
+   "title": "Foundations §2.8",
    "doc": "Foundations",
-   "section": "2.5",
+   "section": "2.8",
    "pages": [
     "co-product-allocation",
     "durable-asset-holding",
@@ -2684,32 +2712,17 @@
    "out": 1
   },
   {
-   "id": "foundations-2.6",
+   "id": "foundations-2.9",
    "type": "section",
-   "title": "Foundations §2.6",
+   "title": "Foundations §2.9",
    "doc": "Foundations",
-   "section": "2.6",
+   "section": "2.9",
    "pages": [
     "privacy-is-a-network-choice",
     "protocol-governance",
     "trust-network"
    ],
    "in": 3,
-   "out": 0
-  },
-  {
-   "id": "foundations-3.0",
-   "type": "section",
-   "title": "Foundations §3.0",
-   "doc": "Foundations",
-   "section": "3.0",
-   "pages": [
-    "books-never-balance",
-    "debit-tolerance",
-    "derived-ledger",
-    "pledge-and-signal"
-   ],
-   "in": 4,
    "out": 0
   },
   {
@@ -2725,6 +2738,32 @@
    ],
    "in": 3,
    "out": 1
+  },
+  {
+   "id": "foundations-3.10",
+   "type": "section",
+   "title": "Foundations §3.10",
+   "doc": "Foundations",
+   "section": "3.10",
+   "pages": [
+    "consumption-debit",
+    "debit-taxonomy",
+    "end-of-life-debit"
+   ],
+   "in": 4,
+   "out": 0
+  },
+  {
+   "id": "foundations-3.11",
+   "type": "section",
+   "title": "Foundations §3.11",
+   "doc": "Foundations",
+   "section": "3.11",
+   "pages": [
+    "land-and-remediation"
+   ],
+   "in": 3,
+   "out": 0
   },
   {
    "id": "foundations-3.2",
@@ -2744,11 +2783,11 @@
    "out": 0
   },
   {
-   "id": "foundations-3.2a",
+   "id": "foundations-3.3",
    "type": "section",
-   "title": "Foundations §3.2a",
+   "title": "Foundations §3.3",
    "doc": "Foundations",
-   "section": "3.2a",
+   "section": "3.3",
    "pages": [
     "debit-taxonomy",
     "debit-vector",
@@ -2758,11 +2797,11 @@
    "out": 0
   },
   {
-   "id": "foundations-3.2b",
+   "id": "foundations-3.4",
    "type": "section",
-   "title": "Foundations §3.2b",
+   "title": "Foundations §3.4",
    "doc": "Foundations",
-   "section": "3.2b",
+   "section": "3.4",
    "pages": [
     "debit-taxonomy",
     "ellerman-responsibility",
@@ -2773,11 +2812,11 @@
    "out": 2
   },
   {
-   "id": "foundations-3.2c",
+   "id": "foundations-3.5",
    "type": "section",
-   "title": "Foundations §3.2c",
+   "title": "Foundations §3.5",
    "doc": "Foundations",
-   "section": "3.2c",
+   "section": "3.5",
    "pages": [
     "organisation-debit"
    ],
@@ -2785,11 +2824,11 @@
    "out": 0
   },
   {
-   "id": "foundations-3.3",
+   "id": "foundations-3.6",
    "type": "section",
-   "title": "Foundations §3.3",
+   "title": "Foundations §3.6",
    "doc": "Foundations",
-   "section": "3.3",
+   "section": "3.6",
    "pages": [
     "derived-ledger",
     "dispute-resolution",
@@ -2801,11 +2840,11 @@
    "out": 0
   },
   {
-   "id": "foundations-3.3a",
+   "id": "foundations-3.7",
    "type": "section",
-   "title": "Foundations §3.3a",
+   "title": "Foundations §3.7",
    "doc": "Foundations",
-   "section": "3.3a",
+   "section": "3.7",
    "pages": [
     "distributed-auditing",
     "op-10",
@@ -2818,72 +2857,35 @@
    "out": 0
   },
   {
-   "id": "foundations-3.4",
+   "id": "foundations-3.8",
    "type": "section",
-   "title": "Foundations §3.4",
+   "title": "Foundations §3.8",
    "doc": "Foundations",
-   "section": "3.4",
-   "pages": [
-    "physical-trace-test",
-    "statistical-coverage"
-   ],
-   "in": 2,
-   "out": 0
-  },
-  {
-   "id": "foundations-3.4a",
-   "type": "section",
-   "title": "Foundations §3.4a",
-   "doc": "Foundations",
-   "section": "3.4a",
+   "section": "3.8",
    "pages": [
     "co-product-allocation",
     "debit-vector",
     "event-record",
     "non-fungibility",
+    "physical-trace-test",
+    "statistical-coverage",
     "time-as-yardstick"
    ],
-   "in": 8,
+   "in": 10,
    "out": 2
   },
   {
-   "id": "foundations-3.5",
+   "id": "foundations-3.9",
    "type": "section",
-   "title": "Foundations §3.5",
+   "title": "Foundations §3.9",
    "doc": "Foundations",
-   "section": "3.5",
+   "section": "3.9",
    "pages": [
     "books-never-balance",
     "estimation-engine"
    ],
    "in": 2,
    "out": 1
-  },
-  {
-   "id": "foundations-3.6",
-   "type": "section",
-   "title": "Foundations §3.6",
-   "doc": "Foundations",
-   "section": "3.6",
-   "pages": [
-    "consumption-debit",
-    "debit-taxonomy",
-    "end-of-life-debit"
-   ],
-   "in": 4,
-   "out": 0
-  },
-  {
-   "id": "foundations-3.7",
-   "type": "section",
-   "title": "Foundations §3.7",
-   "doc": "Foundations",
-   "section": "3.7",
-   "pages": [
-    "land-and-remediation"
-   ],
-   "in": 3,
-   "out": 0
   },
   {
    "id": "foundations-4.0",
@@ -3047,11 +3049,9 @@
    "doc": "Foundations",
    "section": "5.1",
    "pages": [
-    "capitalism-cannot-function",
-    "cost-not-price",
-    "ellerman-responsibility"
+    "debit-tolerance"
    ],
-   "in": 3,
+   "in": 1,
    "out": 0
   },
   {
@@ -3061,9 +3061,10 @@
    "doc": "Foundations",
    "section": "5.2",
    "pages": [
-    "pollution-making-vs-using"
+    "debit-tolerance",
+    "service-credit"
    ],
-   "in": 1,
+   "in": 3,
    "out": 0
   },
   {
@@ -3073,9 +3074,10 @@
    "doc": "Foundations",
    "section": "5.3",
    "pages": [
-    "regulator-inversion"
+    "debit-tolerance",
+    "op-4"
    ],
-   "in": 1,
+   "in": 2,
    "out": 0
   },
   {
@@ -3085,67 +3087,17 @@
    "doc": "Foundations",
    "section": "5.4",
    "pages": [
-    "no-taxation"
-   ],
-   "in": 1,
-   "out": 0
-  },
-  {
-   "id": "foundations-5.5.1",
-   "type": "section",
-   "title": "Foundations §5.5.1",
-   "doc": "Foundations",
-   "section": "5.5.1",
-   "pages": [
     "debit-tolerance"
    ],
    "in": 1,
    "out": 0
   },
   {
-   "id": "foundations-5.5.2",
+   "id": "foundations-5.5",
    "type": "section",
-   "title": "Foundations §5.5.2",
+   "title": "Foundations §5.5",
    "doc": "Foundations",
-   "section": "5.5.2",
-   "pages": [
-    "debit-tolerance",
-    "service-credit"
-   ],
-   "in": 3,
-   "out": 0
-  },
-  {
-   "id": "foundations-5.5.3",
-   "type": "section",
-   "title": "Foundations §5.5.3",
-   "doc": "Foundations",
-   "section": "5.5.3",
-   "pages": [
-    "debit-tolerance",
-    "op-4"
-   ],
-   "in": 2,
-   "out": 0
-  },
-  {
-   "id": "foundations-5.5.4",
-   "type": "section",
-   "title": "Foundations §5.5.4",
-   "doc": "Foundations",
-   "section": "5.5.4",
-   "pages": [
-    "debit-tolerance"
-   ],
-   "in": 1,
-   "out": 0
-  },
-  {
-   "id": "foundations-5.5.5",
-   "type": "section",
-   "title": "Foundations §5.5.5",
-   "doc": "Foundations",
-   "section": "5.5.5",
+   "section": "5.5",
    "pages": [
     "disparity-ceiling",
     "op-22",
@@ -3156,11 +3108,11 @@
    "out": 0
   },
   {
-   "id": "foundations-5.5.6",
+   "id": "foundations-5.6",
    "type": "section",
-   "title": "Foundations §5.5.6",
+   "title": "Foundations §5.6",
    "doc": "Foundations",
-   "section": "5.5.6",
+   "section": "5.6",
    "pages": [
     "debit-tolerance",
     "disparity-ceiling"
@@ -3169,11 +3121,11 @@
    "out": 0
   },
   {
-   "id": "foundations-5.5.7",
+   "id": "foundations-5.7",
    "type": "section",
-   "title": "Foundations §5.5.7",
+   "title": "Foundations §5.7",
    "doc": "Foundations",
-   "section": "5.5.7",
+   "section": "5.7",
    "pages": [
     "disparity-ceiling",
     "honest-advantage"
@@ -3182,11 +3134,61 @@
    "out": 0
   },
   {
-   "id": "foundations-5.6",
+   "id": "foundations-6.1",
    "type": "section",
-   "title": "Foundations §5.6",
+   "title": "Foundations §6.1",
    "doc": "Foundations",
-   "section": "5.6",
+   "section": "6.1",
+   "pages": [
+    "capitalism-cannot-function",
+    "cost-not-price",
+    "ellerman-responsibility"
+   ],
+   "in": 3,
+   "out": 0
+  },
+  {
+   "id": "foundations-6.2",
+   "type": "section",
+   "title": "Foundations §6.2",
+   "doc": "Foundations",
+   "section": "6.2",
+   "pages": [
+    "pollution-making-vs-using"
+   ],
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": "foundations-6.3",
+   "type": "section",
+   "title": "Foundations §6.3",
+   "doc": "Foundations",
+   "section": "6.3",
+   "pages": [
+    "regulator-inversion"
+   ],
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": "foundations-6.4",
+   "type": "section",
+   "title": "Foundations §6.4",
+   "doc": "Foundations",
+   "section": "6.4",
+   "pages": [
+    "no-taxation"
+   ],
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": "foundations-6.5",
+   "type": "section",
+   "title": "Foundations §6.5",
+   "doc": "Foundations",
+   "section": "6.5",
    "pages": [
     "cost-the-limit-of-price",
     "energy-accounting",
@@ -3320,29 +3322,15 @@
    "out": 0
   },
   {
-   "id": "overview-0",
-   "type": "section",
-   "title": "Overview §0",
-   "doc": "Overview",
-   "section": "0",
-   "pages": [
-    "one-account-per-person",
-    "trust-network"
-   ],
-   "in": 2,
-   "out": 0
-  },
-  {
    "id": "overview-1",
    "type": "section",
    "title": "Overview §1",
    "doc": "Overview",
    "section": "1",
    "pages": [
-    "disparity-ceiling",
-    "self-work-identity"
+    "capitalism-cannot-function"
    ],
-   "in": 2,
+   "in": 1,
    "out": 0
   },
   {
@@ -3370,9 +3358,15 @@
    "doc": "Overview",
    "section": "3",
    "pages": [
-    "capitalism-cannot-function"
+    "disparity-ceiling",
+    "end-of-life-debit",
+    "land-and-remediation",
+    "no-taxation",
+    "pollution-making-vs-using",
+    "regulator-inversion",
+    "self-work-identity"
    ],
-   "in": 1,
+   "in": 7,
    "out": 0
   },
   {
@@ -3382,35 +3376,6 @@
    "doc": "Overview",
    "section": "4",
    "pages": [
-    "end-of-life-debit",
-    "land-and-remediation",
-    "no-taxation",
-    "pollution-making-vs-using",
-    "regulator-inversion"
-   ],
-   "in": 5,
-   "out": 0
-  },
-  {
-   "id": "overview-5",
-   "type": "section",
-   "title": "Overview §5",
-   "doc": "Overview",
-   "section": "5",
-   "pages": [
-    "enrichment",
-    "meme-tracing"
-   ],
-   "in": 2,
-   "out": 0
-  },
-  {
-   "id": "overview-6",
-   "type": "section",
-   "title": "Overview §6",
-   "doc": "Overview",
-   "section": "6",
-   "pages": [
     "evidence-rule",
     "markets-vs-antimarkets",
     "pledge-and-signal"
@@ -3419,11 +3384,11 @@
    "out": 0
   },
   {
-   "id": "overview-7",
+   "id": "overview-5",
    "type": "section",
-   "title": "Overview §7",
+   "title": "Overview §5",
    "doc": "Overview",
-   "section": "7",
+   "section": "5",
    "pages": [
     "lifetime-reconstruction",
     "onboarding-incentive",
@@ -3436,11 +3401,11 @@
    "out": 0
   },
   {
-   "id": "overview-9",
+   "id": "overview-8",
    "type": "section",
-   "title": "Overview §9",
+   "title": "Overview §8",
    "doc": "Overview",
-   "section": "9",
+   "section": "8",
    "pages": [
     "calculation-in-kind",
     "cost-the-limit-of-price",
@@ -3448,6 +3413,32 @@
     "network-federation"
    ],
    "in": 4,
+   "out": 0
+  },
+  {
+   "id": "overview-v0.40-§0",
+   "type": "section",
+   "title": "Overview §v0.40 §0",
+   "doc": "Overview",
+   "section": "v0.40 §0",
+   "pages": [
+    "one-account-per-person",
+    "trust-network"
+   ],
+   "in": 2,
+   "out": 0
+  },
+  {
+   "id": "overview-v0.40-§5",
+   "type": "section",
+   "title": "Overview §v0.40 §5",
+   "doc": "Overview",
+   "section": "v0.40 §5",
+   "pages": [
+    "enrichment",
+    "meme-tracing"
+   ],
+   "in": 2,
    "out": 0
   },
   {
@@ -3472,27 +3463,27 @@
   {
    "from": "answered-1",
    "rel": "answered_in",
-   "to": "foundations-2.5"
+   "to": "foundations-2.8"
   },
   {
    "from": "answered-1",
    "rel": "answered_in",
-   "to": "foundations-3.4a"
+   "to": "foundations-3.8"
   },
   {
    "from": "answered-10",
    "rel": "answered_in",
-   "to": "foundations-5.6"
+   "to": "foundations-6.5"
   },
   {
    "from": "answered-11",
    "rel": "answered_in",
-   "to": "foundations-3.3"
+   "to": "foundations-3.6"
   },
   {
    "from": "answered-12",
    "rel": "answered_in",
-   "to": "foundations-3.4a"
+   "to": "foundations-3.8"
   },
   {
    "from": "answered-13",
@@ -3502,7 +3493,7 @@
   {
    "from": "answered-14",
    "rel": "answered_in",
-   "to": "foundations-3.7"
+   "to": "foundations-3.11"
   },
   {
    "from": "answered-15",
@@ -3512,12 +3503,12 @@
   {
    "from": "answered-16",
    "rel": "answered_in",
-   "to": "foundations-3.3"
+   "to": "foundations-3.6"
   },
   {
    "from": "answered-17",
    "rel": "answered_in",
-   "to": "foundations-3.3"
+   "to": "foundations-3.6"
   },
   {
    "from": "answered-18",
@@ -3532,7 +3523,7 @@
   {
    "from": "answered-19",
    "rel": "answered_in",
-   "to": "foundations-3.4a"
+   "to": "foundations-3.8"
   },
   {
    "from": "answered-19",
@@ -3542,12 +3533,12 @@
   {
    "from": "answered-2",
    "rel": "answered_in",
-   "to": "foundations-3.2b"
+   "to": "foundations-3.10"
   },
   {
    "from": "answered-2",
    "rel": "answered_in",
-   "to": "foundations-3.6"
+   "to": "foundations-3.4"
   },
   {
    "from": "answered-2",
@@ -3572,12 +3563,12 @@
   {
    "from": "answered-4",
    "rel": "answered_in",
-   "to": "foundations-5.5.2"
+   "to": "foundations-5.2"
   },
   {
    "from": "answered-5",
    "rel": "answered_in",
-   "to": "foundations-5.5.5"
+   "to": "foundations-5.5"
   },
   {
    "from": "answered-6",
@@ -3592,12 +3583,12 @@
   {
    "from": "answered-8",
    "rel": "answered_in",
-   "to": "foundations-3.2b"
+   "to": "foundations-3.4"
   },
   {
    "from": "answered-8",
    "rel": "answered_in",
-   "to": "foundations-3.2c"
+   "to": "foundations-3.5"
   },
   {
    "from": "answered-9",
@@ -3642,12 +3633,12 @@
   {
    "from": "books-never-balance",
    "rel": "source",
-   "to": "foundations-3.0"
+   "to": "foundations-2.5"
   },
   {
    "from": "books-never-balance",
    "rel": "source",
-   "to": "foundations-3.5"
+   "to": "foundations-3.9"
   },
   {
    "from": "books-never-balance",
@@ -3737,7 +3728,7 @@
   {
    "from": "calculation-in-kind",
    "rel": "source",
-   "to": "overview-9"
+   "to": "overview-8"
   },
   {
    "from": "capitalism-cannot-function",
@@ -3787,12 +3778,12 @@
   {
    "from": "capitalism-cannot-function",
    "rel": "source",
-   "to": "foundations-5.1"
+   "to": "foundations-6.1"
   },
   {
    "from": "capitalism-cannot-function",
    "rel": "source",
-   "to": "overview-3"
+   "to": "overview-1"
   },
   {
    "from": "co-product-allocation",
@@ -3892,12 +3883,12 @@
   {
    "from": "co-product-allocation",
    "rel": "source",
-   "to": "foundations-2.5"
+   "to": "foundations-2.8"
   },
   {
    "from": "co-product-allocation",
    "rel": "source",
-   "to": "foundations-3.4a"
+   "to": "foundations-3.8"
   },
   {
    "from": "co-product-allocation",
@@ -4082,12 +4073,12 @@
   {
    "from": "consumption-debit",
    "rel": "source",
-   "to": "foundations-3.2"
+   "to": "foundations-3.10"
   },
   {
    "from": "consumption-debit",
    "rel": "source",
-   "to": "foundations-3.6"
+   "to": "foundations-3.2"
   },
   {
    "from": "cost-not-price",
@@ -4177,7 +4168,7 @@
   {
    "from": "cost-not-price",
    "rel": "source",
-   "to": "foundations-2.4"
+   "to": "foundations-2.6"
   },
   {
    "from": "cost-not-price",
@@ -4192,7 +4183,7 @@
   {
    "from": "cost-not-price",
    "rel": "source",
-   "to": "foundations-5.1"
+   "to": "foundations-6.1"
   },
   {
    "from": "cost-not-price",
@@ -4247,12 +4238,12 @@
   {
    "from": "cost-the-limit-of-price",
    "rel": "source",
-   "to": "foundations-5.6"
+   "to": "foundations-6.5"
   },
   {
    "from": "cost-the-limit-of-price",
    "rel": "source",
-   "to": "overview-9"
+   "to": "overview-8"
   },
   {
    "from": "debit-taxonomy",
@@ -4367,22 +4358,22 @@
   {
    "from": "debit-taxonomy",
    "rel": "source",
+   "to": "foundations-3.10"
+  },
+  {
+   "from": "debit-taxonomy",
+   "rel": "source",
    "to": "foundations-3.2"
   },
   {
    "from": "debit-taxonomy",
    "rel": "source",
-   "to": "foundations-3.2a"
+   "to": "foundations-3.3"
   },
   {
    "from": "debit-taxonomy",
    "rel": "source",
-   "to": "foundations-3.2b"
-  },
-  {
-   "from": "debit-taxonomy",
-   "rel": "source",
-   "to": "foundations-3.6"
+   "to": "foundations-3.4"
   },
   {
    "from": "debit-taxonomy",
@@ -4462,32 +4453,32 @@
   {
    "from": "debit-tolerance",
    "rel": "source",
-   "to": "foundations-3.0"
+   "to": "foundations-2.5"
   },
   {
    "from": "debit-tolerance",
    "rel": "source",
-   "to": "foundations-5.5.1"
+   "to": "foundations-5.1"
   },
   {
    "from": "debit-tolerance",
    "rel": "source",
-   "to": "foundations-5.5.2"
+   "to": "foundations-5.2"
   },
   {
    "from": "debit-tolerance",
    "rel": "source",
-   "to": "foundations-5.5.3"
+   "to": "foundations-5.3"
   },
   {
    "from": "debit-tolerance",
    "rel": "source",
-   "to": "foundations-5.5.4"
+   "to": "foundations-5.4"
   },
   {
    "from": "debit-tolerance",
    "rel": "source",
-   "to": "foundations-5.5.6"
+   "to": "foundations-5.6"
   },
   {
    "from": "debit-tolerance",
@@ -4572,12 +4563,12 @@
   {
    "from": "debit-vector",
    "rel": "source",
-   "to": "foundations-3.2a"
+   "to": "foundations-3.3"
   },
   {
    "from": "debit-vector",
    "rel": "source",
-   "to": "foundations-3.4a"
+   "to": "foundations-3.8"
   },
   {
    "from": "debit-vector",
@@ -4637,7 +4628,7 @@
   {
    "from": "derived-ledger",
    "rel": "source",
-   "to": "foundations-3.0"
+   "to": "foundations-2.5"
   },
   {
    "from": "derived-ledger",
@@ -4647,7 +4638,7 @@
   {
    "from": "derived-ledger",
    "rel": "source",
-   "to": "foundations-3.3"
+   "to": "foundations-3.6"
   },
   {
    "from": "disparity-ceiling",
@@ -4742,22 +4733,22 @@
   {
    "from": "disparity-ceiling",
    "rel": "source",
-   "to": "foundations-5.5.5"
+   "to": "foundations-5.5"
   },
   {
    "from": "disparity-ceiling",
    "rel": "source",
-   "to": "foundations-5.5.6"
+   "to": "foundations-5.6"
   },
   {
    "from": "disparity-ceiling",
    "rel": "source",
-   "to": "foundations-5.5.7"
+   "to": "foundations-5.7"
   },
   {
    "from": "disparity-ceiling",
    "rel": "source",
-   "to": "overview-1"
+   "to": "overview-3"
   },
   {
    "from": "disparity-ceiling",
@@ -4807,7 +4798,7 @@
   {
    "from": "dispute-resolution",
    "rel": "source",
-   "to": "foundations-3.3"
+   "to": "foundations-3.6"
   },
   {
    "from": "dispute-resolution",
@@ -4882,7 +4873,7 @@
   {
    "from": "distributed-auditing",
    "rel": "source",
-   "to": "foundations-3.3a"
+   "to": "foundations-3.7"
   },
   {
    "from": "distributed-auditing",
@@ -4952,7 +4943,7 @@
   {
    "from": "durable-asset-holding",
    "rel": "source",
-   "to": "foundations-2.5"
+   "to": "foundations-2.8"
   },
   {
    "from": "durable-asset-holding",
@@ -5087,12 +5078,12 @@
   {
    "from": "ellerman-responsibility",
    "rel": "source",
-   "to": "foundations-3.2b"
+   "to": "foundations-3.4"
   },
   {
    "from": "ellerman-responsibility",
    "rel": "source",
-   "to": "foundations-5.1"
+   "to": "foundations-6.1"
   },
   {
    "from": "ellerman-responsibility",
@@ -5167,17 +5158,17 @@
   {
    "from": "end-of-life-debit",
    "rel": "source",
-   "to": "foundations-2.4"
+   "to": "foundations-2.6"
   },
   {
    "from": "end-of-life-debit",
    "rel": "source",
-   "to": "foundations-3.6"
+   "to": "foundations-3.10"
   },
   {
    "from": "end-of-life-debit",
    "rel": "source",
-   "to": "overview-4"
+   "to": "overview-3"
   },
   {
    "from": "energy-accounting",
@@ -5237,7 +5228,7 @@
   {
    "from": "energy-accounting",
    "rel": "source",
-   "to": "foundations-5.6"
+   "to": "foundations-6.5"
   },
   {
    "from": "enrichment",
@@ -5327,7 +5318,7 @@
   {
    "from": "enrichment",
    "rel": "source",
-   "to": "overview-5"
+   "to": "overview-v0.40-§5"
   },
   {
    "from": "estimation-engine",
@@ -5422,7 +5413,7 @@
   {
    "from": "estimation-engine",
    "rel": "source",
-   "to": "foundations-3.5"
+   "to": "foundations-3.9"
   },
   {
    "from": "estimation-engine",
@@ -5547,7 +5538,7 @@
   {
    "from": "event-record",
    "rel": "source",
-   "to": "foundations-3.4a"
+   "to": "foundations-3.8"
   },
   {
    "from": "event-record",
@@ -5642,7 +5633,7 @@
   {
    "from": "evidence-rule",
    "rel": "source",
-   "to": "overview-6"
+   "to": "overview-4"
   },
   {
    "from": "field-record",
@@ -5707,7 +5698,7 @@
   {
    "from": "field-record",
    "rel": "source",
-   "to": "foundations-5.6"
+   "to": "foundations-6.5"
   },
   {
    "from": "field-record",
@@ -5717,7 +5708,7 @@
   {
    "from": "field-record",
    "rel": "source",
-   "to": "overview-9"
+   "to": "overview-8"
   },
   {
    "from": "foundations-2.1",
@@ -5735,12 +5726,12 @@
    "to": "refused-22"
   },
   {
-   "from": "foundations-2.4",
+   "from": "foundations-2.6",
    "rel": "forbids",
    "to": "refused-18"
   },
   {
-   "from": "foundations-2.5",
+   "from": "foundations-2.8",
    "rel": "forbids",
    "to": "refused-9"
   },
@@ -5750,27 +5741,27 @@
    "to": "refused-17"
   },
   {
-   "from": "foundations-3.2b",
+   "from": "foundations-3.4",
    "rel": "forbids",
    "to": "refused-13"
   },
   {
-   "from": "foundations-3.2b",
+   "from": "foundations-3.4",
    "rel": "forbids",
    "to": "refused-21"
   },
   {
-   "from": "foundations-3.4a",
+   "from": "foundations-3.8",
    "rel": "forbids",
    "to": "refused-8"
   },
   {
-   "from": "foundations-3.4a",
+   "from": "foundations-3.8",
    "rel": "forbids",
    "to": "refused-9"
   },
   {
-   "from": "foundations-3.5",
+   "from": "foundations-3.9",
    "rel": "forbids",
    "to": "refused-16"
   },
@@ -5897,7 +5888,7 @@
   {
    "from": "front-loading-rule",
    "rel": "source",
-   "to": "foundations-3.2b"
+   "to": "foundations-3.4"
   },
   {
    "from": "front-loading-rule",
@@ -5977,7 +5968,7 @@
   {
    "from": "honest-advantage",
    "rel": "source",
-   "to": "foundations-5.5.7"
+   "to": "foundations-5.7"
   },
   {
    "from": "integrity-constraints",
@@ -6207,12 +6198,12 @@
   {
    "from": "land-and-remediation",
    "rel": "source",
-   "to": "foundations-3.7"
+   "to": "foundations-3.11"
   },
   {
    "from": "land-and-remediation",
    "rel": "source",
-   "to": "overview-4"
+   "to": "overview-3"
   },
   {
    "from": "ledger-ecosystem",
@@ -6357,7 +6348,7 @@
   {
    "from": "lifetime-reconstruction",
    "rel": "source",
-   "to": "overview-7"
+   "to": "overview-5"
   },
   {
    "from": "markets-vs-antimarkets",
@@ -6387,7 +6378,7 @@
   {
    "from": "markets-vs-antimarkets",
    "rel": "source",
-   "to": "overview-6"
+   "to": "overview-4"
   },
   {
    "from": "material-flow-value",
@@ -6497,7 +6488,7 @@
   {
    "from": "meme-tracing",
    "rel": "source",
-   "to": "overview-5"
+   "to": "overview-v0.40-§5"
   },
   {
    "from": "mutualism",
@@ -6547,7 +6538,7 @@
   {
    "from": "mutualism",
    "rel": "source",
-   "to": "foundations-5.6"
+   "to": "foundations-6.5"
   },
   {
    "from": "network-federation",
@@ -6622,7 +6613,7 @@
   {
    "from": "network-federation",
    "rel": "source",
-   "to": "overview-9"
+   "to": "overview-8"
   },
   {
    "from": "no-externalities",
@@ -6682,7 +6673,7 @@
   {
    "from": "no-externalities",
    "rel": "source",
-   "to": "foundations-3.3"
+   "to": "foundations-3.6"
   },
   {
    "from": "no-externalities",
@@ -6737,12 +6728,12 @@
   {
    "from": "no-taxation",
    "rel": "source",
-   "to": "foundations-5.4"
+   "to": "foundations-6.4"
   },
   {
    "from": "no-taxation",
    "rel": "source",
-   "to": "overview-4"
+   "to": "overview-3"
   },
   {
    "from": "non-fungibility",
@@ -6812,12 +6803,17 @@
   {
    "from": "non-fungibility",
    "rel": "source",
-   "to": "foundations-3.4a"
+   "to": "foundations-2.4"
   },
   {
    "from": "non-fungibility",
    "rel": "source",
-   "to": "foundations-5.6"
+   "to": "foundations-3.8"
+  },
+  {
+   "from": "non-fungibility",
+   "rel": "source",
+   "to": "foundations-6.5"
   },
   {
    "from": "onboarding-incentive",
@@ -6872,7 +6868,7 @@
   {
    "from": "onboarding-incentive",
    "rel": "source",
-   "to": "overview-7"
+   "to": "overview-5"
   },
   {
    "from": "onboarding-incentive",
@@ -6952,7 +6948,7 @@
   {
    "from": "one-account-per-person",
    "rel": "source",
-   "to": "overview-0"
+   "to": "overview-v0.40-§0"
   },
   {
    "from": "op-10",
@@ -7002,12 +6998,12 @@
   {
    "from": "op-10",
    "rel": "source",
-   "to": "foundations-3.2a"
+   "to": "foundations-3.3"
   },
   {
    "from": "op-10",
    "rel": "source",
-   "to": "foundations-3.3a"
+   "to": "foundations-3.7"
   },
   {
    "from": "op-10",
@@ -7087,7 +7083,7 @@
   {
    "from": "op-16",
    "rel": "source",
-   "to": "foundations-5.6"
+   "to": "foundations-6.5"
   },
   {
    "from": "op-16",
@@ -7157,7 +7153,7 @@
   {
    "from": "op-22",
    "rel": "source",
-   "to": "foundations-5.5.5"
+   "to": "foundations-5.5"
   },
   {
    "from": "op-22",
@@ -7232,7 +7228,7 @@
   {
    "from": "op-24",
    "rel": "source",
-   "to": "foundations-3.3a"
+   "to": "foundations-3.7"
   },
   {
    "from": "op-24",
@@ -7317,12 +7313,12 @@
   {
    "from": "op-4",
    "rel": "source",
-   "to": "foundations-5.5.3"
+   "to": "foundations-5.3"
   },
   {
    "from": "op-4",
    "rel": "source",
-   "to": "foundations-5.5.5"
+   "to": "foundations-5.5"
   },
   {
    "from": "op-4",
@@ -7352,7 +7348,7 @@
   {
    "from": "open-10",
    "rel": "open_under",
-   "to": "foundations-3.7"
+   "to": "foundations-3.11"
   },
   {
    "from": "open-11",
@@ -7672,12 +7668,12 @@
   {
    "from": "organisation-debit",
    "rel": "source",
-   "to": "foundations-2.5"
+   "to": "foundations-2.8"
   },
   {
    "from": "organisation-debit",
    "rel": "source",
-   "to": "foundations-3.2c"
+   "to": "foundations-3.5"
   },
   {
    "from": "organisation-debit",
@@ -7802,12 +7798,12 @@
   {
    "from": "physical-trace-test",
    "rel": "source",
-   "to": "foundations-2.5"
+   "to": "foundations-2.8"
   },
   {
    "from": "physical-trace-test",
    "rel": "source",
-   "to": "foundations-3.4"
+   "to": "foundations-3.8"
   },
   {
    "from": "physical-trace-test",
@@ -7947,7 +7943,12 @@
   {
    "from": "pledge-and-signal",
    "rel": "source",
-   "to": "foundations-3.0"
+   "to": "foundations-2.4"
+  },
+  {
+   "from": "pledge-and-signal",
+   "rel": "source",
+   "to": "foundations-2.5"
   },
   {
    "from": "pledge-and-signal",
@@ -7957,12 +7958,12 @@
   {
    "from": "pledge-and-signal",
    "rel": "source",
-   "to": "foundations-5.5.5"
+   "to": "foundations-5.5"
   },
   {
    "from": "pledge-and-signal",
    "rel": "source",
-   "to": "overview-6"
+   "to": "overview-4"
   },
   {
    "from": "pledge-and-signal",
@@ -8052,17 +8053,17 @@
   {
    "from": "pollution-making-vs-using",
    "rel": "source",
-   "to": "foundations-3.2b"
+   "to": "foundations-3.4"
   },
   {
    "from": "pollution-making-vs-using",
    "rel": "source",
-   "to": "foundations-5.2"
+   "to": "foundations-6.2"
   },
   {
    "from": "pollution-making-vs-using",
    "rel": "source",
-   "to": "overview-4"
+   "to": "overview-3"
   },
   {
    "from": "post-scarcity",
@@ -8147,7 +8148,7 @@
   {
    "from": "privacy-is-a-network-choice",
    "rel": "source",
-   "to": "foundations-2.6"
+   "to": "foundations-2.9"
   },
   {
    "from": "privacy-is-a-network-choice",
@@ -8302,7 +8303,7 @@
   {
    "from": "property-debit",
    "rel": "source",
-   "to": "foundations-2.4"
+   "to": "foundations-2.6"
   },
   {
    "from": "property-debit",
@@ -8387,7 +8388,7 @@
   {
    "from": "protocol-governance",
    "rel": "source",
-   "to": "foundations-2.6"
+   "to": "foundations-2.9"
   },
   {
    "from": "protocol-governance",
@@ -8472,7 +8473,7 @@
   {
    "from": "publish-own-workings",
    "rel": "source",
-   "to": "foundations-3.3a"
+   "to": "foundations-3.7"
   },
   {
    "from": "publish-own-workings",
@@ -8482,7 +8483,7 @@
   {
    "from": "publish-own-workings",
    "rel": "source",
-   "to": "overview-7"
+   "to": "overview-5"
   },
   {
    "from": "record-beats-estimate",
@@ -8552,7 +8553,7 @@
   {
    "from": "record-beats-estimate",
    "rel": "source",
-   "to": "overview-7"
+   "to": "overview-5"
   },
   {
    "from": "regulator-inversion",
@@ -8587,12 +8588,12 @@
   {
    "from": "regulator-inversion",
    "rel": "source",
-   "to": "foundations-5.3"
+   "to": "foundations-6.3"
   },
   {
    "from": "regulator-inversion",
    "rel": "source",
-   "to": "overview-4"
+   "to": "overview-3"
   },
   {
    "from": "retroactive-reweighting",
@@ -8672,12 +8673,12 @@
   {
    "from": "retroactive-reweighting",
    "rel": "source",
-   "to": "foundations-3.3"
+   "to": "foundations-3.6"
   },
   {
    "from": "retroactive-reweighting",
    "rel": "source",
-   "to": "foundations-3.3a"
+   "to": "foundations-3.7"
   },
   {
    "from": "retroactive-reweighting",
@@ -8742,7 +8743,7 @@
   {
    "from": "rival-sector-audit",
    "rel": "source",
-   "to": "foundations-3.3a"
+   "to": "foundations-3.7"
   },
   {
    "from": "rival-sector-audit",
@@ -8787,7 +8788,7 @@
   {
    "from": "self-work-identity",
    "rel": "source",
-   "to": "overview-1"
+   "to": "overview-3"
   },
   {
    "from": "service-credit",
@@ -8867,7 +8868,7 @@
   {
    "from": "service-credit",
    "rel": "source",
-   "to": "foundations-5.5.2"
+   "to": "foundations-5.2"
   },
   {
    "from": "service-credit",
@@ -8962,12 +8963,12 @@
   {
    "from": "statistical-coverage",
    "rel": "source",
-   "to": "foundations-3.3"
+   "to": "foundations-3.6"
   },
   {
    "from": "statistical-coverage",
    "rel": "source",
-   "to": "foundations-3.4"
+   "to": "foundations-3.8"
   },
   {
    "from": "statistical-coverage",
@@ -9047,7 +9048,7 @@
   {
    "from": "time-as-yardstick",
    "rel": "source",
-   "to": "foundations-3.4a"
+   "to": "foundations-3.8"
   },
   {
    "from": "trust-network",
@@ -9202,7 +9203,7 @@
   {
    "from": "trust-network",
    "rel": "source",
-   "to": "foundations-2.6"
+   "to": "foundations-2.9"
   },
   {
    "from": "trust-network",
@@ -9212,7 +9213,7 @@
   {
    "from": "trust-network",
    "rel": "source",
-   "to": "overview-0"
+   "to": "overview-v0.40-§0"
   },
   {
    "from": "unassigned-residual",
@@ -9302,7 +9303,7 @@
   {
    "from": "unassigned-residual",
    "rel": "source",
-   "to": "overview-7"
+   "to": "overview-5"
   },
   {
    "from": "unassigned-residual",
@@ -9387,7 +9388,7 @@
   {
    "from": "verification-ladder",
    "rel": "source",
-   "to": "overview-7"
+   "to": "overview-5"
   },
   {
    "from": "verification-ladder",

@@ -1,6 +1,6 @@
 ---
 title: The unassigned residual
-summary: A network says how much of a region's output it did not see as one subtraction, R = N − Y, computed and published whole; the leftover is debit on no account, it is never divided by a count of producers, a figure built from two incomplete readings carries a floor, ceiling or not-identified label, and the outside total must be a physical measurement.
+summary: A network says how much of a region's output it did not see as one subtraction, R = N − Y, computed and published whole; the leftover is debit on no account, it is never divided by a count of producers, a figure built from two incomplete readings has a floor, ceiling or not-identified label, and the outside total must be a physical measurement.
 type: mechanism
 ids: [§4.4]
 status: settled
@@ -23,7 +23,7 @@ edges:
   - {rel: tested_by, to: 06-simulation/residual-attribution/RESULTS.md}
   - {rel: tested_by, to: 06-simulation/residual-unravelling/RESULTS.md}
   - {rel: source, to: "Foundations §4.4"}
-  - {rel: source, to: "Overview §7"}
+  - {rel: source, to: "Overview §5"}
   - {rel: source, to: 00-strategy/open-problems/OP-28_dark_production_and_the_residual_denominator.md}
   - {rel: source, to: 00-strategy/open-problems/OP-26_coverage_and_closure.md}
 ---
@@ -100,3 +100,45 @@ Subsistence, gifts, barter, output held back for the money economy, and the same
 ---
 *Status: settled (the leftover rule) · OP-28 open (the extent register) · OP-24 (the constants)*
 *Source: `00-strategy/Aequitas_Foundations.md` §4.4; `Aequitas_Conformance.md` rows 13, 14, 14a, 14b, 14d, 15*
+
+---
+
+## The withdrawn per-head slice, and the production model that replaced it
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 4.4, on 2026-11-20. The words are unchanged.
+
+#### A7 still puts every producer in the books, and §4.1 is where that estimate comes from
+
+**A7 (universal accounting) requires an estimated position for every human whether they take part or not.** Withdrawing the per-head slice must therefore not leave an unsubscribed producer with no figure at all, **and it does not.**
+
+**§4.1 already names the source, and always did:** *a production model for their occupation, region and known activity, computed while excluding measured producers.* **That model is where A7's estimate comes from.** The per-head slice was a second and cruder route to the same place, and it is the one that goes.
+
+> **One property carries over unchanged, and the estimate breaks without it. The model is computed over the leftover, never over the whole population.**
+
+**Why that part cannot be dropped as well.** Computed over everybody, the rule rewards hiding: producers better than average install instruments to prove it and leave the pool, and producers worse than average stay unmeasured and receive an average their own absence pushed upward. **Computed over the leftover, the estimate gets worse for those who remain as the good ones leave. Staying unmeasured stops paying, and stops paying more the longer it lasts.**
+
+##### An example, with the numbers
+
+**A valley of 100 farms. Eighty subscribe and record 82,000 t between them. A satellite survey puts the valley at 88,000 t.** The same survey measured the twenty unsubscribed farms' land: **5,000 hectares between them, unevenly held.**
+
+| | |
+|---|---|
+| `N`, the valley total | **88,000 t** |
+| `Y`, what the eighty recorded | **82,000 t** |
+| **`R`, published whole** | **6,000 t** |
+| The leftover's rate over measured extent, 6,000 ÷ 5,000 | **1.2 t/ha** |
+
+| An unsubscribed farm | Its measured land | The withdrawn per-head slice | §4.1's production model |
+|---|---|---|---|
+| The largest | 600 ha | 6,000 ÷ 20 = **300 t** | 600 × 1.2 = **720 t** |
+| The smallest | 100 ha | **300 t** | 100 × 1.2 = **120 t** |
+| The other eighteen | 4,300 ha between them | **300 t each** | **5,160 t** between them |
+| **Total** | **5,000 ha** | **6,000 t** | **6,000 t** |
+
+**Both columns add to the same 6,000 t. Only one of them describes a farm.** The withdrawn rule gave a 100-hectare farm and a 600-hectare farm the same figure.
+
+> **⚠️ And the right-hand column is not settled either. Say so rather than trading one unaudited number for another.** A production model distributed by measured extent is the candidate repair registered as **OP-28 (residual denominator)**, and the run of 2026-08-31 measured where it fails. **Honest noise in the extent readings barely moves it** — a factor of 0.96 at 50% noise, because errors cancel across many producers. **A producer who deliberately declares half their real land defeats it**, returning the estimate to 1.33× the truth, which is exactly where the withdrawn rule sat.
+>
+> **The counter-argument is that the survey producing `N` also catches an under-declared extent. That is an argument and not a measurement, and nobody has run it.** Until somebody does, **a network's extent register is an unaudited lever and a network must publish it as one.**
+
+**What a joining producer gets, because withdrawing a number raises the question.** They get the production model's figure for every period they leave undisclosed, and they replace it with records for every period they document. **That is the same machinery as the lifetime reconstruction below, and it needed no per-head slice to work.**

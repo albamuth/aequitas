@@ -11,8 +11,8 @@ edges:
   - {rel: implies, to: property-debit}
   - {rel: implies, to: debit-tolerance}
   - {rel: implies, to: protocol-governance}
-  - {rel: source, to: "Foundations §2.5"}
-  - {rel: source, to: "Foundations §3.4"}
+  - {rel: source, to: "Foundations §2.8"}
+  - {rel: source, to: "Foundations §3.8"}
   - {rel: source, to: "Objections §0"}
 ---
 # The Physical-Trace Test
@@ -29,7 +29,7 @@ A screening question applied to every division problem in Aequitas. It came out 
 
 The project's recurring difficulty has never been measuring totals. A refinery consumed *X* joules; a team of nine built the bridge. **Totals are physically well-defined. Splits are where every predecessor system died** — Warren's storefront, Sraffa's negative values, ISO 14044's fallback to price.
 
-**The test has three answers, and the third should be tried first** (Foundations §2.5).
+**The test has three answers, and the third should be tried first** (Foundations §2.8).
 
 | Answer | When | What you do |
 |---|---|---|
@@ -37,12 +37,12 @@ The project's recurring difficulty has never been measuring totals. A refinery c
 | **Declare a convention** | A division is genuinely required and nothing in the world performed it | Name the rule in the documents and say it is a convention |
 | **Refuse to divide** | Nothing was divided in the world | Divide nothing in the books either. **Not a third kind of convention, because nothing is chosen** |
 
-**What this system divides, and how**, from Foundations §2.5:
+**What this system divides, and how**, from Foundations §2.8:
 
 | Being divided | Answer | The rule |
 |---|---|---|
 | A team's credit across its members | **Dissolves** | Each member is credited their own hours. Credit was never a share of the output |
-| One process's cost across its several outputs | **Refused** | The energy was spent entirely on both outputs. Every co-product carries the whole process cost against its own mass ([co-product-allocation](co-product-allocation.md)) |
+| One process's cost across its several outputs | **Refused** | The energy was spent entirely on both outputs. Every co-product has the whole process cost against its own mass ([co-product-allocation](co-product-allocation.md)) |
 | One parcel of one substance, split into parts | **Measure** | Mass is a physical trace, so the split is by mass, per dimension ([debit-vector](debit-vector.md)) |
 | An organisation's debit across its members | **Convention, on a measurable basis** | Hours worked, already recorded and already capped by IC-7 ([organisation-debit](organisation-debit.md)) |
 | The hours a floor activity counts for | **Convention, on a measurable basis** | Proof of life is the trace; the duration per activity is published ([debit-tolerance](debit-tolerance.md)) |
@@ -63,7 +63,7 @@ The project's recurring difficulty has never been measuring totals. A refinery c
 
 **A farmer spends 8 hours on one steer, which yields 250 kg of beef and 40 kg of hide.** The 8 hours left no trace saying which output they went to, and they did not need to: they were spent on the whole animal.
 
-| Output | Mass | Hours it carries per kg |
+| Output | Mass | Hours it has per kg |
 |---|--:|--:|
 | Beef | 250 kg | 8 ÷ 250 = **0.032 h/kg** |
 | Hide | 40 kg | 8 ÷ 40 = **0.200 h/kg** |
@@ -98,4 +98,4 @@ Both allocation rules rejected for [co-product-allocation](co-product-allocation
 
 ---
 *Status: settled*
-*Source: `00-strategy/Aequitas_Foundations.md` §2.5 (measurement and convention; what this system divides), §3.4 (resolution is opportunistic); `Aequitas_Objections.md` §0*
+*Source: `00-strategy/Aequitas_Foundations.md` §2.8 (measurement and convention; what this system divides), §3.8 (resolution is opportunistic); `Aequitas_Objections.md` §0*

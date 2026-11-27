@@ -1,0 +1,49 @@
+{
+ "A": {
+  "network": "A",
+  "F": 10,
+  "rho": 1.2,
+  "conforming": true,
+  "span_objects": [
+   "A.evtable",
+   "A.proc.append",
+   "A.proc.interim",
+   "A.proc.who",
+   "A.register",
+   "A.span"
+  ],
+  "n_span": 6,
+  "n_span_plus_F_rho": 8,
+  "n_F": 1,
+  "ratio_span_over_F": 6.0,
+  "ratio_with_F_rho_over_F": 8.0,
+  "ratio_with_F_rho_over_F_and_rho": 4.0,
+  "words_span": 179,
+  "words_F": 4,
+  "digits_F": 2
+ },
+ "B": {
+  "network": "B",
+  "F": 2,
+  "rho": 1.0,
+  "conforming": true,
+  "span_objects": [
+   "B.evidence",
+   "B.panel",
+   "B.proc",
+   "B.span"
+  ],
+  "n_span": 4,
+  "n_span_plus_F_rho": 6,
+  "n_F": 1,
+  "ratio_span_over_F": 4.0,
+  "ratio_with_F_rho_over_F": 6.0,
+  "ratio_with_F_rho_over_F_and_rho": 3.0,
+  "words_span": 110,
+  "words_F": 4,
+  "digits_F": 1
+ },
+ "floor_span_objects": 2,
+ "floor_ratio_over_F": 2.0,
+ "floor_ratio_with_F_rho_over_F_and_rho": 2.0
+}

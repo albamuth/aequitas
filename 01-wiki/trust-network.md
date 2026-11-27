@@ -29,9 +29,9 @@ edges:
   - {rel: constrained_by, to: "Conformance row 16d"}
   - {rel: open_under, to: OP-22}
   - {rel: open_under, to: OP-24}
-  - {rel: source, to: "Foundations §2.6"}
+  - {rel: source, to: "Foundations §2.9"}
   - {rel: source, to: "Foundations §4.0"}
-  - {rel: source, to: "Overview §0"}
+  - {rel: source, to: "Overview v0.40 §0"}
   - {rel: source, to: 00-strategy/papers/C2_TrustNetworks.md}
 ---
 # Trust network
@@ -77,7 +77,7 @@ edges:
 | **4.7** | It publishes its own workings, and settles disputes | [privacy-is-a-network-choice](privacy-is-a-network-choice.md), [dispute-resolution](dispute-resolution.md) |
 | **4.8** | It takes people in, it merges with other networks, and it can end | [onboarding-incentive](onboarding-incentive.md), [permanence-and-death](permanence-and-death.md) |
 
-**What is not prescribed.** How a network handles privacy, what technology it runs on, which laws it must satisfy, how it documents its own founding, how it audits its cost constants, which kinds of enrichment it ratifies, what its essential list holds, and how it governs itself are all the network's own design (Foundations §2.6, §2.3). **A special interest can control a network's research fund and its essential list.** Three things limit that: joining is voluntary, networks are many, and the rules are published. Each limit works only as far as a subscriber can leave, and a person who leaves a network leaves their life history with it. **What it must do is publish what it runs, so anybody can re-compute its claims** (A8).
+**What is not prescribed.** How a network handles privacy, what technology it runs on, which laws it must satisfy, how it documents its own founding, how it audits its cost constants, which kinds of enrichment it ratifies, what its essential list holds, and how it governs itself are all the network's own design (Foundations §2.9, §2.3). **A special interest can control a network's research fund and its essential list.** Three things limit that: joining is voluntary, networks are many, and the rules are published. Each limit works only as far as a subscriber can leave, and a person who leaves a network leaves their life history with it. **What it must do is publish what it runs, so anybody can re-compute its claims** (A8).
 
 ## An example, with the numbers
 
@@ -100,4 +100,4 @@ edges:
 
 ---
 *Status: settled (what a network is; its eight jobs) · OP-22 and OP-24 open (what an auditor must see; how constants are audited)*
-*Source: `00-strategy/Aequitas_Foundations.md` §2.6 (what this document answers, and what it does not), §4.0; `Aequitas_Overview.md` §0; `00-strategy/papers/C2_TrustNetworks.md`*
+*Source: `00-strategy/Aequitas_Foundations.md` §2.9 (what this document answers, and what it does not), §4.0; `Aequitas_Overview.md`, "What Aequitas changes"; `00-strategy/papers/C2_TrustNetworks.md`*

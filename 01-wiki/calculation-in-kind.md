@@ -8,7 +8,7 @@ edges:
   - {rel: open_under, to: OP-9}
   - {rel: source, to: 02-research/Neurath_calculation-in-kind.md}
   - {rel: source, to: 00-strategy/open-problems/OP-9_calculation_reply.md}
-  - {rel: source, to: "Overview §9"}
+  - {rel: source, to: "Overview §8"}
 ---
 # Calculation in Kind (Neurath)
 
@@ -34,7 +34,7 @@ The answers Aequitas has, and their honest strength:
 | No commensurable unit | Mass, energy, seconds — measurable identically everywhere | **Strong.** This is a real commensurating basis Neurath lacked. |
 | Calculation is intractable | [derived-ledger](derived-ledger.md) + modern compute; Neurath had neither | **Strong on tractability, weak on scale.** See C4. |
 | Knowledge is dispersed (Hayek) | [verification-ladder](verification-ladder.md) gathers locally, not centrally; [statistical-coverage](statistical-coverage.md) fills gaps | **Partial.** Hayek's point is about *tacit* knowledge, which sensors don't capture. |
-| Prices reveal preference | [enrichment](enrichment.md) carries preference; [debit-tolerance](debit-tolerance.md) handles allocation | **Weakest link.** Not yet worked out. Attack here first. |
+| Prices reveal preference | [enrichment](enrichment.md) has preference; [debit-tolerance](debit-tolerance.md) handles allocation | **Weakest link.** Not yet worked out. Attack here first. |
 
 **The fourth row is where the theory is most exposed.** Cost tells you what something *takes*, not what anyone *wants*. Aequitas needs a defensible answer to how scarce goods are allocated when cost alone doesn't rank claimants — and it currently doesn't have one.
 

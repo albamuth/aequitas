@@ -1,0 +1,60 @@
+N=200000 seed=20261123 grid 27 floors x 27 saturated fractions = 729 cells
+  F= 1.0 done  (   27s)
+  F= 1.5 done  (   54s)
+  F= 2.0 done  (   82s)
+  F= 2.5 done  (  109s)
+  F= 3.0 done  (  136s)
+  F= 3.5 done  (  163s)
+  F= 4.0 done  (  190s)
+  F= 4.5 done  (  217s)
+  F= 5.0 done  (  245s)
+  F= 5.5 done  (  272s)
+  F= 6.0 done  (  299s)
+  F= 6.5 done  (  326s)
+  F= 7.0 done  (  353s)
+  F= 7.5 done  (  381s)
+  F= 8.0 done  (  408s)
+  F= 8.5 done  (  435s)
+  F= 9.0 done  (  462s)
+  F= 9.5 done  (  489s)
+  F=10.0 done  (  517s)
+  F=10.5 done  (  544s)
+  F=11.0 done  (  571s)
+  F=11.5 done  (  598s)
+  F=12.0 done  (  626s)
+  F=12.5 done  (  653s)
+  F=13.0 done  (  680s)
+  F=13.5 done  (  708s)
+  F=14.0 done  (  735s)
+
+CLASS PER TEST (declared -> observed)
+
+  test axis s                     axis F                     cells failing of 729
+  1    invariant -> invariant ok    invariant -> invariant ok    0
+  2    invariant -> invariant ok    invariant -> invariant ok    0
+  3    invariant -> invariant ok    invariant -> invariant ok    0
+  4     monotone -> monotone  ok    invariant -> monotone  MISS   270
+  5    invariant -> invariant ok    invariant -> invariant ok    0
+  6     monotone -> monotone  ok    invariant -> monotone  MISS   27
+  7     monotone -> monotone  ok    invariant -> monotone  MISS   27
+  8     monotone -> sensitive MISS   invariant -> monotone  MISS   55
+  8b    monotone -> monotone  ok    invariant -> monotone  MISS   270
+  9     monotone -> monotone  ok    invariant -> monotone  MISS   27
+  10   invariant -> invariant ok    invariant -> invariant ok    0
+  11   invariant -> invariant ok    invariant -> invariant ok    0
+
+FLIP POINTS ON s (pass/fail change between two adjacent grid values, any floor)
+  4    6.60e-03..1.02e-02 pass->fail
+  6    0.00e+00..1.00e-05 fail->pass
+  7    0.00e+00..1.00e-05 fail->pass
+  8    0.00e+00..1.00e-05 pass->fail; 1.54e-05..2.38e-05 fail->pass
+  8b   6.60e-03..1.02e-02 pass->fail
+  9    0.00e+00..1.00e-05 fail->pass
+
+FLIP POINTS ON F (any saturated fraction)
+  8    1.0..1.5 fail->pass
+
+LEVEL CHECKS
+  L1 failing set at s = 0, per floor: [('6', '7', '8', '9'), ('6', '7', '9')]
+  L4 cells where all 12 pass: 378 of 729
+  L3 tests invariant on F: 6 of 12

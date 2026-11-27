@@ -11,7 +11,7 @@ edges:
   - {rel: open_under, to: OP-24}
   - {rel: related, to: open-problems}
   - {rel: related, to: op-24}
-  - {rel: source, to: "Foundations §3.3a"}
+  - {rel: source, to: "Foundations §3.7"}
   - {rel: source, to: "Objections OA3"}
   - {rel: source, to: 02-research/History_auditor-independence.md}
 ---
@@ -43,7 +43,7 @@ edges:
 
 [retroactive-reweighting](retroactive-reweighting.md) makes cost constants extraordinarily powerful. Whoever publishes the energetics of a process sets every [co-product-allocation](co-product-allocation.md) split in that sector — **backwards through all of history.** That is a capture surface, and it needs an answer that is not a standards body.
 
-**One channel closes for free, and it is worth claiming.** There is no market-dominating corporation to fund a favourable result, because [cost-not-price](cost-not-price.md) removes the profit that pays for captured science today. A network's own workers are credited for doing the work, and its subscribers carry the hours. A lab that works only under a pledge earns the backing and no credit (Foundations §4.5, §4.7). **The Enron-shaped failure cannot operate the same way here.**
+**One channel closes for free, and it is worth claiming.** There is no market-dominating corporation to fund a favourable result, because [cost-not-price](cost-not-price.md) removes the profit that pays for captured science today. A network's own workers are credited for doing the work, and its subscribers take on the hours. A lab that works only under a pledge earns the backing and no credit (Foundations §4.5, §4.7). **The Enron-shaped failure cannot operate the same way here.**
 
 **But the obvious fix introduces its mirror.** A general-membership trust network is dominated by the *consuming* side of any given good — everyone eats beef, few raise cattle. Its members therefore collectively benefit from beef's debit being **understated**. And the incentive to correct runs one way only:
 
@@ -72,7 +72,7 @@ Three supporting rules:
 
 - **Decentralized.** No authority, no standards body, no appointed reviewer. It is an incentive, not an enforcement rule.
 - **Self-funding.** The replication is work that a party with a real stake asks for or pledges for — it passes the universality criterion's maintainer question (*does this need a Paul Glover?*) without help. See [distributed-auditing](distributed-auditing.md).
-- **Already implied by an axiom.** [cost-not-price](cost-not-price.md) removes profit *in exchange* while explicitly preserving **competition on quality, artfulness and efficiency** (Foundations §5.1). Rival-sector audit is that competition applied to the cost model itself.
+- **Already implied by an axiom.** [cost-not-price](cost-not-price.md) removes profit *in exchange* while explicitly preserving **competition on quality, artfulness and efficiency** (Foundations §6.1). Rival-sector audit is that competition applied to the cost model itself.
 
 ## Why the co-op form is not the fix
 
@@ -107,4 +107,4 @@ See `../00-strategy/GLOSSARY.md#src-auditor-independence`.
 
 ---
 *Status: **WITHDRAWN as a mechanism, 2026-08-24.** Kept as the record of a proposal that does not hold. See the box at the top. The problem it answered is open — **OP-24**.*
-*Source: `00-strategy/Aequitas_Foundations.md` §3.3a; `Aequitas_Objections.md` OA3, OA10*
+*Source: `00-strategy/Aequitas_Foundations.md` §3.7; `Aequitas_Objections.md` OA3, OA10*

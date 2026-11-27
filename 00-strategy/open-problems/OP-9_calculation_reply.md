@@ -201,3 +201,39 @@ Move (a) defeats **Mises**: cost ≠ value, so the "no rational valuation" argum
 - **Objections v0.10:** OA8 (OP-9 / P5 preference revelation), OA2 (OP-10 weighting governance — the objective-function residue), the objective-function screening question.
 - **Overview v0.7:** §0, §6 (pledges vs signals), §9 (the calculation objection, plain-language).
 - **Open problems this reply *depends on*:** **OP-10** (the objective-function edge of §5, the Hayek residue of §6) and **OP-22** (public-flows privacy, which the pledge-transparency story rests on).
+
+---
+
+## Why a pledge is a better demand signal than a price
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 4.6, on 2026-11-20. The words are unchanged.
+
+#### Why a pledge is a better demand signal than a price
+
+**The standard objection is that without a price, nothing decides how much gets made or who gets it.** That objection rests on three assumptions, **and all three are false in a concentrated market.**
+
+| The assumption | What is actually the case |
+|---|---|
+| Scarcity is a physical fact the price reports | **Much scarcity is produced.** Supply is held back to hold the number up. |
+| Demand is a fact the price reports | **Demand is manufactured, at industrial scale.** That is what the advertising industry is for. |
+| So a price honestly reports what people want | **The same firms set supply and work on demand. The price partly reports its own producer.** |
+
+> **So the objection assumes the price is a clean instrument. It is not. Aequitas is not replacing an honest demand signal with a worse one. It is replacing a signal the seller helped write.**
+
+**What a pledge does that a price cannot: it cannot be advertised into existence.** It is drawn from hours the pledger worked, it is spent once, and it is public. **A firm can make you want something. A firm cannot put more hours in your day.**
+
+**And the lever is far more evenly spread, which is measurable.** Money's top tail reaches about **10⁶ times** the median. **Pledging power per day lived cannot exceed 24 ÷ F**, which is about **2.4 times** at a ten-hour floor, **and that is an absolute maximum nobody reaches** (§5.5.5). **Every living person holds some.** **This is the bound the project states. It is a bound on pledge budgets and not on what anybody consumes, and §5.5.5 says what it does and does not bound.**
+
+**The full argument, with Braudel's two layers and the worked examples, is in [`OP-9_calculation_reply.md`](OP-9_calculation_reply.md) and [`../01-wiki/pledge-and-signal.md`](../../01-wiki/pledge-and-signal.md).**
+
+> **⚠️ What this does not answer.** **Two people, one radicchio. Pledges say how many get grown. They do not say who gets the last one.** That is a distribution question with a separate answer — a queue, a lottery, or pledge-priority, decided where the physical thing is handed over (§5.5). **Cost states what a thing took. Who receives a physically scarce output is a different question, and this document deliberately does not settle it.**
+
+> **⚠️ And it does create a popularity contest.** Whoever is already liked attracts the most pledges. **That is a known open problem, not a new one.** The bound on it is that every pledge costs a real person a real hour from a finite budget.
+
+---
+
+## Tractability
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 3.3, on 2026-11-20. The words are unchanged.
+
+*Tractability is not speculative.* [Cockshott & Cottrell](https://en.wikipedia.org/wiki/Towards_a_New_Socialism) demonstrated that in-kind calculation at national scale is computationally feasible with sparse-matrix methods. Mises's objection was in-principle; the empirical scale objection has been answered by people who ran the arithmetic.

@@ -11,7 +11,7 @@
 2. **Read that one page.** Every page defines its terms at the top, states the rule, and shows it working with real numbers. The `summary` line is the one-sentence answer; the worked example is the proof.
 3. **Follow the edges before you speak.** In `graph.json`, `edges` are `{from, rel, to}`. Follow, in this order:
    - `forbids` edges *into* a `refused-proposal` node: if the question proposes that, **say which axiom refuses it and stop**. The edge comes from an axiom node or a section node; a section node has no file but lists the wiki pages that cite it under `pages`.
-   - `open_under`: if the page is open under an `OP-#`, **say the problem is open and name it.** Live OPs have their own pages (`op-4`, `op-10`, `op-16`, `op-22`, `op-24`, `op-28`); the rest are rows in `open-problems`. An OP node with no page carries the register's status text verbatim; read its row. Do not supply a plausible answer.
+   - `open_under`: if the page is open under an `OP-#`, **say the problem is open and name it.** Live OPs have their own pages (`op-4`, `op-10`, `op-16`, `op-22`, `op-24`, `op-28`); the rest are rows in `open-problems`. An OP node with no page has the register's status text verbatim; read its row. Do not supply a plausible answer.
    - `depends_on`: the rule cannot be stated without these. Read them if the question is *why*.
    - `constrained_by`: the integrity constraint or conformance row that bounds it.
    - `tested_by`: the simulation that measured it. Quote its figure with its setting (`F`, ρ, `k`).

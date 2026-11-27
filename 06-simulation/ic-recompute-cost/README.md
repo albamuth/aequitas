@@ -25,6 +25,8 @@ python ic_recompute_cost.py --full
 
 **9 self-tests, each able to fail. Needs only numpy.** `--full` measures a real 10⁸-event pass and takes about 15 seconds.
 
+**Layout sweep (2026-11-21).** `python layout_sweep.py --test` (6 self-tests), then `python layout_sweep.py --events 2e7 --reps 5`. Physical record width against fixed width, packed rows, memory only. Results: `LAYOUT_SWEEP_RESULTS.md`.
+
 ## The headline
 
 **A 10⁹-event log re-checks in about 1.6 minutes on one core**, at a rate flat across two orders of magnitude. **A stranger can afford it.**

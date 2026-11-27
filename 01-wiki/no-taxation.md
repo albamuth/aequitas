@@ -1,6 +1,6 @@
 ---
 title: No taxation
-summary: A civil servant's work is a service to the people who consented to it; the worker is credited and those people carry the hours in equal parts, so no credit moves to the city and there is nothing to collect.
+summary: A civil servant's work is a service to the people who consented to it; the worker is credited and those people take on the hours in equal parts, so no credit moves to the city and there is nothing to collect.
 type: consequence
 ids: [§5.4]
 status: provisional
@@ -10,8 +10,8 @@ edges:
   - {rel: depends_on, to: debit-tolerance}
   - {rel: depends_on, to: pledge-and-signal}
   - {rel: open_under, to: OP-1}
-  - {rel: source, to: "Foundations §5.4"}
-  - {rel: source, to: "Overview §4"}
+  - {rel: source, to: "Foundations §6.4"}
+  - {rel: source, to: "Overview §3"}
 ---
 # No Taxation
 
@@ -26,7 +26,7 @@ Taxation exists to do three jobs. Aequitas removes all three:
 
 | Job of taxation | Why it's unnecessary |
 |---|---|
-| **Fund public servants** | A civil servant's work is a [service](service-credit.md) to the people who consented to it. The worker is credited, and those people carry the hours in equal parts. There is no payroll to finance. |
+| **Fund public servants** | A civil servant's work is a [service](service-credit.md) to the people who consented to it. The worker is credited, and those people take on the hours in equal parts. There is no payroll to finance. |
 | **Fund infrastructure** | The work of keeping a road up is a service of the same kind, shared the same way. The road's creation cost stays on its holders, who are backed by the people who pledged for it ([front-loading-rule](front-loading-rule.md)). |
 | **Correct externalities** (Pigouvian) | [no-externalities](no-externalities.md) — harm is already priced in. Nothing left to correct. |
 | **Redistribute** | [debit-tolerance](debit-tolerance.md) provides the floor structurally, not by transfer. |
@@ -35,15 +35,15 @@ There is nothing to collect because there is no fungible thing that could be col
 
 ## An example, with the numbers
 
-A city worker mows verges for **1,000 hours** in a year. **10,000 residents** consented to the city's services. *(Illustrative digits, from Foundations §5.4.)*
+A city worker mows verges for **1,000 hours** in a year. **10,000 residents** consented to the city's services. *(Illustrative digits, from Foundations §6.4.)*
 
 | | |
 |---|--:|
 | The worker is credited | **1,000 h** |
-| Each consenting resident carries | 1,000 ÷ 10,000 = **0.1 h** |
-| A visitor who walks on the mown verge carries | **0 h** |
+| Each consenting resident takes on | 1,000 ÷ 10,000 = **0.1 h** |
+| A visitor who walks on the mown verge has | **0 h** |
 
-**No credit moves from a resident to the city.** The resident's part is a record of debit, like any other. A person who benefits without consenting carries nothing, because a debit lands on a person only by their own act or their acceptance (Foundations §2.4a, the consent rule).
+**No credit moves from a resident to the city.** The resident's part is a record of debit, like any other. A person who benefits without consenting has nothing, because a debit lands on a person only by their own act or their acceptance (Foundations §2.7, the consent rule).
 
 **Three things are left to the network and the municipality.**
 
@@ -63,9 +63,9 @@ Note this is *not* a libertarian claim. Aequitas keeps municipal government, pla
 
 ## Who games this
 
-The obvious question a skeptic asks: **who decides how many civil servants to credit?** Foundations §5.4 leaves the number of services to government and local law, and puts the hours on the residents who consented. That says who carries the hours. It does not say how much service is authorized. Without an allocation mechanism this becomes either unlimited (inflationary in real terms) or centrally decided (an authority, contra A8).
+The obvious question a skeptic asks: **who decides how many civil servants to credit?** Foundations §6.4 leaves the number of services to government and local law, and puts the hours on the residents who consented. That says who takes on the hours. It does not say how much service is authorized. Without an allocation mechanism this becomes either unlimited (inflationary in real terms) or centrally decided (an authority, contra A8).
 
-This is [service-credit](service-credit.md) / OP-1 again, and it means **§5.4's claim is currently downstream of the project's largest unsolved problem.** Don't present it as settled in public writing until OP-1 resolves.
+This is [service-credit](service-credit.md) / OP-1 again, and it means **§6.4's claim is currently downstream of the project's largest unsolved problem.** Don't present it as settled in public writing until OP-1 resolves.
 
 ## Depends on
 
@@ -81,4 +81,4 @@ This is [service-credit](service-credit.md) / OP-1 again, and it means **§5.4's
 
 ---
 *Status: provisional — depends on OP-1*
-*Source: `00-strategy/Aequitas_Foundations.md` §5.4*
+*Source: `00-strategy/Aequitas_Foundations.md` §6.4*

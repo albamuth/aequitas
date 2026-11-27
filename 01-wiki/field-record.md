@@ -12,9 +12,9 @@ edges:
   - {rel: implies, to: energy-accounting}
   - {rel: implies, to: mutualism}
   - {rel: open_under, to: OP-16}
-  - {rel: source, to: "Foundations §5.6"}
+  - {rel: source, to: "Foundations §6.5"}
   - {rel: source, to: "Foundations §2.1"}
-  - {rel: source, to: "Overview §9"}
+  - {rel: source, to: "Overview §8"}
   - {rel: source, to: "Objections OA0"}
   - {rel: source, to: 02-research/History_local-currency-experiments.md}
 ---
@@ -63,4 +63,4 @@ edges:
 
 ---
 *Status: settled (the three classes)*
-*Source: `00-strategy/Aequitas_Objections.md` OA0; `00-strategy/Aequitas_Foundations.md` §2.1 (the universality criterion asked of a maintainer), §5.6; `02-research/History_local-currency-experiments.md`*
+*Source: `00-strategy/Aequitas_Objections.md` OA0; `00-strategy/Aequitas_Foundations.md` §2.1 (the universality criterion asked of a maintainer), §6.5; `02-research/History_local-currency-experiments.md`*

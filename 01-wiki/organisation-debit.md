@@ -15,8 +15,8 @@ edges:
   - {rel: constrained_by, to: IC-7}
   - {rel: constrained_by, to: "Conformance row 2c"}
   - {rel: supersedes, to: OP-18}
-  - {rel: source, to: "Foundations §2.5"}
-  - {rel: source, to: "Foundations §3.2c"}
+  - {rel: source, to: "Foundations §2.8"}
+  - {rel: source, to: "Foundations §3.5"}
   - {rel: source, to: "Foundations §4.8"}
   - {rel: source, to: "Objections B19"}
 ---
@@ -33,7 +33,7 @@ edges:
 |---|---|
 | **Organisation** | Any account that is not a single verified human: a business, a co-operative, an institution, a public body. |
 | **Member** | A person who works for it during the period in question. |
-| **Acting for it** | Causing a debit on the organisation's own work. A member burning the organisation's fuel on its route caused that jointly. A member burning their own fuel on their own errand caused it alone, and carries it alone. |
+| **Acting for it** | Causing a debit on the organisation's own work. A member burning the organisation's fuel on its route caused that jointly. A member burning their own fuel on their own errand caused it alone, and has it alone. |
 | **The gate** | `D ≤ ρ·(C + P)`, checked at each transaction ([debit-tolerance](debit-tolerance.md)). |
 
 ## The rule
@@ -56,7 +56,7 @@ edges:
 | Each member's share of the hours | 2,000 ÷ 20,000 = **10%** |
 | Each member's share of the debit | 10% × 24,000 = **2,400 h** |
 
-**Now close the co-operative and open a new one with the same ten people.** Each still carries 2,400 h. Repeat the year and each carries 4,800 h. After ten rounds each carries 24,000 h. **The count never resets, so a shell chain escapes nothing.**
+**Now close the co-operative and open a new one with the same ten people.** Each still has 2,400 h. Repeat the year and each has 4,800 h. After ten rounds each has 24,000 h. **The count never resets, so a shell chain escapes nothing.**
 
 **It also does not make the gate bind**, because each round adds credit as well as debit. At `F` = 10 and ρ = 1.2:
 
@@ -88,4 +88,4 @@ edges:
 
 ---
 *Status: settled (a declared convention, checked 2026-09-09 against a metered delivery tailpipe)*
-*Source: `00-strategy/Aequitas_Foundations.md` §2.5 (the convention table), §3.2c, §4.8 (the organisation case at the money boundary); `Aequitas_Conformance.md` row 2c; `Aequitas_Objections.md` B19*
+*Source: `00-strategy/Aequitas_Foundations.md` §2.8 (the convention table), §3.5, §4.8 (the organisation case at the money boundary); `Aequitas_Conformance.md` row 2c; `Aequitas_Objections.md` B19*
