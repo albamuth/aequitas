@@ -19,8 +19,8 @@ edges:
   - {rel: tested_by, to: 06-simulation/ic-recompute-cost/RESULTS.md}
   - {rel: tested_by, to: 06-simulation/ic-recompute-cost/KSWEEP_RESULTS.md}
   - {rel: source, to: "Foundations §2.2"}
-  - {rel: source, to: "Foundations §3.3"}
-  - {rel: source, to: "Foundations §3.3a"}
+  - {rel: source, to: "Foundations §3.6"}
+  - {rel: source, to: "Foundations §3.7"}
 ---
 # Retroactive Re-weighting
 
@@ -90,4 +90,4 @@ The obvious exploit: **capture the weighting model.** If one body decides what a
 
 ---
 *Status: settled (principle) / contested (governance of the model)*
-*Source: `00-strategy/Aequitas_Foundations.md` §3.3, §3.3a*
+*Source: `00-strategy/Aequitas_Foundations.md` §3.6, §3.7*

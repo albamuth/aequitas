@@ -10,8 +10,8 @@ edges:
   - {rel: depends_on, to: retroactive-reweighting}
   - {rel: implies, to: no-taxation}
   - {rel: open_under, to: OP-10}
-  - {rel: source, to: "Foundations §5.3"}
-  - {rel: source, to: "Overview §4"}
+  - {rel: source, to: "Foundations §6.3"}
+  - {rel: source, to: "Overview §3"}
 ---
 # Regulator Inversion
 
@@ -57,4 +57,4 @@ The separation between *measuring* and *advising* must be specified. Linked dire
 
 ---
 *Status: settled (mechanism) / provisional (conflict-of-interest handling)*
-*Source: `00-strategy/Aequitas_Foundations.md` §5.3*
+*Source: `00-strategy/Aequitas_Foundations.md` §6.3*

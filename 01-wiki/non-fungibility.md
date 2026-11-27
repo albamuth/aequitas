@@ -1,6 +1,6 @@
 ---
 title: Non-fungibility
-summary: Every credit and debit is a unique record of one event; credit cannot be transferred, lent or traded, and only debit moves, attached to a thing.
+summary: Every credit, debit and pledge is a unique record of one event; credit cannot be transferred, lent or traded; backing from a pledge only rises and never changes hands; only debit moves, attached to a thing.
 type: axiom
 ids: [A3]
 status: settled
@@ -15,15 +15,16 @@ edges:
   - {rel: implies, to: pledge-and-signal}
   - {rel: source, to: "Foundations §1"}
   - {rel: source, to: "Foundations §2.3"}
-  - {rel: source, to: "Foundations §3.4a"}
-  - {rel: source, to: "Foundations §5.6"}
+  - {rel: source, to: "Foundations §2.4"}
+  - {rel: source, to: "Foundations §3.8"}
+  - {rel: source, to: "Foundations §6.5"}
 ---
 # Non-Fungibility
 
-> **Version:** 0.3
-> **Date:** 2026-11-19
+> **Version:** 0.4
+> **Date:** 2026-11-20
 
-> Every credit and debit is a unique, non-exchangeable record of a specific event. Credits cannot be transferred, traded, gambled, lent, or stolen. Only *debit* moves — and only by transferring the thing it is attached to.
+> Every credit, every debit and every pledge is a unique, non-exchangeable record of a specific event. Credits cannot be transferred, traded, gambled, lent, or stolen. A pledge is a grant of backing, and it is not a transaction. Backing only rises, and it never changes hands. Only *debit* moves — and only by transferring the thing it is attached to.
 
 ## What it is
 
@@ -35,6 +36,8 @@ Consequences of the asymmetry:
 - **No theft of credit** — a stolen record is meaningless; it names someone else.
 - **No speculation** — nothing has an exchange rate against anything.
 - **Debit does move**, but only attached to a thing. Hand over the car, hand over its accumulated debit ([property-debit](property-debit.md)).
+- **Backing does not move.** A [pledge](pledge-and-signal.md) is a grant of backing, drawn one hour for one hour from credit that the pledger earned. Backing that is awarded stays with the person. It cannot be taken back, reassigned, traded or lent, and a purchase takes nothing from it. A person has 30,000 h of backing and takes a thing that reads 500 h: their debit rises by 500 h, their backing stays 30,000 h, and the seller receives 0 h of it (Foundations §2.4).
+- **A pledge is not a transaction.** It is not a record of goods, of a service, or of enrichment, and it moves no debit. A reward given for a pledge is a gift, and its debit stays with the giver.
 
 ## Why it works this way
 

@@ -1,6 +1,6 @@
 ---
 title: Pollution from making stays with the maker
-summary: Pollution goes with the thing that causes it, to whoever uses that thing up; pollution from what a maker uses up stays permanently with the maker; pollution caused by using a thing belongs to whoever used it; a thing that will pollute when used carries that future pollution in physical units; and pollution that a thing's own material gives off in becoming that thing moves with the thing to whoever holds it.
+summary: Pollution goes with the thing that causes it, to whoever uses that thing up; pollution from what a maker uses up stays permanently with the maker; pollution caused by using a thing belongs to whoever used it; a thing that will pollute when used has that future pollution in physical units; and pollution that a thing's own material gives off in becoming that thing moves with the thing to whoever holds it.
 type: mechanism
 ids: [§3.2b]
 status: settled
@@ -16,9 +16,9 @@ edges:
   - {rel: constrained_by, to: "Conformance row 2"}
   - {rel: constrained_by, to: "Conformance row 2d"}
   - {rel: source, to: "Foundations §2.2"}
-  - {rel: source, to: "Foundations §3.2b"}
-  - {rel: source, to: "Foundations §5.2"}
-  - {rel: source, to: "Overview §4"}
+  - {rel: source, to: "Foundations §3.4"}
+  - {rel: source, to: "Foundations §6.2"}
+  - {rel: source, to: "Overview §3"}
   - {rel: source, to: 02-research/Ellerman_labor-theory-of-property.md}
 ---
 # Pollution from making stays with the maker; pollution from using belongs to the user
@@ -29,7 +29,7 @@ edges:
 > **Four lines govern every case, and one idea is behind all four: pollution goes with the thing that causes it, to whoever uses that thing up.**
 > **1.** Pollution from what a maker *uses up* to make a thing stays with the maker, permanently. Fuel, power and chemicals are the usual cases. That pollution never attaches to the thing the maker sells, and it never reaches a buyer.
 > **2.** Pollution caused by *using* a thing belongs to whoever uses it.
-> **3.** A thing that will pollute when it is used carries that future pollution as part of its debit, in physical units, and it moves with the thing.
+> **3.** A thing that will pollute when it is used has that future pollution as part of its debit, in physical units, and it moves with the thing.
 > **4.** Pollution that a thing's own material gives off in becoming that thing is part of the thing's debit, and it moves with the thing.
 
 ## The words this page uses
@@ -46,11 +46,11 @@ edges:
 
 **Line 1.** A maker is the last user of its fuel, its power and its chemicals, so line 1 is line 2 applied to a maker.
 
-- The farmer spread the fertiliser, so the farmer used it up. The farmer keeps the runoff, and the grocery buyer does not carry it.
-- The gold mine keeps the pollution of the fuel, the explosives and the chemicals it uses up. The ring's owner does not carry it. The waste rock is a different record, and line 4 covers it.
-- The refinery keeps the emissions of running the refinery. The petrol buyer does not carry them.
+- The farmer spread the fertiliser, so the farmer used it up. The farmer keeps the runoff, and the grocery buyer does not take it on.
+- The gold mine keeps the pollution of the fuel, the explosives and the chemicals it uses up. The ring's owner does not take it on. The waste rock is a different record, and line 4 covers it.
+- The refinery keeps the emissions of running the refinery. The petrol buyer does not take them on.
 
-**Line 2.** Whoever held the fuel parcel and burned it owns the CO₂. **A driver owns the tailpipe, not the carmaker.** The party the books can read is the party who *held the fuel*, never the party who *benefited from the journey*: a shop that fuels its own van carries every gram it burned, and its customers carry none.
+**Line 2.** Whoever held the fuel parcel and burned it owns the CO₂. **A driver owns the tailpipe, not the carmaker.** The party the books can read is the party who *held the fuel*, never the party who *benefited from the journey*: a shop that fuels its own van has every gram it burned, and its customers take on none.
 
 **Line 3 is the bookkeeping that makes line 2 workable.** A purchase is an event the books see; a combustion mostly is not. So the future emission is recorded at the hand-off, in litres, and stays attached to the litres. Sell the fuel on and it goes with the fuel. Burn it and it becomes ordinary consumption debit on the burner, permanently.
 
@@ -91,7 +91,7 @@ edges:
 
 **Lines 1 and 2 follow from A1 (materialism of cost).** Only people act. The miner burned the fuel, and the ring buyer did not. Charging the buyer for it would misattribute responsibility, which is [Ellerman's imputation principle](../02-research/Ellerman_labor-theory-of-property.md). **The cost of what a person used up never flows to somebody who did not use it up**, neither onward to a buyer nor back to the first human who ever built anything ([front-loading-rule](front-loading-rule.md)).
 
-**Lines 3 and 4 follow from A5 (cost, not price).** A4 (no externalities) asks who caused a consequence. A5 asks what a thing is made from, and who holds it. The 44 kg are 44% of the limestone that went into the kiln, so they are part of the material the cement consumed. They ride the cement as its material does, and a buyer takes them on by accepting the cement (Foundations §2.4a, the consent rule). **Line 4 never rests on the buyer having caused the firing.** A customer who orders a delivery carries none of the van's fuel, because the customer never held that fuel.
+**Lines 3 and 4 follow from A5 (cost, not price).** A4 (no externalities) asks who caused a consequence. A5 asks what a thing is made from, and who holds it. The 44 kg are 44% of the limestone that went into the kiln, so they are part of the material the cement consumed. They ride the cement as its material does, and a buyer takes them on by accepting the cement (Foundations §2.7, the consent rule). **Line 4 never rests on the buyer having caused the firing.** A customer who orders a delivery takes on none of the van's fuel, because the customer never held that fuel.
 
 ## An example, with the numbers
 
@@ -106,16 +106,16 @@ edges:
 
 **In plain words: the debit moves while the fuel is still liquid and stops moving the moment it is burned.** Spreading the 3.47 hours across 2,000 orders would put a cost into goods that did not consume it, which A5 forbids.
 
-**Electricity is the same rule and needs no rule of its own.** A generating company buys fuel, holds it, and burns it, so the emission is the company's, divided among its staff by hours worked. A household drawing 300 kWh a month carries only the labour the plant consumed per kilowatt-hour, about **0.03 hours**; a company burning gas that releases a million tonnes a year carries **50,000,000 hours**, 250,000 on each of 200 staff (Foundations §3.2b). **A coal plant becomes hard to staff and a wind farm easy, and nobody banned anything.**
+**Electricity is the same rule and needs no rule of its own.** A generating company buys fuel, holds it, and burns it, so the emission is the company's, divided among its staff by hours worked. A household drawing 300 kWh a month has only the labour the plant consumed per kilowatt-hour, about **0.03 hours**; a company burning gas that releases a million tonnes a year has **50,000,000 hours**, 250,000 on each of 200 staff (Foundations §3.4). **A coal plant becomes hard to staff and a wind farm easy, and nobody banned anything.**
 
 ## What this costs, stated
 
-**A consumer's ledger no longer moves when they shift washing from peak to overnight**, so the accounting has stopped supplying a demand-shaping signal. That signal now lives with the generator and with the people who pledge for clean generation (Foundations §3.2b, registered). **And no emission may be attributed by a supply contract.** A contract is paper, and A1 keeps paper off every ledger: **a record of CO₂ must come from a measurement of CO₂.**
+**A consumer's ledger no longer moves when they shift washing from peak to overnight**, so the accounting has stopped supplying a demand-shaping signal. That signal now lives with the generator and with the people who pledge for clean generation (Foundations §3.4, registered). **And no emission may be attributed by a supply contract.** A contract is paper, and A1 keeps paper off every ledger: **a record of CO₂ must come from a measurement of CO₂.**
 
 ## Two things line 3 is not
 
 - **Not part of the thing's cost.** A litre's creation cost and the CO₂ its burning will release are two separate lines on the debit vector ([debit-vector](debit-vector.md)). A5 is untouched.
-- **Not a second charge on top of end-of-life.** For a plastic bottle, line 3 and [end-of-life-debit](end-of-life-debit.md) describe one quantity recorded once: line 3 says how it travels, §3.6 says where it lands.
+- **Not a second charge on top of end-of-life.** For a plastic bottle, line 3 and [end-of-life-debit](end-of-life-debit.md) describe one quantity recorded once: line 3 says how it travels, §3.10 says where it lands.
 
 ## Depends on
 
@@ -127,4 +127,23 @@ edges:
 
 ---
 *Status: settled*
-*Source: `00-strategy/Aequitas_Foundations.md` §2.2 (A1 and A5 answer two different questions), §2.4a (consent), §3.2b (the four lines, the test for line 4, the delivery round, electricity), §5.2; `Aequitas_Conformance.md` rows 2, 2d*
+*Source: `00-strategy/Aequitas_Foundations.md` §2.2 (A1 and A5 answer two different questions), §2.7 (consent), §3.4 (the four lines, the test for line 4, the delivery round, electricity), §6.2; `Aequitas_Conformance.md` rows 2, 2d*
+
+---
+
+## A delivery round, with the numbers
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 3.2b, on 2026-11-20. The words are unchanged.
+
+##### A delivery round, with the numbers
+
+A grocery co-op of **ten members**, each working **2,000 hours** a year, buys **40 litres** of diesel and delivers **2,000 orders**. It sells 10 litres on to another haulier and burns the other 30. *(The 0.05 h/kg remediation rate is illustrative.)*
+
+| | CO₂ | In hours | Who holds it |
+|---|--:|--:|---|
+| The 10 litres sold on | 23.1 kg | 1.16 h | **The haulier who took the parcel** |
+| The 30 litres burned | 69.3 kg | **3.47 h** | **The co-op, permanently** |
+| Each member's share, 2,000 ÷ 20,000 = 10% | 6.93 kg | **0.347 h** | Each of the ten (§3.5) |
+| The 2,000 customers who received deliveries | **0 kg** | **0.00 h** | **Nobody. They never held the fuel** |
+
+**In plain words: the debit moves while the fuel is still liquid and stops moving the moment it is burned.** Spreading the 3.47 hours across 2,000 orders would put a cost into goods that did not consume it, which A5 forbids.

@@ -40,7 +40,7 @@ There is also a documented critique worth taking seriously: the book underweight
 
 **Saadia calls post-scarcity a choice about organisation. Six sources were read in 2026-11 to test how far that goes.** Writers on every side agree that some scarcity is made by rules: patents, licences, cartels, destroyed crops. None of them measures how much. Every source that looks at physical things says some shortage is real: energy, materials, land, a skilled person's time.
 
-**The project's own count sets the bar.** By the method of the United States, the world's working hours cover 0.63 of a typical US life for every person (Foundations §3.5). So the claim that people can already make more than they consume holds only if 37.5% of today's hours are waste that can be cut. For one person that is about 518 of 1,380 hours a year. The summary and the design of a run that measures it are in [`Problem_artificial-scarcity.md`](../02-research/Problem_artificial-scarcity.md).
+**The project's own count sets the bar.** By the method of the United States, the world's working hours cover 0.63 of a typical US life for every person (Foundations §3.9). So the claim that people can already make more than they consume holds only if 37.5% of today's hours are waste that can be cut. For one person that is about 518 of 1,380 hours a year. The summary and the design of a run that measures it are in [`Problem_artificial-scarcity.md`](../02-research/Problem_artificial-scarcity.md).
 
 ## Sources
 

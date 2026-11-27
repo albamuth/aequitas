@@ -9,7 +9,7 @@ edges:
   - {rel: depends_on, to: disparity-ceiling}
   - {rel: depends_on, to: onboarding-incentive}
   - {rel: source, to: "Foundations §4.5"}
-  - {rel: source, to: "Foundations §5.5.7"}
+  - {rel: source, to: "Foundations §5.7"}
 ---
 # Honest Advantage
 

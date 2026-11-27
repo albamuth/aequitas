@@ -14,8 +14,8 @@ edges:
   - {rel: tested_by, to: 06-simulation/stable-band/PLEDGE_BAND_RESULTS.md}
   - {rel: tested_by, to: 06-simulation/essentials-basket/RESULTS.md}
   - {rel: tested_by, to: 06-simulation/disparity-ceiling/RHO_SWEEP_ANCHOR_RESULTS.md}
-  - {rel: source, to: "Foundations §5.5.3"}
-  - {rel: source, to: "Foundations §5.5.5"}
+  - {rel: source, to: "Foundations §5.3"}
+  - {rel: source, to: "Foundations §5.5"}
   - {rel: source, to: "Objections §C"}
 ---
 # OP-4 — the debit-tolerance formula
@@ -41,7 +41,7 @@ edges:
 
 **At the US method the band is open at 10 and 14 hours a day, and closed at 2 hours on the broad essentials basket.** Re-measured on 2026-10-27 with each person's demand tied to the 1,380 h/yr anchor. The first run, on 2026-08-28, priced demand at 5,037 h/yr on the upper edge, so its edges were 3.65 times too high ([debit-tolerance](debit-tolerance.md)).
 
-| `F` | ρ\*(`F`) | Largest essentials basket the floor can carry | Against a median American lifestyle |
+| `F` | ρ\*(`F`) | Largest essentials basket the floor can cover | Against a median American lifestyle |
 |--:|--:|--:|--:|
 | 2 h/day | 1.017 | 742 h/yr | 0.54× |
 | 10 h/day | 0.330 | 1,205 h/yr | 0.87× |
@@ -54,7 +54,7 @@ edges:
 ## What is open
 
 1. **The formula.** The band was found by sweeping, not derived from the axioms. Component C9 is not started.
-2. **Pledging lowers the upper edge.** Committed pledges can double a network's gate, so the publishable upper edge is `ρ*(F) ÷ (1 + p)`. Re-measured with demand tied to 1,380 h/yr (`06-simulation/stable-band/RESULTS_PLEDGE_KAPPA.md`, 2026-10-31): at `F` = 10 it falls from 0.330 with no pledging to 0.165 at the one-for-one ceiling, and the broad essentials basket's band closes between `p` = 0.25 and `p` = 0.46 (Foundations §5.5.3). `p` is swept and not measured.
+2. **Pledging lowers the upper edge.** Committed pledges can double a network's gate, so the publishable upper edge is `ρ*(F) ÷ (1 + p)`. Re-measured with demand tied to 1,380 h/yr (`06-simulation/stable-band/RESULTS_PLEDGE_KAPPA.md`, 2026-10-31): at `F` = 10 it falls from 0.330 with no pledging to 0.165 at the one-for-one ceiling, and the broad essentials basket's band closes between `p` = 0.25 and `p` = 0.46 (Foundations §5.3). `p` is swept and not measured.
 3. **The childhood dial.** Whether a network credits a child's learning time moves the reachable ceiling from 2.400× to 2.085× at `F` = 10. It belongs here and with A8's list of always-creditable activities.
 4. **ρ\*'s absolute values inherit the weighting model and an illustrative capacity figure.** The shape is the result; the numbers are dated readings.
 5. **The other production methods are not measured.** At the German or Japanese ratio, counting every payer (0.836 – 0.873 of US labour), the envelope delivers 97% to 102% of wants. Whether the band opens at 2 h/day there is not measured: scaling the baskets gives a lower edge of 0.95 – 1.15 on the broad basket, and the upper edge has not been run. A run on those inputs is requested. On a ledger rebuilt to birth the edges equal the one-day edges when past and future demand are both 1,380 h/yr, and that equality is built in. `06-simulation/stable-band/RESULTS_KAPPA.md`.
@@ -69,4 +69,4 @@ edges:
 
 ---
 *Status: contested — band measured, formula not derived, pledge term swept only*
-*Source: `00-strategy/Aequitas_Foundations.md` §5.5.3, §5.5.5; `00-strategy/Aequitas_Objections.md` status board and §C test 8; `06-simulation/stable-band/`*
+*Source: `00-strategy/Aequitas_Foundations.md` §5.3, §5.5; `00-strategy/Aequitas_Objections.md` status board and §C test 8; `06-simulation/stable-band/`*

@@ -1,6 +1,6 @@
 # Aequitas — Acronym Registry & Glossary
 
-> **Version:** 0.8 · **Date:** 2026-11-19 · **Status:** canonical index
+> **Version:** 0.10 · **Date:** 2026-11-20 · **Status:** canonical index
 > **Why this exists:** the [external critique](#src-external-critique-2026-08-09) flagged abbreviation density (OP-#, C#, IC-#, A#, P#, §x.x) with no master index as the #1 accessibility barrier. This is that index, and the resolution target for the acronym-titling pass in `NEXT.md`.
 > **v0.3 (2026-08-23):** added the [Simulation, cohort, and data terms](#simulation-terms) table — the vocabulary the economy simulator introduced — and **four missing rows to the source index**, which had drifted behind `02-research/`: cross-country labour efficiency, the GDPR erasure note, and two new files on consumer segmentation and on labour/pollution intensity.
 > **v0.2 (2026-08-13):** added the [Research & academic terms](#research-terms) table — the outside vocabulary (economic theory, alternative-currency history, accounting method) used across `02-research/`, each with a plain definition, the research doc that best explains it, and an external authoritative (non-paywalled) source. Every definition below was checked against its linked source on 2026-08-13.
@@ -50,7 +50,7 @@ The fixed core. Do not re-litigate (see `CLAUDE.md`).
 |---|---|---|---|
 | <a id="a1"></a>**A1** | materialism of cost | Cost **is** material/energy flow. A credit is a record of time a person spent working, and **work is something a human being does for a human being: for another person, for many people, or for themself**: a product to be consumed, a service to be received, or enrichment. **Enrichment is knowledge, skill or culture that a person gains or passes on, and it benefits society as a whole.** What a person does only for their own rest or pleasure is not work. | Foundations §1 |
 | <a id="a2"></a>**A2** | time as measure | Time is a yardstick, not the substance; labour never rate-scaled *(amended v0.3)*. | Foundations §1 |
-| <a id="a3"></a>**A3** | non-fungibility | Credit is non-transferable; no medium of exchange. | Foundations §1 |
+| <a id="a3"></a>**A3** | non-fungibility | Credit is non-transferable; no medium of exchange. A pledge is a grant of backing and is not a transaction; backing only rises and never changes hands. | Foundations §1, §2.4 |
 | <a id="a4"></a>**A4** | no externalities | Two things, stated separately. **Coverage:** every consequence stays inside the accounting; nothing escapes. **Attribution:** it is assigned to whoever caused it and to nobody else — **never necessarily the product's ledger** — and where causation is unresolved it is held **explicitly unassigned** until an attribution witness exists. *(Eroded by OP-24 — see note.)* | Foundations §1 |
 | <a id="a5"></a>**A5** | **cost, not price** | A thing's cost is what was **consumed** to make it. Nothing is added (no margin, no profit in exchange) and nothing enters that the thing did not consume — so a durable asset is **never amortised into what it made** (§4.5). The figure is a dated estimate, not a verdict. *(Renamed in Foundations v0.21; it read "price ≡ cost", which contradicted §4.5. See Objections B8.)* | Foundations §1 |
 | <a id="a6"></a>**A6** | derived, not stored | The ledger is computed from the event log on demand. | Foundations §1 |
@@ -116,16 +116,16 @@ Series is non-contiguous (early merges left gaps at OP-2/12/13). Status taxonomy
 | <a id="op-14"></a>**OP-14** | cohort shopping | Joiners self-identify into a favourable cohort / floor. | Open |
 | <a id="op-15"></a>**OP-15** | ghost harvesting | Estimated credit accrues to non-joiners and the dead. | Open |
 | <a id="op-16"></a>**OP-16** | onerousness gap | Tedium/indignity have no material signature. | 🟠 Both halves reachable by pledges since 2026-09-18; neither measured |
-| <a id="op-17"></a>**OP-17** | joint production | Allocating a joint process's debit across co-products. | ✅ Closed — **re-closed 2026-09-03 by removing the division.** Every co-product carries the **whole** process cost against its own output mass. The earlier split rule was withdrawn after 36 honest methods measured 6.31× apart (B7) |
+| <a id="op-17"></a>**OP-17** | joint production | Allocating a joint process's debit across co-products. | ✅ Closed — **re-closed 2026-09-03 by removing the division.** Every co-product has the **whole** process cost against its own output mass. The earlier split rule was withdrawn after 36 honest methods measured 6.31× apart (B7) |
 | <a id="op-18"></a>**OP-18** | labour & team credit | Responsibility/labour split across co-products and teams. | ✅ Closed (B9). **The co-product half dissolved 2026-09-03**: labour is not split across outputs either, so the OP-18(α) convention is withdrawn. **The team half stands** |
 | <a id="op-19"></a>**OP-19** | saturated producer | What surplus production is for. | ✅ Resolved by pledges (B5) |
 | <a id="op-20"></a>**OP-20** | unobservable work | Crediting work that leaves no trace. | ✅ Closed (IC-7 + conservative weighting) |
 | <a id="op-21"></a>**OP-21** | media reproduction | Charging for infinitely-copyable media. | ✅ Dissolved (B3, front-loading) |
 | <a id="op-22"></a>**OP-22** | audit disclosure | The minimum zero-knowledge disclosure set. (C7) | 🔽 Load-bearing — gates the disparity ceiling & anti-arbitrage |
 | <a id="op-23"></a>**OP-23** | shared overhead | Attributing capital/overhead across co-products. | ✅ Closed — accrues to the asset (B8) |
-| <a id="op-24"></a>**OP-24** | understatement drift | Cost errors that favour subscribers have no funder. | 🔴 Open. Rival-audit fix withdrawn 2026-08-24; five requirements in Foundations §3.3a |
+| <a id="op-24"></a>**OP-24** | understatement drift | Cost errors that favour subscribers have no funder. | 🔴 Open. Rival-audit fix withdrawn 2026-08-24; five requirements in Foundations §3.7 |
 | <a id="op-25"></a>**OP-25** | illicit dumping | Abandonment/end-of-life attribution. | 🔽 New, minor (Level-2) |
-| <a id="op-28"></a>**OP-28** | residual denominator | What `(N − Y)` is divided by. A headcount where §2.5 requires a measurement. | 🟠 Open — candidate repair unmeasured |
+| <a id="op-28"></a>**OP-28** | residual denominator | What `(N − Y)` is divided by. A headcount where §2.8 requires a measurement. | 🟠 Open — candidate repair unmeasured |
 
 ---
 
@@ -162,26 +162,28 @@ Early problem list; several merged into the OP series.
 
 | Word | What it means | Do not say |
 |---|---|---|
-| <a id="backing"></a>**backing** | Hours other people have pledged to a person by name: `P` in the gate `D ≤ ρ·(C + P)`. A pledge *backs* whoever it names, and may be made to a fund, a company, a municipality or a prize; it backs a person only when distributed to one. *Whoever fulfils the pledge's conditions gets the backing.* Foundations §3.0, §4.6 | *room*, *debit-room*, *grants room* | <!-- struck-ok: the glossary names the struck words in order to say they are struck -->
-| <a id="balances"></a>**balances** (verb) | Credit stands against debit, up to ρ times: *the floor balances 4,380 h of debit a year*. Foundations §3.0 | *a balance* (noun) — a stored number that could be drawn down does not exist (A6, §3.5) |
-| <a id="may-carry"></a>**may still carry** | The gate's slack, `ρ·(C + P) − D`. Foundations §3.0 | *room left*, *headroom* | <!-- struck-ok: the glossary names the struck words in order to say they are struck -->
-| <a id="drawn-from"></a>**drawn from** | What a pledge is paid for with: the pledger's earned credit, one hour for one hour. Foundations §4.6 | *backed by credit* — "backing" is reserved for the person a pledge names | <!-- struck-ok: the glossary names the struck words in order to say they are struck -->
+| <a id="backing"></a>**backing** | Hours that pledges have awarded to a person: `P` in the gate `D ≤ ρ·(C + P)`. A pledge *backs* whoever it names, and may be made to a fund, a company, a municipality or a prize; it backs a person only when distributed to one. *Whoever fulfils the pledge's conditions gets the backing.* Backing only rises. It is not taken back, reassigned, traded or lent, and a purchase takes nothing from it. Foundations A3, §2.4, §2.5, §4.6 | *room*, *debit-room*, *grants room* | <!-- struck-ok: the glossary names the struck words in order to say they are struck -->
+| <a id="balances"></a>**balances** (verb) | Credit stands against debit, up to ρ times: *the floor balances 4,380 h of debit a year*. Foundations §2.5 | *a balance* (noun) — a stored number that could be drawn down does not exist (A6, §3.9) |
+| <a id="may-carry"></a>**may still take on** | The debit limit less the debit, `ρ·(C + P) − D`. Foundations §2.5. Until Foundations 1.2 this was *may still carry*. The author ruled on 2026-11-20 that *carry* is not used for a debit, because the everyday meaning of the word gets in the way | *room left*, *headroom* | <!-- struck-ok: the glossary names the struck words in order to say they are struck -->
+| <a id="debit-limit"></a>**debit limit** | The most debit a person may have: `ρ·(C + P)`. At ρ = 1.2, 146,000 h of credit and 30,000 h of backing give a debit limit of 211,200 h. Foundations §2.5 | *limit* alone. A new concept gets a compound term (ruled 2026-11-20) |
+| <a id="pledge-budget"></a>**pledge budget** | The hours a person may still pledge: all the credit they have earned, less the hours they have pledged already. Backing received adds nothing to it. Foundations §2.4 | *budget* alone |
+| <a id="drawn-from"></a>**drawn from** | What a pledge is paid for with: the pledger's earned credit, one hour for one hour. Foundations A3, §2.4 | *backed by credit* — "backing" is reserved for the person a pledge names | <!-- struck-ok: the glossary names the struck words in order to say they are struck -->
 
 ### Five terms from the consent and pollution rules (Foundations 0.72)
 
 | Word | What it means | Do not say |
 |---|---|---|
-| <a id="consent"></a>**consent** | A person's own act, or their recorded acceptance. A debit lands on a person only by one of the two. A hand-off the receiver agreed to, a service the receiver asked for, and a membership that lets somebody buy for them are each a record of consent. What counts as consent is each network's published rule. Foundations §1 (head), §2.4a | that a person *owes* a debit |
+| <a id="consent"></a>**consent** | A person's own act, or their recorded acceptance. A debit lands on a person only by one of the two. A hand-off the receiver agreed to, a service the receiver asked for, and a membership that lets somebody buy for them are each a record of consent. What counts as consent is each network's published rule. Foundations §1 (head), §2.7 | that a person *owes* a debit |
 | <a id="essential-care"></a>**essential care** | Work that a network counts as continuing another person's life, such as feeding an infant or treating an injury. It is credited to the carer and adds no debit to the person cared for. A network publishes its list, with an evidence rule for each entry. Foundations §4.2, §4.5 | — |
 | <a id="ticket"></a>**ticket** | A record that one person agreed, before an event, to take a share of what it will use up. The receivers of one service share its cost in equal parts, one for each ticket. Worked: 120 hours over 1,000 tickets is 0.12 hours each. A subscription to a network is a ticket in this sense. Foundations §4.5, §4.7 | — |
 | <a id="receiver"></a>**receiver** | A person who asked for a piece of work and confirms it. A service that is not essential counts as credit only when a receiver confirms it. Work that a pledge named, and that nobody asked to receive, earns backing and does not count as credit. Foundations §4.2, §4.6 | — |
-| <a id="own-pollution"></a>**a thing's own pollution** | Pollution that a thing's own material gives off in becoming that thing, where the make-up of the material fixes the amount. It rides the thing to whoever holds it. Worked: 100 kg of limestone gives off 44 kg of CO₂ as it becomes cement. Pollution from what a maker uses up, such as fuel, stays with the maker. Foundations §3.2b | — |
+| <a id="own-pollution"></a>**a thing's own pollution** | Pollution that a thing's own material gives off in becoming that thing, where the make-up of the material fixes the amount. It rides the thing to whoever holds it. Worked: 100 kg of limestone gives off 44 kg of CO₂ as it becomes cement. Pollution from what a maker uses up, such as fuel, stays with the maker. Foundations §3.4 | — |
 
 ## <a id="research-terms"></a>Research & academic terms — the outside vocabulary
 
 The economic-theory, historical, and accounting language that appears across `02-research/`. Each row gives a plain 1–3 sentence definition, the **research doc** that explains it in Aequitas's own terms, and an **external authoritative source** (all non-paywalled). Definitions were verified against the external source on 2026-08-13.
 
-The "in our research" links point to the **source index** just below — the single place that carries each research file's *versioned* filename. Every other document in the project links to these `#src-…` anchors, never to a research file directly, so a research-file version bump only ever needs updating **here**.
+The "in our research" links point to the **source index** just below — the single place that has each research file's *versioned* filename. Every other document in the project links to these `#src-…` anchors, never to a research file directly, so a research-file version bump only ever needs updating **here**.
 
 ### <a id="research-sources"></a>Research source index — the one place with the versioned filenames
 
@@ -214,20 +216,20 @@ The "in our research" links point to the **source index** just below — the sin
 | <a id="src-plastic-lca-and-cleanup-cost"></a>**Plastic LCA & cleanup** | Energy to make vs. recycle plastic, plus ocean-cleanup cost; anchors the permanent-pollution-debt result. | [Data_plastic-lca-cleanup_v0.2](../02-research/Data_plastic-lca-cleanup.md) |
 | <a id="src-external-critique-2026-08-09"></a>**External critique (2026-08-09)** | First outside review; it validated the risk register and set the Mises/Hayek-reply priority. | [Review_external-critique-2026-08-09_v0.2](../02-research/Review_external-critique-2026-08-09.md) |
 | <a id="src-cross-country-labour-efficiency"></a>**Cross-country labour efficiency** | Counting every payer, the US commands 15–20% more embodied labour per head than Germany, Sweden, France or Japan for a comparable standard. The CO₂ comparison (2.5–4×) counts households only and is not recomputed. What the simulator's locale dial must reproduce. | [Data_cross-country-labour-efficiency_v0.1](../02-research/Data_cross-country-labour-efficiency.md) |
-| <a id="src-consumer-segmentation-archetypes"></a>**Consumer segmentation & archetypes** | Where cohort profiles come from — household surveys carry quantities, marketing archetypes carry only names. **An archetype may name a cohort; it may never supply a number.** | [Data_consumer-segmentation-archetypes_v0.1](../02-research/Data_consumer-segmentation-archetypes.md) |
+| <a id="src-consumer-segmentation-archetypes"></a>**Consumer segmentation & archetypes** | Where cohort profiles come from — household surveys have quantities, marketing archetypes have only names. **An archetype may name a cohort; it may never supply a number.** | [Data_consumer-segmentation-archetypes_v0.1](../02-research/Data_consumer-segmentation-archetypes.md) |
 | <a id="src-labour-and-pollution-intensity"></a>**Labour & pollution intensity** | Turning survey dollars into hours, kilograms and megajoules: spend × intensity, the dollars cancel. Carries the price-split bias and why every figure it produces is a floor. | [Data_labour-and-pollution-intensity_v0.1](../02-research/Data_labour-and-pollution-intensity.md) |
-| <a id="src-gdpr-right-to-erasure"></a>**GDPR right to erasure** | Erasure is not absolute; three of Article 17's five exemptions apply, and the research exemption carries no time limit. Out of scope per §2.6 — checked anyway. | [Law_gdpr-right-to-erasure_v0.1](../02-research/Law_gdpr-right-to-erasure.md) |
+| <a id="src-gdpr-right-to-erasure"></a>**GDPR right to erasure** | Erasure is not absolute; three of Article 17's five exemptions apply, and the research exemption has no time limit. Out of scope per §2.9 — checked anyway. | [Law_gdpr-right-to-erasure_v0.1](../02-research/Law_gdpr-right-to-erasure.md) |
 
 ### <a id="simulation-terms"></a>Simulation, cohort, and data terms
 
-The vocabulary the economy simulator introduced. **Every row carries a hidden anchor**, so any document can link straight to a definition — e.g. `[cohort](GLOSSARY.md#term-cohort)`.
+The vocabulary the economy simulator introduced. **Every row has a hidden anchor**, so any document can link straight to a definition — e.g. `[cohort](GLOSSARY.md#term-cohort)`.
 
 | Term | Short definition | In our research | Authoritative source |
 |---|---|---|---|
 | <a id="term-cohort"></a>**Cohort** | A group of people the simulator treats as identical, sharing one consumer type, one birth period, and one locale. Carries a headcount rather than existing as separate individuals. | [segmentation](#src-consumer-segmentation-archetypes) | [Cohort (statistics)](https://en.wikipedia.org/wiki/Cohort_(statistics)) |
 | <a id="term-exemplar-consumer"></a>**Exemplar consumer** | The single modelled person who stands for a whole cohort. If 30% of the population is type A, the type-A exemplar's rows are the basis for 30% of everyone. | — | — |
 | <a id="term-headcount-weight"></a>**Headcount weight** | The column on an event-log row saying how many real people that row speaks for. At a weight of 1 the simulator models individuals. | — | — |
-| <a id="term-consumer-archetype"></a>**Consumer archetype** | One of twelve brand personalities (Innocent, Hero, Outlaw, Caregiver…) adapted from Jung by Mark & Pearson. **A naming device. It carries no consumption quantity and there is no evidence it predicts one.** | [segmentation §4](#src-consumer-segmentation-archetypes) | [Jungian archetypes](https://en.wikipedia.org/wiki/Jungian_archetypes) · [practitioner guide](https://octopusandson.com/marketing-archetypes-guide/) |
+| <a id="term-consumer-archetype"></a>**Consumer archetype** | One of twelve brand personalities (Innocent, Hero, Outlaw, Caregiver…) adapted from Jung by Mark & Pearson. **A naming device. It has no consumption quantity and there is no evidence it predicts one.** | [segmentation §4](#src-consumer-segmentation-archetypes) | [Jungian archetypes](https://en.wikipedia.org/wiki/Jungian_archetypes) · [practitioner guide](https://octopusandson.com/marketing-archetypes-guide/) |
 | <a id="term-brand-personality"></a>**Brand personality** | Aaker's five-dimension scale — sincerity, excitement, competence, sophistication, ruggedness. The nearest academically validated relative of the archetypes. Measures perception, not throughput. | [segmentation §4](#src-consumer-segmentation-archetypes) | [Wikipedia](https://en.wikipedia.org/wiki/Brand_personality) |
 | <a id="term-psychographic-segmentation"></a>**Psychographic segmentation** | Grouping people by values and motivation rather than by age or income. VALS and PRIZM are the working systems. | [segmentation §3](#src-consumer-segmentation-archetypes) | [VALS](https://www.strategicbusinessinsights.com/vals/) |
 | <a id="term-intensity"></a>**Intensity** | How much labour, pollution, or material sits behind one dollar of spending in a sector. **Spend × intensity = hours; the dollars cancel.** | [intensity](#src-labour-and-pollution-intensity) | [Input–output model](https://en.wikipedia.org/wiki/Input%E2%80%93output_model) |
@@ -303,3 +305,17 @@ The vocabulary the economy simulator introduced. **Every row carries a hidden an
 - **Research terms:** when a new `02-research/` stub introduces a term of art, add a row to [Research & academic terms](#research-terms) with a verified external source (non-paywalled).
 - **When a new acronym is coined:** add its row here *before* using it in a body doc, and give it an `<a id>` anchor.
 - **Source-of-truth docs:** Foundations (axioms, §), Conformance (numbered rows, IC-#), Objections (OP-#, P#, analysis A#/B#), Strategy §3 (C#). Titles here are convenience labels — the source doc's own statement governs.
+
+---
+
+## Words not to use for the baseline credit
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 5.5.2, on 2026-11-20. The words are unchanged.
+
+##### What this rules out saying
+
+| Do not say | Why it is wrong |
+|---|---|
+| *"a basic income"* | An income is paid by somebody to somebody. **Nothing is paid, and there is no payer.** |
+| *"a safety net"*, *"the dole"*, *"an entitlement"* | All three describe a claim on other people. **Credit is a record of the holder's own time and is a claim on nobody** (A3). |
+| *"the system supports people who cannot work"* | **Everyone alive is working, by this definition.** The floor does not distinguish between the busy and the idle, because keeping yourself alive takes the same hours either way. |

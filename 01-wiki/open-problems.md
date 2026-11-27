@@ -1,6 +1,6 @@
 ---
 title: Open problems OP-1 to OP-28
-summary: Every open problem the project has registered, its current status, the mechanism it sits under, and the paper or register section that carries it; five are live and have their own node page, the rest are dissolved, closed, answered or stated-not-worked.
+summary: Every open problem the project has registered, its current status, the mechanism it sits under, and the paper or register section that has it; five are live and have their own node page, the rest are dissolved, closed, answered or stated-not-worked.
 type: hub
 ids: []
 covers: [OP-1, OP-2, OP-3, OP-4, OP-5, OP-6, OP-7, OP-8, OP-9, OP-10, OP-11, OP-14, OP-15, OP-16, OP-17, OP-18, OP-19, OP-20, OP-21, OP-22, OP-23, OP-24, OP-25, OP-26, OP-27, OP-28]

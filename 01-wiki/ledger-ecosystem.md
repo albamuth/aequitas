@@ -66,3 +66,13 @@ It is [protocol-governance](protocol-governance.md) (A8) applied to infrastructu
 ---
 *Status: provisional*
 *Source: design session 2026-07-31*
+
+---
+
+## Convergence, and a monopoly earned by better methods
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 4.8, on 2026-11-20. The words are unchanged.
+
+**And convergence is deliberately out of scope as a capture problem**, for reasons worked in [`../01-wiki/ledger-ecosystem.md`](ledger-ecosystem.md). The short form: **a monopoly earned by better methods is not the monopoly capitalism produces**, because methods are published and replicable, so **the monopoly is over which method is used and never over who may propose one.** There is no moat, because there is no exclusion.
+
+> **⚠️ The watch item, stated as one rather than as a defence.** A monopoly earned on merit can stop being meritorious and keep the position. **The guard is publication plus replication, not competition** — so if publication ever weakens, the merit argument weakens with it.

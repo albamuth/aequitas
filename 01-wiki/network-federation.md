@@ -18,7 +18,7 @@ edges:
   - {rel: open_under, to: OP-10}
   - {rel: source, to: "Foundations §4.0"}
   - {rel: source, to: "Foundations §4.8"}
-  - {rel: source, to: "Overview §9"}
+  - {rel: source, to: "Overview §8"}
   - {rel: source, to: 00-strategy/open-problems/OP-27_parallel_implementation.md}
 ---
 # Networks federate by agreeing methods, not answers

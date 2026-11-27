@@ -1,0 +1,48 @@
+
+RE-WEIGHTING COST AGAINST RECORD-CHECK COST -- one generator, one machine
+machine   : AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD · Windows 10
+language  : Python 3.14.3 · numpy 2.5.1
+encoding  : flat numpy arrays, int32/int16/float32 -- no serialisation
+k         : 1, 3, 10 weighting dimension(s) collapsed per event
+accounts  : 1,000,000 · materials: 64 · chunk: 2,000,000 · seed: 41
+repetitions: 3, pass order flipped per repetition and per chunk
+
+  k = 1, 20,000,000 events ...
+    rep 0 (check first): check 1.679s  reweight 0.216s  ratio 0.129
+    rep 1 (reweight first): check 1.671s  reweight 0.212s  ratio 0.127
+    rep 2 (check first): check 1.680s  reweight 0.205s  ratio 0.122
+
+  k = 3, 20,000,000 events ...
+    rep 0 (check first): check 1.655s  reweight 0.690s  ratio 0.417
+    rep 1 (reweight first): check 1.666s  reweight 0.674s  ratio 0.405
+    rep 2 (check first): check 1.683s  reweight 0.681s  ratio 0.405
+
+  k = 10, 20,000,000 events ...
+    rep 0 (check first): check 1.709s  reweight 2.309s  ratio 1.351
+    rep 1 (reweight first): check 1.731s  reweight 2.229s  ratio 1.288
+    rep 2 (check first): check 1.685s  reweight 2.269s  ratio 1.347
+
+MEASURED  (medians over repetitions)
+  k         events   record check    re-weight    ratio    check rate   reweight rate
+  1     20,000,000          1.7 s        0.2 s    0.127      11.91 M/s    94,397,998/s
+  3     20,000,000          1.7 s        0.7 s    0.405      12.00 M/s    29,368,977/s
+ 10     20,000,000          1.7 s        2.3 s    1.347      11.71 M/s     8,816,276/s
+
+  'record check' is the EIGHT streaming constraints. IC-5 is a sort and
+  is carried separately, as the 2026-08-29 run reported it:
+    --stream-only: IC-5 DID NOT RUN. There is no all-nine ratio to
+    report here, and printing the streaming one under that name
+    would be the mislabelling this project keeps finding elsewhere.
+
+  widest ratio spread across repetitions: 0.0632
+  ratio at the largest size measured    : 1.347
+
+THE k SWEEP, at 20,000,000 events (least-squares line in k)
+  ratio, eight checks : -0.005 + 0.1353 per k   (largest gap from the line 0.0041)
+  re-weight seconds   : -0.011 + 0.228 per k
+  record-check seconds: 1.666 to 1.709 across k (it never reads the extra dimensions, so it should not move)
+
+AGAINST THE TWO PRIORS
+  this project's published prior : 1.0 - 5.0   INSIDE
+  @hemei, c55882, cross-generator: 0.27        measured here: 1.347
+

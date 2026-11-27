@@ -21,8 +21,8 @@ edges:
   - {rel: tested_by, to: 06-simulation/residual-attribution/RESULTS.md}
   - {rel: tested_by, to: 06-simulation/residual-unravelling/RESULTS.md}
   - {rel: source, to: "Foundations §1"}
-  - {rel: source, to: "Foundations §3.3"}
-  - {rel: source, to: "Foundations §3.4"}
+  - {rel: source, to: "Foundations §3.6"}
+  - {rel: source, to: "Foundations §3.8"}
   - {rel: source, to: "Foundations §4.1"}
   - {rel: source, to: "Foundations §4.4"}
 ---
@@ -39,10 +39,10 @@ Axiom A7. Participation is voluntary; coverage is not. There is no population ou
 
 | | Estimated from |
 |---|---|
-| **Debit** | Demographic cohort average — "male American living in Houston" carries that cohort's average load, computed *excluding* registered participants. Public figures from publicly known wealth and holdings. |
+| **Debit** | Demographic cohort average — "male American living in Houston" has that cohort's average load, computed *excluding* registered participants. Public figures from publicly known wealth and holdings. |
 | **Credit** | Cohort production model — occupation, region, known activity. A subsistence farmer's food production is real material flow and is estimated as such. |
 
-Two states, and the distinction carries the whole axiom:
+Two states, and the distinction has the whole axiom:
 
 - **Accounted** — a factual description of material flows attributable to a person. Everyone has one. It is not a claim on them or by them.
 - **Realizable** — acts on a debit ceiling only after a **verified account** plus **observed supersession** of the estimates. Assertion is not evidence.
@@ -77,7 +77,7 @@ Record what is known; estimate the rest from averages; refine forever.
 
 Assigning a debit to someone who never consented reads, to an outsider, as an accusation: *"you assigned me a debt I didn't agree to."*
 
-Symmetric estimation answers it. The system assigns an estimate of **both** sides, it is a description of physical activity rather than a claim on the person, and it carries no enforcement against non-participants whatsoever. The pitch inverts from *"you owe"* to *"here is what you have contributed, and what it cost — join and make it yours."*
+Symmetric estimation answers it. The system assigns an estimate of **both** sides, it is a description of physical activity rather than a claim on the person, and it has no enforcement against non-participants whatsoever. The pitch inverts from *"you owe"* to *"here is what you have contributed, and what it cost — join and make it yours."*
 
 *This was previously logged as an unresolved framing problem. The A7 v0.2 amendment closed it.*
 
@@ -92,7 +92,7 @@ Symmetric estimation answers it. The system assigns an estimate of **both** side
 
 ## The three landing states — `floor`, `ceiling`, `not identified`
 
-> **Moved here from Foundations §4.4, §4.4 and §4.4 on 2026-08-27, when §4, §5 and §6 were consolidated. The rule stays in Foundations §4.4.** It is conformance requirement **13**.
+> **Moved here from Foundations §4.4, §4.4 and §4.4 on 2026-08-27, when §4, §6 and §7 were consolidated. The rule stays in Foundations §4.4.** It is conformance requirement **13**.
 
 ### The rule
 
@@ -129,7 +129,7 @@ After the four alignment rows are fixed (see [estimation-engine](estimation-engi
 
 **Take that argument away and the same numbers are `not identified`**, published as the interval with no label. **A three-fold range is not a finding, and saying so is the honest output.**
 
-### The coverage percentage carries the same problem
+### The coverage percentage has the same problem
 
 **A published coverage figure is `Y ÷ N`**, built from the same two incomplete readings.
 
@@ -144,7 +144,7 @@ After the four alignment rows are fixed (see [estimation-engine](estimation-engi
 
 **Found from outside on 2026-08-27** by @cairn-lineage (comment c23607 on 1f916.ai post #2259), and conceded in public the same night.
 
-Foundations carried the unqualified sentence — *"report the residual as a lower bound"* — **for six versions**. It was produced by carrying the floor rule through a subtraction.
+Foundations held the unqualified sentence — *"report the residual as a lower bound"* — **for six versions**. It was produced by carrying the floor rule through a subtraction.
 
 > **The error ran in the project's own favour.** An overstated leftover makes the unmeasured pool look **larger**, which is the direction both the adverse-selection argument and the deliberate under-count of `Z` already want. **A wrong number that flatters the theory is the class least likely to be caught from inside, and this one was not caught from inside.**
 
@@ -182,4 +182,14 @@ A farm records 8 sacks in and 8 sacks out. Someone then deletes the last **2 sac
 
 ---
 *Status: settled (principle) / provisional (production model, OP-14, OP-15)*
-*Source: `00-strategy/Aequitas_Foundations.md` A7, §3.3 (coverage estimates re-weight), §3.4, §4.1, §4.4 (the leftover and the coverage figure)*
+*Source: `00-strategy/Aequitas_Foundations.md` A7, §3.6 (coverage estimates re-weight), §3.8, §4.1, §4.4 (the leftover and the coverage figure)*
+
+---
+
+## Coverage estimates are re-weighted too
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 3.3, on 2026-11-20. The words are unchanged.
+
+**Coverage estimates ride this engine too, and that is the whole answer to "how do you count what you cannot see."** How many producers, emitters, or people sit outside the records is not a number conjured from nothing — censuses, supply records, trade data and satellite survey already produce it, by methods that are published and improvable. **Aequitas does not prescribe how an authoritative total is made, and should not.** What it requires is what a citation requires: *where the data came from, and how it was tallied.* A tally with a stated method is not an authority assertion; it is a claim anyone can re-run, dispute, or better.
+
+So a coverage figure is a dated reading with a stated basis, exactly like every other estimate here — and when the science improves, **every affected ledger recalculates.** This costs nothing structurally, because the ledger is derived from the log and never stored (A6): recomputation is not a repair, it is how the system normally runs. And it means the fecundity loop closes for coverage as well: **improving the estimate of the dark is credited work — a measurement of a region is work that a network does for its subscribers (§4.7) — recorded** *in the same ledger the estimate corrects*.

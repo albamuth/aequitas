@@ -15,8 +15,8 @@ edges:
   - {rel: tested_by, to: 06-simulation/scenario-suite/RESULTS.md}
   - {rel: tested_by, to: 06-simulation/median-lifestyle/MEDIAN_LIFESTYLE_RESULT.md}
   - {rel: tested_by, to: 06-simulation/median-lifestyle/Q6.md}
-  - {rel: source, to: "Foundations §3.0"}
-  - {rel: source, to: "Foundations §3.5"}
+  - {rel: source, to: "Foundations §2.5"}
+  - {rel: source, to: "Foundations §3.9"}
   - {rel: source, to: "Overview §2"}
 ---
 # The books never balance, and must not
@@ -61,7 +61,7 @@ edges:
 
 ## The binding scarcity is material, and the honest form of that claim is narrow
 
-**One comparison looks like evidence and is not.** Setting credited labour (which includes the self-care floor) against the labour an economy needs cannot fail, because `F` is a value the network sets before a single worker is counted. Sleeping is credited work and it cannot lay cable. **That check was excluded, not restated** (Foundations §3.5).
+**One comparison looks like evidence and is not.** Setting credited labour (which includes the self-care floor) against the labour an economy needs cannot fail, because `F` is a value the network sets before a single worker is counted. Sleeping is credited work and it cannot lay cable. **That check was excluded, not restated** (Foundations §3.9).
 
 **The check that can fail asks about deployable hours**: working-age share × participation × hours per worker, against the 1,380 h/yr a median US lifestyle commands.
 
@@ -84,4 +84,4 @@ edges:
 
 ---
 *Status: settled*
-*Source: `00-strategy/Aequitas_Foundations.md` §3.0 (a ledger is three numbers that never cancel), §3.5 (the rule, the deployable-hours test, the 1,380 h/yr anchor)*
+*Source: `00-strategy/Aequitas_Foundations.md` §2.5 (a ledger is three numbers that never cancel), §3.9 (the rule, the deployable-hours test, the 1,380 h/yr anchor)*

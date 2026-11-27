@@ -7,7 +7,7 @@ status: settled
 edges:
   - {rel: related, to: field-record}
   - {rel: source, to: 02-research/Proudhon_mutualism.md}
-  - {rel: source, to: "Foundations §5.6"}
+  - {rel: source, to: "Foundations §6.5"}
 ---
 # Mutualism (Proudhon)
 
@@ -31,7 +31,7 @@ Proudhon called capital "dead labor" — already paid, essentially unproductive 
 
 - **The diagnosis.** Rent and interest as extraction rather than compensation is exactly [capitalism-cannot-function](capitalism-cannot-function.md), reached 186 years earlier.
 - **Cost-based exchange.** [cost-not-price](cost-not-price.md) is Proudhon's just price with the labor theory swapped for a material-flow theory ([material-flow-value](material-flow-value.md)).
-- **The possession/property split** maps closely onto [property-debit](property-debit.md): you may hold and use, but holding carries burden rather than yield.
+- **The possession/property split** maps closely onto [property-debit](property-debit.md): you may hold and use, but holding a thing adds debit, and it gives no yield.
 
 ## Where Aequitas diverges — and why it matters
 

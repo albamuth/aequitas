@@ -12,7 +12,7 @@ edges:
   - {rel: constrained_by, to: IC-7}
   - {rel: open_under, to: OP-24}
   - {rel: tested_by, to: 06-simulation/audits/RESULTS.md}
-  - {rel: source, to: "Foundations §3.3a"}
+  - {rel: source, to: "Foundations §3.7"}
   - {rel: source, to: "Foundations §4.3"}
   - {rel: source, to: "Foundations §4.7"}
   - {rel: source, to: 02-research/History_auditor-independence.md}

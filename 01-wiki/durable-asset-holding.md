@@ -15,12 +15,12 @@ edges:
   - {rel: constrained_by, to: IC-5}
   - {rel: constrained_by, to: "Conformance row 2a"}
   - {rel: constrained_by, to: "Conformance row 7a"}
-  - {rel: source, to: "Foundations §2.5"}
+  - {rel: source, to: "Foundations §2.8"}
   - {rel: source, to: "Foundations §3.2"}
   - {rel: source, to: "Foundations §4.5"}
   - {rel: source, to: "Overview §2"}
 ---
-# A durable asset carries its own making, shared by how long each person held it
+# A durable asset has its own making, shared by how long each person held it
 
 > **Version:** 0.1
 > **Date:** 2026-10-14
@@ -76,4 +76,4 @@ edges:
 
 ---
 *Status: settled*
-*Source: `00-strategy/Aequitas_Foundations.md` §2.5 (what this system divides), §3.2 (the two components of property debit), §4.5 (a durable asset carries its own making); `Aequitas_Conformance.md` rows 2a, 7a*
+*Source: `00-strategy/Aequitas_Foundations.md` §2.8 (what this system divides), §3.2 (the two components of property debit), §4.5 (a durable asset has its own making); `Aequitas_Conformance.md` rows 2a, 7a*

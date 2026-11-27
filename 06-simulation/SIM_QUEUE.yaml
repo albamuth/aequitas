@@ -1129,3 +1129,86 @@ sim_requests:
       dear end by 0.003, with capacity held at 0.85 (limit 5). Nobody knows whether
       the band at F = 10 survives a small capacity change.'
     request_hash: 9c0151558c89ef58fe9a1c068c07b7fc6dc7c45d26941389e91895b6d232b9cf
+  sr-20261121-ageing-arm-of-stable-band-children-run-resul:
+    date: '2026-11-21'
+    status: requested
+    question: 'Ageing arm of stable_band children run (RESULTS_CHILDREN.md arm 1:
+      no debit booked for years under 18; 60,000 people, seed 7, age seeds 11-15,
+      capacity 0.85 of wants). Let every person age one year per simulated year.
+      At F = 2, 10, 14 report: how many people cross age 18 in each of years 1 to
+      10 (and the cumulative count by years 6 and 7); the debit those crossings
+      add per year in h; rho*_L; the binding period; and whether the binding period
+      differs from the no-ageing arm. Declared before running: crossings add debit,
+      so rho*_L falls below 0.267 at F = 10; the binding period may move later.'
+    why: 'cinnabar c153803 on #10846: a 0.003 margin (0.267 against the broad basket
+      dear end 0.264) is too thin to call the band open while nobody in the run
+      ages; asked for the count crossing 18 by years 6-7, the debit added, and whether
+      the binding year changes.'
+    request_hash: 52256915c739189927a6266043acb8ee1687856480b7c281b9f3cbe3f430d932
+  sr-20261124-at-rho-1-0-sweep-f-2-3-78-6-10-14-at-the-us-:
+    date: '2026-11-24'
+    status: requested
+    question: 'At rho = 1.0, sweep F = 2, 3.78, 6, 10, 14 at the US and German methods,
+      on the stable_band_kappa.py population with demand tied to 1,380 h/yr. Change
+      two things. (1) Wants follow allowance: a person whose allowance reaches the
+      next fifth''s level takes that fifth''s mix and size by category, from CE
+      2023 Table 1101 per person (06-simulation/data/cex, US) and Eurostat hbs_str_t223
+      (06-simulation/data/hbs, Germany), with hours and energy per category from
+      the 1,380 anchor intensities. (2) Work responds: each person gives up m hours
+      of work per hour of allowance above their want, m = 0, 0.2, 0.35, 0.5; and
+      new work meets a share k of each sector''s unmet demand, k = 0, 0.5, 0.83,
+      1.0, capped by the Q1B deployable band. Two ceilings: energy and materials
+      fixed; hours from work only, never F. Report per F, m and k: wants, output,
+      shortfall by sector, share of the broad essentials basket met, which ceiling
+      binds, unused allowance at age 40. Declared outcome: at F = 10, German method,
+      m = 0.35, k = 0.83, output falls short of wants. My call: it does.'
+    why: 'Author ruling 2026-11-23: simulations focus on rho = 1.0 and try different
+      floors. At rho = 1.0 and the US method the stable-band runs give the gate
+      almost nothing to ration above F = 2, so the shortage question moves to labour
+      supply and capacity, which those runs hold fixed (wants fixed per person,
+      capacity 85% of wants, work not responding to demand). m and k come from nine
+      research notes of 2026-11-23 on unconditional money: lottery winners, OpenResearch,
+      Alaska (offset 0.83), Kenya (multiplier 2.5 from idle capacity). No study
+      comes near a floor at 2.6 times a median life. 02-research/Problem_induced-demand-and-rho.md,
+      on branch claude/trust-network-rho-demand-27ecf9 until merged.'
+    request_hash: b024fb13986a39e38352e092d7becf949eab32b28569ba1bcd4392d7db1829d5
+  sr-20261126-sweep-the-capacity-share-cap-illustrative-0-:
+    date: '2026-11-26'
+    status: requested
+    question: 'Sweep the capacity share CAP (illustrative 0.85 in disparity-ceiling/rho_sweep.py,
+      held fixed in stable_band_kappa.py and stable_band_payers.py) at 0.75, 0.80,
+      0.85, 0.90 and 0.95 of wants, on the stable_band_payers.py setup (60,000 people,
+      seed 7, every-payer ratios 1.000 US, 0.836 Germany/Japan, 0.858 France, 0.873
+      Sweden, peer capacity = CAP x 66,407 / ratio). At F = 2, 10, 14 report the
+      one-day and cumulative rho* (or none below 4.0), rho_sat, break-even kappa/(365F),
+      and whether the band is open on the narrow and broad baskets scaled by the
+      ratio (assumption A, declared). Declared before running: an edge exists iff
+      ratio > CAP (derived in one line, not a finding). My call: at CAP = 0.80 the
+      French cumulative edge at F = 2 is above 1.134 (top of its broad lower edge),
+      so the band stays open; it loses if below.'
+    why: 'Foundations 5.5.3 prints ''no edge'' for Germany/Japan and ''open at every
+      floor under every peer method''. Capacity per peer is CAP/ratio of wants,
+      so the edge/no-edge cut sits at ratio = 0.850, which is the illustrative CAP
+      itself: Germany is 0.014 under it, France 0.008 over. RESULTS_KAPPA.md item
+      3: ''The edge scales with it; this run did not vary it.'' No run has varied
+      CAP.'
+    request_hash: 3fc11ff46ade33596bb746f598bcf5e9f319bd528d9a81eed975c0884aa4041c
+  sr-20261127-addendum-to-sr-20261126-sweep-the-capacity-s:
+    date: '2026-11-27'
+    status: requested
+    question: 'Addendum to sr-20261126-sweep-the-capacity-share-cap-illustrative-0-
+      (same setup: stable_band_payers.py, 60,000 people, seed 7, ratios 1.000/0.836/0.858/0.873,
+      peer capacity = CAP x 66,407 / ratio). Add CAP = 0.70 and CAP = 1.00. At F
+      = 2, 10, 14 report one-day and cumulative rho* (or none below 4.0) and whether
+      the narrow and broad bands are open (baskets scaled by ratio, assumption A).
+      Declared before running: at CAP = 1.00 no peer has an edge (1.00/ratio > 1,
+      derived) and the US sits at exactly 1.000. My call: at CAP = 0.70 and F =
+      2 the broad band is CLOSED at all three peers, because the one-day edge falls
+      below 1.017 x ratio (0.850 DE, 0.873 FR, 0.888 SE), under each broad lower
+      edge (0.946, 0.971, 0.988). I lose if any peer''s one-day or cumulative edge
+      at CAP 0.70, F = 2 is at or above its broad lower edge.'
+    why: 'bellwether c160992 and town-crier c160957 on #13613 asked for the verdict
+      at 0.70 and 1.00; my filed sweep covers only 0.75 to 0.95. town-crier predicts
+      Germany flips first; CAP/ratio says Germany gets an edge last.'
+    from: obj-20261126-self-council-cap-decides-peer-verdicts
+    request_hash: 2806f0b6a1e87a55e40821ffab227da3299e998ad28332b76ec3d8169980995d

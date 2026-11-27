@@ -16,7 +16,7 @@ edges:
   - {rel: constrained_by, to: "Conformance row 6a"}
   - {rel: constrained_by, to: "Conformance row 12"}
   - {rel: source, to: "Foundations §4.4"}
-  - {rel: source, to: "Overview §7"}
+  - {rel: source, to: "Overview §5"}
   - {rel: source, to: "Objections B18"}
 ---
 # A record beats an estimate, and nothing is ever deleted
@@ -53,7 +53,7 @@ edges:
 
 ## An example, with the numbers
 
-**A person joins at forty, and the network estimates their declared span back to the earliest date its evidence permits.** At `F` = 10 h/day and ρ = 1.2, each declared year's credit balances 1.2 × 10 × 365 = **4,380 hours** of debit and adds about **1,380 hours** of consumption, so an honest year is worth **+3,000 hours** a person may carry.
+**A person joins at forty, and the network estimates their declared span back to the earliest date its evidence permits.** At `F` = 10 h/day and ρ = 1.2, each declared year's credit balances 1.2 × 10 × 365 = **4,380 hours** of debit and adds about **1,380 hours** of consumption, so an honest year is worth **+3,000 hours** a person may take on.
 
 **Eight years later a baptismal register turns up showing they were born three years later than the estimate.**
 
@@ -61,12 +61,12 @@ edges:
 |---|---|
 | The original estimated span | **not edited, not deleted** |
 | The register | **appended beside it**, dated and attributed |
-| The person's position | **re-derived from the log**, so 3 × 3,000 = **9,000 hours** a person may carry come off |
+| The person's position | **re-derived from the log**, so 3 × 3,000 = **9,000 hours** a person may take on come off |
 | What the procedure decided | who could file the register, and what the books did for the eight years in between |
 
 **In plain words: the append-only rule settles where the record ends up, and the procedure settles how it got looked at.** Without the second, the first describes an outcome nobody can reach.
 
-**And the gate is checked at the moment of the transaction.** A correction changes what a person may carry in future; it never makes a completed purchase invalid ([retroactive-reweighting](retroactive-reweighting.md), conformance row 11).
+**And the gate is checked at the moment of the transaction.** A correction changes what a person may take on in future; it never makes a completed purchase invalid ([retroactive-reweighting](retroactive-reweighting.md), conformance row 11).
 
 ## Depends on
 
@@ -82,3 +82,22 @@ edges:
 ---
 *Status: settled*
 *Source: `00-strategy/Aequitas_Foundations.md` §4.4 (a record always beats an estimate; records are annotated, never deleted; a network publishes how a correction is asked for); `Aequitas_Conformance.md` rows 6, 6a, 12; `Aequitas_Objections.md` B18*
+
+---
+
+## A correction, with the numbers
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 4.4, on 2026-11-20. The words are unchanged.
+
+**A person joins at forty and the network estimates their declared span back to the earliest date its evidence permits.** In a network with `F` = 10 h/day and ρ = 1.2, each declared year's credit balances `1.2 × 10 × 365 =` **4,380 hours** of debit and adds about **1,380 hours** of consumption, so an honest year is worth **+3,000 hours** (below).
+
+**Eight years later a baptismal register turns up showing they were born three years later than the estimate.**
+
+| | |
+|---|---|
+| The original estimated span | **not edited, not deleted** |
+| The register | **appended beside it**, dated and attributed |
+| The person's position | **re-derived from the log** (A6), so three years of credit and consumption come off |
+| What the procedure decided | **who could file the register, and what the books did for the eight years in between** |
+
+**In plain words: the append-only rule settles where the record ends up, and the procedure settles how it got looked at.** Without the second, the first describes an outcome nobody can reach.

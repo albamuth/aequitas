@@ -32,7 +32,7 @@ edges:
 | **Credit** | A record that a person spent an hour of their life on work. It belongs to one person and never moves ([non-fungibility](non-fungibility.md)). |
 | **Trust network** | The organisation that keeps the books, publishes which activities it credits, and checks claims (Foundations §4.0). |
 | **The three names** | Production, [service](service-credit.md) and [enrichment](enrichment.md). An activity is creditable if it is at least one of the three (Foundations §2.3). |
-| **Hand-off** | One person giving another a physical thing. The debit riding with the thing goes too (Foundations §2.4). |
+| **Hand-off** | One person giving another a physical thing. The debit riding with the thing goes too (Foundations §2.6). |
 
 ## What it is
 
@@ -72,7 +72,7 @@ A workshop of **10 people** spends **40 hours each** making **200 toasters**, us
 
 ## Who games this
 
-- **Claiming hours for things that were never made.** Nothing counts until a receiver accepts the output, and the receiver pays for every unit they accept. A colluding receiver can sign for phantom toasters, but then carries 2 kg of phantom debit each, and IC-7 caps what any account can claim at 24 hours a day. The residue is collusive hand-offs manufacturing gross hours, which is OP-1.
+- **Claiming hours for things that were never made.** Nothing counts until a receiver accepts the output, and the receiver pays for every unit they accept. A colluding receiver can sign for phantom toasters, but then has 2 kg of phantom debit each, and IC-7 caps what any account can claim at 24 hours a day. The residue is collusive hand-offs manufacturing gross hours, which is OP-1.
 - **Calling a dull or dangerous job "production" to earn more.** There is no more to earn. The name decides whether the hour counts, never how much. Backing for unwanted work comes from people pledging more for it ([pledge-and-signal](pledge-and-signal.md)).
 
 ## Depends on
@@ -82,7 +82,7 @@ A workshop of **10 people** spends **40 hours each** making **200 toasters**, us
 ## Consequences
 
 - [property-debit](property-debit.md) — what the receiver takes on at the hand-off
-- [debit-tolerance](debit-tolerance.md) — every counted hour raises what the gate lets a person carry
+- [debit-tolerance](debit-tolerance.md) — every counted hour raises what the gate lets a person take on
 
 ---
 *Status: settled*

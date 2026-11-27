@@ -14,9 +14,9 @@ edges:
   - {rel: implies, to: permanence-and-death}
   - {rel: implies, to: dispute-resolution}
   - {rel: source, to: "Foundations §1"}
-  - {rel: source, to: "Foundations §3.0"}
+  - {rel: source, to: "Foundations §2.5"}
   - {rel: source, to: "Foundations §3.1"}
-  - {rel: source, to: "Foundations §3.3"}
+  - {rel: source, to: "Foundations §3.6"}
 ---
 # Derived Ledger
 

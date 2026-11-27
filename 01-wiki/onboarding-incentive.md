@@ -15,7 +15,7 @@ edges:
   - {rel: tested_by, to: 06-simulation/scenario-suite/RESULTS.md}
   - {rel: source, to: "Foundations §4.4"}
   - {rel: source, to: "Foundations §4.8"}
-  - {rel: source, to: "Overview §7"}
+  - {rel: source, to: "Overview §5"}
 ---
 # Onboarding Incentive
 
@@ -60,7 +60,7 @@ The "try it" account: answer questions about yourself and watch your assigned de
 
 ## Consequences
 
-- [debit-tolerance](debit-tolerance.md) — what a new account can carry while it resolves
+- [debit-tolerance](debit-tolerance.md) — what a new account can take on while it resolves
 
 ## Open questions
 

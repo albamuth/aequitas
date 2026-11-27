@@ -7,7 +7,7 @@ status: settled
 edges:
   - {rel: related, to: field-record}
   - {rel: source, to: 02-research/Technocracy_energy-accounting.md}
-  - {rel: source, to: "Foundations §5.6"}
+  - {rel: source, to: "Foundations §6.5"}
 ---
 # Energy Accounting (Technocracy Inc.)
 
@@ -61,3 +61,42 @@ Technocracy had a simpler system, real popular attention, and organized funding,
 
 ---
 *Status: reference — external history. Treat as a cautionary case, not a precedent.*
+
+---
+
+## Electricity, worked through
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 3.2b, on 2026-11-20. The words are unchanged.
+
+> **Electricity, worked through — and it needs no rule of its own.** Electricity looks like the hard case and is not. **A generating company buys fuel, holds it, and burns it.** Line 1 puts the emission on the company, and §3.5 makes that its members' debit, divided by the hours each worked. **The consumer never held the fuel, so no emission reaches them.**
+>
+> **Terms used here.** A **grid** is the wired network joining several generators to many consumers. A **base load** is the steady demand a plant runs continuously to meet. **Dispatch** is starting or stopping a plant to follow demand through the day.
+>
+> **What a kilowatt-hour has, then.** The same thing every other output has: **the labour and materials the process consumed, read against its own output** (§3.8). **How many engineer-hours per kilowatt-hour delivered. How many driver-hours brought coal to the plant.** The fuel's combustion is not in that figure, because combustion is consumption debit and §3.2 makes consumption debit permanent on whoever caused it.
+>
+> **Capital is not in it either.** A reactor's construction cost sits on the asset and is shared among its holders by how long each held it (§4.5). **It never divides into the kilowatt-hours.** This is the barn and the beef, in a power station.
+>
+> #### An example, with the numbers
+>
+> A generating company runs **nuclear for its base load, wind to augment it, and gas turbines that start and stop as demand moves.** In one year it employs **200 people at 2,000 hours each** and delivers **4 TWh**. It burns gas releasing **1,000,000 tonnes** of CO₂. *(All digits illustrative.)*
+>
+> | | | Who holds it |
+> |---|--:|---|
+> | Total staff hours | 400,000 h | — |
+> | **What a kilowatt-hour has** | 400,000 ÷ 4×10⁹ = **0.0001 h/kWh** | **The consumer**, with the kWh |
+> | A household drawing 300 kWh a month | **0.03 h** | The household |
+> | The year's combustion, at 0.05 h/kg | **50,000,000 h** | **The company, permanently** |
+> | Each member's share, 1 ÷ 200 | **250,000 h** | Each of the 200 (§3.5) |
+>
+> **In plain words: the household's electricity is nearly free in the ledger, and the coal-burner's staff are ruined by it.** That is the intended result and not a defect. **A company burning fossil fuel today moves that cost onto everybody else; here it cannot, so it has it.**
+>
+> **Two things follow, and neither needs a rule.**
+>
+> - **A fossil generator becomes hard to staff and a clean one easy.** Nobody has to forbid coal. **The people who would have to run the plant have what it emits.**
+> - **The cushion is pledges, and it is the ordinary one.** A community that wants power pledges toward it, which backs the generator's members, permanently (§4.6, §4.5). **A generator society will not pledge for is a generator society will not staff.**
+>
+> **Transmission losses stay with the generator and the network operator**, and now trivially so: that power was never handed to anyone, and the fuel that made it was theirs. **Worked: at a 7% loss, generators burn fuel for `300 ÷ 0.93 =` 323 kWh so that 300 kWh arrives. The 23 kWh difference is theirs.**
+>
+> **What this rules out.** A physical emission may not be attributed by a **commercial supply agreement**. An agreement is a paper claim, not matter or energy, and A1 (materialism of cost) says paper claims never appear on any ledger. **A record of CO₂ must come from a measurement of CO₂.**
+>
+> **⚠️ What it costs, stated rather than buried.** A consumer's own ledger no longer moves when they shift a load from peak to overnight, **so the accounting has stopped supplying a demand-shaping signal.** It has not disappeared: the generator has the debit and builds storage and renewables, and communities pledge for clean generation (§4.6). **But demand-shaping is now a signals-and-pledges question rather than an accounting one, and this document does not claim otherwise.** Registered.

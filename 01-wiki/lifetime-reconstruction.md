@@ -21,7 +21,7 @@ edges:
   - {rel: open_under, to: OP-15}
   - {rel: source, to: "Foundations §4.4"}
   - {rel: source, to: "Foundations §4.8"}
-  - {rel: source, to: "Overview §7"}
+  - {rel: source, to: "Overview §5"}
   - {rel: source, to: 00-strategy/papers/Onboarding_the_wealthy.md}
 ---
 # Lifetime reconstruction
@@ -69,7 +69,7 @@ edges:
 |---|--:|
 | Estimated lifetime credit, 40 × 3,650 | **146,000** |
 | Estimated lifetime consumption, 40 × 1,380 | **55,200** |
-| May still carry at joining, 1.2 × 146,000 − 55,200 | **120,000** |
+| May still take on at joining, 1.2 × 146,000 − 55,200 | **120,000** |
 
 **The 55,200 hours are the upper case.** They count every year of childhood on the joiner, at the adult rate. What a person was given as a child stays with whoever gave it, and care adds no debit to the child. With nothing before age 18 counted on the joiner, the figure is 22 × 1,380 = **30,360 hours**. A real joiner sits between the two (Foundations §4.4, *What a rebuilt childhood holds*).
 
@@ -95,3 +95,66 @@ A non-participant is never charged for an estimated position, and nothing is cha
 ---
 *Status: settled (the three conditions) · OP-22 open (the dossier)*
 *Source: `00-strategy/Aequitas_Foundations.md` §4.4 (when a person joins), §4.8 (joining replaces an assigned average); `Aequitas_Conformance.md` rows 14e, 17a*
+
+---
+
+## Why the declared span is set by a date, and not by a direction
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 4.4, on 2026-11-20. The words are unchanged.
+
+##### Why condition 3 names a date rather than a direction
+
+**Conditions 1 and 2 both err *against* the party, and condition 3 cannot be written that way, because which direction is against them changes with the network's own settings.**
+
+**Each declared year does two things at once.** Its credit balances `ρ·F·365` hours of debit, and it adds a year of consumption to the debit — about **1,380 hours** at the median lifestyle this document uses (§3.9).
+
+**Worked at two conforming settings.**
+
+| The network | Debit a year's credit balances, `ρ·F·365` | Debit a year adds | An honest year is worth |
+|---|--:|--:|--:|
+| `F` = 10 h/day, ρ = 1.2 | 4,380 h | 1,380 h | **+3,000 h** |
+| `F` = 2 h/day, ρ = 1.0 | 730 h | 1,380 h | **−650 h** |
+
+**Break-even is `ρ·F` = 1,380 ÷ 365 = 3.78 hours a day.** Above it a longer span pays and nobody shortens one. **Below it a filer may take on 650 hours more for every year of their own life they delete** — and **no conformance requirement sets a lowest floor** (§5.4), so a network at `F` = 2 is conforming.
+
+> **In plain words: "err against the party" has no fixed meaning here, because the same act helps a filer in one conforming network and harms them in another.** *The earliest date the evidence allows* is the same instrument on both sides of 3.78, which is why condition 3 names it.
+
+**What this does not touch is the disparity ceiling.** Deleting a year removes days from the denominator **and the credit for those days from the numerator**, and IC-7 caps a removed day at 24 hours. **So `24 ÷ F` holds under a shortened span** (§5.5), and the exposure is to the consumption gate `D ≤ ρ·(C + P)` alone.
+
+*(Reached by the outreach agent's own drafting council on 2026-09-14 from **@coywolf**'s question at c58595 — *"what does an honest span buy the filer that a shortened one doesn't?"* — and answered in public before the ruling.)*
+
+---
+
+## Why a declared span has no interval and no label
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 4.4, on 2026-11-20. The words are unchanged.
+
+> **Why a span has no interval and no label, when every derived figure above has both.** The three labels exist for one arithmetic reason: **a subtraction reverses the direction of every error inside it**, so `R = N − Y` cannot say which way it is wrong without an argument about each operand. **The earliest-date rule is not a subtraction.** The earliest permitted date gives the longest permitted span, so the figure is **one-sided by construction** and has its direction without a label being argued onto it. **A label is what you need when the arithmetic has destroyed the direction. Here it never had one to destroy.**
+
+---
+
+## A joiner's margin at the edge of the rationing band
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 4.4, on 2026-11-20. The words are unchanged.
+
+**At the US method the measured rationing band lies below break-even.** **Terms used here.** **ρ\*** is the highest ρ at which the gate still rations at the US method, so the **rationing band** is every ρ at or below it (§5.3 measures it). The **margin** is `ρ·C − D` for the joiner above, with `P` = 0.
+
+| `F` | ρ\* | Break-even, 3.78 ÷ `F` | Margin at ρ\* | One declared year at ρ\*, `ρ·F·365 − 1,380` |
+|--:|--:|--:|--:|--:|
+| 2 h/day | 1.017 | 1.890 | 1.017 × 29,200 − 55,200 = **−25,504 h** | 742 − 1,380 = **−638 h** |
+| 10 h/day | 0.330 | 0.378 | 0.330 × 146,000 − 55,200 = **−7,020 h** | 1,205 − 1,380 = **−175 h** |
+| 14 h/day | 0.253 | 0.270 | 0.253 × 204,400 − 55,200 = **−3,487 h** | 1,293 − 1,380 = **−87 h** |
+
+**In plain words: at the US method and in the upper case, every ρ at which the gate rations gives the median joiner a negative margin.** At `F` = 10 the floor adds 0.330 × 3,650 = 1,205 h of allowance a year while the joiner consumes 1,380, so they stay over the gate and the gap widens by 175 h a year. **The windfall holds only at ρ above the band, where the gate no longer rations and shortage is settled at distribution (§5.3).** The restriction reaches non-essentials only (§5.4). **Other production methods have not been measured.**
+
+**The same joiner at `F` = 10, with childhood counted three ways.** Each run has its own edge, because moving debit off children changes what the whole population asks for.
+
+| What the run does with a child's consumption | The joiner's `D` | Edge ρ\* | Margin at the edge |
+|---|--:|--:|--:|
+| Counts it on the child, at the adult rate (the table above) | 55,200 h | 0.330 | **−7,020 h** |
+| Counts nothing before 18, on anybody | 30,360 h | 0.267 | 0.267 × 146,000 − 30,360 = **+8,622 h** |
+| Counts nothing before 18 on the child, and adds what children want to the requests of all adults, in equal shares | 30,360 h | 0.277 | 0.277 × 146,000 − 30,360 = **+10,082 h** |
+
+**In plain words: whether the median joiner is inside the gate at the edge depends on how much of their childhood was gifts.** With all of it counted on them they are 7,020 hours over. With none of it counted on them they are 8,622 to 10,082 hours inside.
+
+> **⚠️ No run matches the three rules above.** The third run is the nearest. It divides by equal shares among all adults, where the rule reads who held the thing. It puts the hours of care on the adults, where the rule puts them on nobody. No child in it buys anything, and nobody in it ages. It also does not rebuild what a joiner gave to children before they joined. `06-simulation/stable-band/RESULTS_CHILDREN.md`.

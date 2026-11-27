@@ -8,7 +8,7 @@
 **URL:** [Theodore Schick (Wikipedia)](https://en.wikipedia.org/wiki/Theodore_Schick) · [the book (Goodreads)](https://www.goodreads.com/book/show/41756.How_to_Think_about_Weird_Things)
 **Local copy:** none. **The book is not open-access. Buy or borrow a copy before quoting it directly.**
 
-> **⚠️ This is an attribution, not a confirmed provenance.** The three criteria entered this project through the **Open Fair Credit Standard (OFCS)**, and which book they came from was not written down at the time. The author remembers a philosophy-of-science book and not its title. **This is the nearest published match and the document says so.** See "What is still unresolved" below.
+> **⚠️ This is an attribution, not a confirmed provenance.** The three criteria come from the author's earlier, unpublished work, and which book they came from was not written down at the time. The author remembers a philosophy-of-science book and not its title. **This is the nearest published match and the document says so.** See "What is still unresolved" below.
 
 ---
 
@@ -67,12 +67,32 @@
 
 **Schick and Vaughn is the only one of the four that carries all three ideas in one list.** That is the whole of the argument for it, and it is circumstantial.
 
-**How to close it.** Ask the author what they were reading when the OFCS criteria were written. **A memory is better evidence here than a match.**
+**How to close it.** Ask the author what they were reading when the criteria were first written. **A memory is better evidence here than a match.**
 
 ---
 
 ## Where this leaves Foundations
 
-**§2.1 now names Schick and Vaughn, shows the three-way mapping, states the two criteria that were dropped and why, and marks the attribution as the nearest match rather than a confirmed source.** That is the honest form.
+**Foundations §2.1 states the three criteria, and one footnote names Schick and Vaughn as the nearest published set.** The mapping and the two criteria that were dropped are below.
 
-**If the real source turns out to be something else, the criteria do not change.** They have been in use since OFCS and do real work in their own right. **What would change is one paragraph of §2.1 and this file.**
+**If the real source turns out to be something else, the criteria do not change.** They were in use before Aequitas and do real work in their own right. **What would change is one footnote of §2.1 and this file.**
+
+---
+
+## How the three criteria map to Schick and Vaughn
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 2.1, on 2026-11-20.
+
+**These are adapted from the philosophy of science.** The nearest published set is the **criteria of adequacy** of [Theodore Schick and Lewis Vaughn](https://en.wikipedia.org/wiki/Theodore_Schick), in *How to Think About Weird Things* (1994), which judges a hypothesis on five things: **testability, fruitfulness, scope, simplicity, and conservatism.**
+
+**Aequitas takes three of the five and renames them.**
+
+| Schick and Vaughn | Here | What the rename does |
+|---|---|---|
+| **Scope** — how much diverse phenomena it covers | **Universality** | Sharpened from *"covers a lot"* to *"covers everything, with no exception"* |
+| **Testability** | **Decentralization** | Narrowed to *who* may test it. A claim anyone can re-run without permission |
+| **Fruitfulness** — it predicts new phenomena | **Fecundity** | Widened from prediction to upkeep. **A mechanism must pay its own maintainer from inside the system** |
+
+**Two are deliberately dropped.** *Simplicity* is not claimed — the accounting is not simple. **And *conservatism*, which asks how well a hypothesis fits established belief, is the one criterion this project cannot use**, because the whole proposal is that established belief about cost is wrong.
+
+> **This attribution is the nearest match, not a confirmed source.** Which book the three criteria came from was not recorded at the time.

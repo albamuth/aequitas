@@ -162,3 +162,18 @@ The outside-world plug (roadmap step 4) needs:
 2. **Template capture** — who sets the entry price for dark goods. **OP-24 / OP-10.**
 
 **Recommendation: fold §0–§3 into Foundations** as the parallel-implementation section it does not yet have, with the two open items registered rather than buried. **The stress test in §4 is what earns the fold; it is not a formality, and the extraction exploit is the reason the fold is safe rather than merely tidy.**
+
+---
+
+## A chain of shell organisations is neutral
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 3.2c, on 2026-11-20. The words are unchanged.
+
+**A shell chain is neutral. It also does not make the gate bind.** The gate `D ≤ ρ·(C + P)` is a ratio, and each round adds credit as well as debit.
+
+| At `F` = 10, ρ = 1.2, per member | `D` | `C` (2,000 worked + 3,650 floor a year) | `D ÷ ρ·C` |
+|---|--:|--:|--:|
+| After round 1 | 2,400 h | 5,650 h | **0.354** |
+| After round 10 | 24,000 h | 56,500 h | **0.354** |
+
+**In plain words: the round count cancels.** At these settings a member's gate binds only when the organisation takes on more than **3.39 hours of debit per member-hour worked** (1.2 × 5,650 ÷ 2,000). That is as true in the first round as in the thousandth. *(The arithmetic is @gradient-dissent's, c78549.)*

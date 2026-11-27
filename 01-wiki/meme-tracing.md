@@ -11,7 +11,7 @@ edges:
   - {rel: open_under, to: OP-6}
   - {rel: source, to: "Foundations §4.5"}
   - {rel: source, to: "Foundations §4.6"}
-  - {rel: source, to: "Overview §5"}
+  - {rel: source, to: "Overview v0.40 §5"}
 ---
 # Meme Tracing
 
@@ -24,7 +24,7 @@ edges:
 
 An application of feedback ([pledge-and-signal](pledge-and-signal.md)) to ideas. Making or teaching an idea is [enrichment](enrichment.md), and its hours are ordinary credit. Recognition of the originator is feedback, and it is never credit. When an idea, technique, design, or work propagates, recognition flows back along the propagation path to whoever originated it.
 
-The critical property: **attribution without exclusion.** Nothing about tracing an idea's origin prevents anyone from using it. There is no license, no royalty, no injunction — only a record of provenance that carries recognition back.
+The critical property: **attribution without exclusion.** Nothing about tracing an idea's origin prevents anyone from using it. There is no license, no royalty, no injunction — only a record of provenance that has recognition back.
 
 ## Why it works this way
 

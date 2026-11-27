@@ -15,7 +15,7 @@ edges:
   - {rel: open_under, to: OP-25}
   - {rel: source, to: "Foundations §2.2"}
   - {rel: source, to: "Foundations §3.2"}
-  - {rel: source, to: "Foundations §3.6"}
+  - {rel: source, to: "Foundations §3.10"}
 ---
 # Consumption Debit
 

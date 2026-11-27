@@ -19,7 +19,7 @@ edges:
   - {rel: source, to: "Foundations §4.5"}
   - {rel: source, to: "Foundations §4.6"}
   - {rel: source, to: "Overview §2"}
-  - {rel: source, to: "Overview §5"}
+  - {rel: source, to: "Overview v0.40 §5"}
 ---
 # Enrichment
 
@@ -59,7 +59,7 @@ edges:
 | **Other enrichment**: a paper, private study | Evidence that the work happened, under the network's published rule |
 | **Essential care**: work that continues another person's life, such as feeding and washing an infant | The network's published rule for that kind of care. The receiver does not have to confirm it. Where the receiver cannot confirm, a second witness does |
 
-**Worked.** A 1-hour lecture to 500 people who asked for it credits the lecturer **1 hour**. Each of the 500 carries 1 ÷ 500 = **0.002 hours**. A violinist who plays alone has given no concert. A band that plays in a park, with no gate and no tickets, has no receiver either. Those hours are recorded, and they do not count as credit (Foundations §4.5, §4.6).
+**Worked.** A 1-hour lecture to 500 people who asked for it credits the lecturer **1 hour**. Each of the 500 has 1 ÷ 500 = **0.002 hours**. A violinist who plays alone has given no concert. A band that plays in a park, with no gate and no tickets, has no receiver either. Those hours are recorded, and they do not count as credit (Foundations §4.5, §4.6).
 
 > **Verification asks whether the work happened, and whether a receiver accepted it. It never asks how much anyone valued it.** Letting credit depend on likes, citations or applause is forbidden, because it would make feedback a currency by the back door (Foundations §4.2, §4.6).
 
@@ -81,11 +81,11 @@ edges:
 
 **In plain words: the likes turned into backing only because 5,000 people each spent a tenth of an hour of their own finite pledge budget.** Nobody's credit moved, and the artist's 40 hours did not grow. That is the universal rule for how popularity reaches a creator, and it is the same whether the work is a mural, a film, or a theorem.
 
-**The same rule pays for creative work up front.** A film's crew are credited during production, and the people who wanted the film pledge for it then. The audience pays for delivery only ([education-as-credited-work](education-as-credited-work.md) states the front-loading rule). **A popular film cannot gouge its audience, because there is no mechanism by which it could** (Overview §5).
+**The same rule pays for creative work up front.** A film's crew are credited during production, and the people who wanted the film pledge for it then. The audience pays for delivery only ([education-as-credited-work](education-as-credited-work.md) states the front-loading rule). **A popular film cannot gouge its audience, because there is no mechanism by which it could** (Overview v0.40 §5).
 
 ## Who games this
 
-- **Stretching the word.** A network cannot declare loyalty to itself enrichment, because loyalty passes none of the three names. **It can still stretch enrichment a long way**, and nothing here stops it. Three structural defences carry the rest: competing networks and ratio-based evaluation, a public membership list, and the published evidence rule. This is **OP-10 (weighting governance)** wearing different clothes (Foundations §2.3).
+- **Stretching the word.** A network cannot declare loyalty to itself enrichment, because loyalty passes none of the three names. **It can still stretch enrichment a long way**, and nothing here stops it. Three structural defences do the rest: competing networks and ratio-based evaluation, a public membership list, and the published evidence rule. This is **OP-10 (weighting governance)** wearing different clothes (Foundations §2.3).
 - **Claiming thinking hours nobody can see.** Recorded, as A7 requires, but weighed near zero until something corroborates it, and capped by IC-7 at 24 hours a day (Foundations §4.5).
 - **Buying feedback.** If a signal could be bought it would be a currency by the back door. Whether feedback can be bought is **OP-6 (feedback mechanics)** and is open. What bounds it is that a pledge costs a real person a real hour from a budget that cannot be manufactured.
 - **A popularity contest.** Whoever is already liked attracts the most pledges. That is OP-6 too, registered and not solved. A first-time creator attracts no pledges, and the documents say so rather than assuming it away (Foundations §4.5).
@@ -107,3 +107,15 @@ edges:
 ---
 *Status: settled (the rule) · OP-6 open (feedback mechanics)*
 *Source: `00-strategy/Aequitas_Foundations.md` §2.3 (what counts as work; why enrichment is named separately), §4.2 (verification never asks how much anyone valued it; the evidence by kind of output), §4.5 (what enrichment covers; work nobody can observe), §4.6 (feedback is not credit)*
+
+---
+
+## What enrichment covers
+
+> Moved from `Aequitas_Foundations.md` version 0.81, section 4.5, on 2026-11-20. The words are unchanged.
+
+#### What enrichment covers
+
+**Enrichment is knowledge, skill or culture that a person gains or passes on (A1). Its benefit is to society as a whole, in ways that are not readily measured in material. It is credited because it is real work, not because it is virtuous.**
+
+> **Childcare is creditable work regardless of who performs it.** This alone brings the largest uncounted labour pool in human history onto the books.

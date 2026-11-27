@@ -1,6 +1,6 @@
 ---
 title: End-of-life debit
-summary: An object nobody will take on has been consumed by its last holder, who carries its end-of-life debit permanently; a discarded object is itself a pollutant for as long as it persists; recycled material carries its property debit forward but never the original producer's process pollution.
+summary: An object nobody will take on has been consumed by its last holder, who takes on its end-of-life debit permanently; a discarded object is itself a pollutant for as long as it persists; recycled material keeps its property debit but never the original producer's process pollution.
 type: mechanism
 ids: [§3.6]
 status: settled
@@ -14,9 +14,9 @@ edges:
   - {rel: constrained_by, to: IC-4}
   - {rel: constrained_by, to: "Conformance row 7"}
   - {rel: open_under, to: OP-25}
-  - {rel: source, to: "Foundations §2.4"}
-  - {rel: source, to: "Foundations §3.6"}
-  - {rel: source, to: "Overview §4"}
+  - {rel: source, to: "Foundations §2.6"}
+  - {rel: source, to: "Foundations §3.10"}
+  - {rel: source, to: "Overview §3"}
   - {rel: source, to: 02-research/Data_plastic-lca-cleanup.md}
 ---
 # End-of-life, recycling, and product-as-pollution
@@ -27,7 +27,7 @@ edges:
 > **An object's life does not end when it stops being useful.** Three rules govern what happens then.
 > **1.** If nobody will accept a worn-out thing, its last holder has consumed it and holds its end-of-life debit forever, as if it were food.
 > **2.** A discarded object is itself a pollutant for as long as it persists, borne by its final holder, weighted by the ambient stock.
-> **3.** Recycled material carries its property debit forward, and never the original producer's process pollution.
+> **3.** Recycled material keeps its property debit, and never the original producer's process pollution.
 
 ## The words this page uses
 
@@ -36,7 +36,7 @@ edges:
 | **Property debit** | The debit of a thing you hold. Its material moves with the thing ([property-debit](property-debit.md)). |
 | **Consumption debit** | Debit for what you used up, burned or released. Permanent on the causer ([consumption-debit](consumption-debit.md)). |
 | **Stock rule** | A pollutant's weight floats with how much of it is already in the world above what nature clears unaided ([retroactive-reweighting](retroactive-reweighting.md)). |
-| **Custody follows possession** | Taking a thing means taking the debit that rides with it. **Nobody can be made to receive anything** (Foundations §2.4). |
+| **Custody follows possession** | Taking a thing means taking the debit that rides with it. **Nobody can be made to receive anything** (Foundations §2.6). |
 
 ## The rule
 
@@ -48,7 +48,7 @@ edges:
 
 **Rule 2 is one mechanism, not two.** Atmospheric CO₂ and a bottle in a landfill are the same stock-dependent rule. A compostable object generates none of it, because nature remediates it unaided. **This is the same quantity that rode the object while it was held, as pollution that belongs to the thing** ([pollution-making-vs-using](pollution-making-vs-using.md), line 3), arriving at the end of its journey. It is recorded once, not twice.
 
-**Rule 3 is why recycling pays.** Recycled steel does not carry what earlier producers used up to run their processes. That pollution stayed permanently on each producer. The steel carries the record its atoms already had, which includes any pollution that belongs to the material itself ([pollution-making-vs-using](pollution-making-vs-using.md), line 4). It adds no new record: using it commissions no new extraction and leaves no new waste rock. **The recycler is credited as any maker is.** Their hours count when a receiver takes the recycled output, which re-enters as a low-cost input.
+**Rule 3 is why recycling pays.** Recycled steel does not have what earlier producers used up to run their processes. That pollution stayed permanently on each producer. The steel has the record its atoms already had, which includes any pollution that belongs to the material itself ([pollution-making-vs-using](pollution-making-vs-using.md), line 4). It adds no new record: using it commissions no new extraction and leaves no new waste rock. **The recycler is credited as any maker is.** Their hours count when a receiver takes the recycled output, which re-enters as a low-cost input.
 
 **Remediation that has no output to hand on, such as cleaning a river, has no receiver** unless a city or a network gathers consent for it. Without one, it earns the backing that people pledged for it, and no credit ([pledge-and-signal](pledge-and-signal.md)).
 
@@ -56,7 +56,7 @@ edges:
 
 **A washing machine of 60 kg of steel and 10 kg of plastic reaches the end of its life.** *(Hour rates illustrative.)* Remediating steel in the environment is read at 0.02 h/kg and plastic at 0.30 h/kg.
 
-| What the last holder does | What they carry afterwards |
+| What the last holder does | What they take on afterwards |
 |---|---|
 | Hands it to a recycler who accepts it | **0 h of end-of-life debit.** The 70 kg of property debit moved with the machine. |
 | Nobody will take it, so it goes to landfill | 60 × 0.02 + 10 × 0.30 = **4.2 h, permanently**, floating with the stock. They have consumed the machine. |
@@ -68,7 +68,7 @@ edges:
 |---|---|
 | Credit to the recycler, when a receiver takes the recovered steel | **1.5 h** |
 | Property debit the 58 kg carries forward | the steel's accumulated material and making, **plus 1.5 h** |
-| The original mine's process pollution carried by that steel | **0 h.** It stayed on the miner |
+| The original mine's process pollution held by that steel | **0 h.** It stayed on the miner |
 | The 2 kg of steel lost and the 10 kg of plastic with no taker | **consumption debit on the recycler**, who last held it |
 
 **In plain words: whoever is holding a thing when it runs out of takers has eaten it.** The way out is a real new holder, never a fence or a stranger's doorstep.
@@ -88,4 +88,4 @@ edges:
 
 ---
 *Status: settled (rules 1 to 3) · OP-25 open (illicit dumping)*
-*Source: `00-strategy/Aequitas_Foundations.md` §2.4 (nobody can be made to receive anything), §3.6; `Aequitas_Conformance.md` row 7 (everything the books track has an end)*
+*Source: `00-strategy/Aequitas_Foundations.md` §2.6 (nobody can be made to receive anything), §3.10; `Aequitas_Conformance.md` row 7 (everything the books track has an end)*

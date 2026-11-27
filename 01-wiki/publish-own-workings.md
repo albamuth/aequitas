@@ -19,8 +19,8 @@ edges:
   - {rel: open_under, to: OP-22}
   - {rel: open_under, to: OP-24}
   - {rel: source, to: "Foundations §4.7"}
-  - {rel: source, to: "Foundations §3.3a"}
-  - {rel: source, to: "Overview §7"}
+  - {rel: source, to: "Foundations §3.7"}
+  - {rel: source, to: "Overview §5"}
 ---
 # A network publishes its own workings
 
@@ -34,14 +34,14 @@ edges:
 | Term | What it means |
 |---|---|
 | **Tallying** | Computing positions, estimates and the leftover from the log. A computation, not a judgement made case by case. |
-| **Funding** | In Aequitas, the recognition of an activity as creditable, by the people who asked for it. A network's own work is a service to its subscribers: the workers are credited, and each subscriber carries an equal part of the hours. 500 workers at 2,000 hours each, over 1,000,000 subscribers, is 1 hour for each subscriber. **A research fund is a different thing.** It is pledges that the network holds and releases, and a researcher under it gains backing and no credit (Foundations §4.7, §2.3). |
+| **Funding** | In Aequitas, the recognition of an activity as creditable, by the people who asked for it. A network's own work is a service to its subscribers: the workers are credited, and each subscriber takes on an equal part of the hours. 500 workers at 2,000 hours each, over 1,000,000 subscribers, is 1 hour for each subscriber. **A research fund is a different thing.** It is pledges that the network holds and releases, and a researcher under it gains backing and no credit (Foundations §4.7, §2.3). |
 | **Genesis entry** | The estimated record made for a thing that existed before the ledger started. |
 
 ## What a network owes
 
 **Tallying is a computation, which is what makes "cite your method" enforceable.** Against a human process that is an aspiration. **Against a published algorithm it is a version number**, and anyone can re-run it on the same inputs and get the same answer. How much to reveal about institutions and individual businesses is the network's own call ([privacy-is-a-network-choice](privacy-is-a-network-choice.md)).
 
-**The market is public; persons are private.** Pledges, production quantities, hand-offs and the figures things carry are visible. Individual positions are not. The split does real work: a worker can read how wanted their product is, an auditor can watch a supply chain, and nobody can privately mislabel pledged work as speculative when the pledge ledger is public.
+**The market is public; persons are private.** Pledges, production quantities, hand-offs and the figures things have are visible. Individual positions are not. The split does real work: a worker can read how wanted their product is, an auditor can watch a supply chain, and nobody can privately mislabel pledged work as speculative when the pledge ledger is public.
 
 > **And this cuts against itself.** Anonymised participant data becomes more re-identifiable the more of it there is. **Publishing more to earn trust also publishes more to identify people by.** A network is choosing on that axis whether it means to or not. The minimum an auditor must see is OP-22, unsolved.
 
@@ -56,7 +56,7 @@ edges:
 | Bound | Figure |
 |---|---|
 | Wall-clock cap: 3 founders × 14 months × 24 h a day, checkable with a calendar | **≈ 30,660 h** at most, and IC-7 holds each to 24 a day |
-| What over-crediting buys | **Only more to carry**, gated by `D ≤ ρ·(C + P)` like everyone else's. Credit is non-transferable, so it buys nothing else |
+| What over-crediting buys | **Only more debit to take on**, gated by `D ≤ ρ·(C + P)` like everyone else's. Credit is non-transferable, so it buys nothing else |
 | Who re-computes it | **Any later network**, from the public founding record |
 
 **In plain words: a generous founding record is visible, bounded by the calendar, and worth only what any other credit is worth.** Nobody has to forbid a bad founding record. It simply does not attract anyone.
@@ -76,4 +76,4 @@ Replication, published method, dated records, no adjudicator. Aequitas already h
 
 ---
 *Status: settled · OP-22 open (what an auditor must see)*
-*Source: `00-strategy/Aequitas_Foundations.md` §4.7 (what a network owes; funding is recognition; a network's own founding), §3.3a (what a published constant carries); `Aequitas_Conformance.md` rows 16, 16a, 16c, 16d*
+*Source: `00-strategy/Aequitas_Foundations.md` §4.7 (what a network owes; funding is recognition; a network's own founding), §3.7 (what a published constant has); `Aequitas_Conformance.md` rows 16, 16a, 16c, 16d*

@@ -17,7 +17,7 @@ edges:
   - {rel: open_under, to: OP-22}
   - {rel: open_under, to: OP-14}
   - {rel: source, to: "Foundations §4.1"}
-  - {rel: source, to: "Overview §0"}
+  - {rel: source, to: "Overview v0.40 §0"}
   - {rel: source, to: 00-strategy/open-problems/OP-22_identity_not_disclosure.md}
 ---
 # One person, one account
@@ -34,7 +34,7 @@ edges:
 |---|---|
 | **Trust network** | The organisation that keeps the books ([trust-network](trust-network.md)). |
 | **Sybil resistance** | Stopping one person from presenting as several. How a network achieves it is its own design. |
-| **Accounted** | Every human carries an estimated credit and debit position. A factual claim about material flows in the world. |
+| **Accounted** | Every human has an estimated credit and debit position. A factual claim about material flows in the world. |
 | **Realizable** | The position starts acting on what a person may consume. Only once they hold a verified account and observed records have replaced the estimates. |
 | **IC-7** | No account claims more than 24 hours of activity in 24 hours. |
 

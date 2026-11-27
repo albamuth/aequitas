@@ -15,7 +15,7 @@ edges:
   - {rel: tested_by, to: 06-simulation/axiom-reachability/RESULTS.md}
   - {rel: source, to: "Foundations §1"}
   - {rel: source, to: "Foundations §2.3"}
-  - {rel: source, to: "Foundations §2.6"}
+  - {rel: source, to: "Foundations §2.9"}
   - {rel: source, to: "Foundations §4.0"}
   - {rel: source, to: "Foundations §4.7"}
   - {rel: source, to: 00-strategy/Aequitas_Conformance.md}
@@ -69,4 +69,4 @@ Third: whoever controls the [retroactive-reweighting](retroactive-reweighting.md
 
 ---
 *Status: settled (principle) / contested (enforcement)*
-*Source: `00-strategy/Aequitas_Foundations.md` A8, §2.6 (which settings vary)*
+*Source: `00-strategy/Aequitas_Foundations.md` A8, §2.9 (which settings vary)*

@@ -1,0 +1,3022 @@
+{
+ "Foundations": {
+  "equations": [
+   {
+    "line": 338,
+    "text": "0.1 + 0.2 = 0.3",
+    "status": "ok",
+    "value": 0.30000000000000004,
+    "stated": 0.3
+   },
+   {
+    "line": 524,
+    "text": "10 + 5 = 15",
+    "status": "ok",
+    "value": 15,
+    "stated": 15.0
+   },
+   {
+    "line": 567,
+    "text": "10 + 5 = 15",
+    "status": "ok",
+    "value": 15,
+    "stated": 15.0
+   },
+   {
+    "line": 568,
+    "text": "10 + 5 = 15",
+    "status": "ok",
+    "value": 15,
+    "stated": 15.0
+   },
+   {
+    "line": 569,
+    "text": "5 ÷ 25 = 0.2",
+    "status": "ok",
+    "value": 0.2,
+    "stated": 0.2
+   },
+   {
+    "line": 571,
+    "text": "25 × 5 + 5 = 130",
+    "status": "ok",
+    "value": 130,
+    "stated": 130.0
+   },
+   {
+    "line": 573,
+    "text": "0.330 × 14 × 365 = 1,686",
+    "status": "ok",
+    "value": 1686.3,
+    "stated": 1686.0
+   },
+   {
+    "line": 602,
+    "text": "0.330 × 400,000 = 132,000",
+    "status": "ok",
+    "value": 132000.0,
+    "stated": 132000.0
+   },
+   {
+    "line": 649,
+    "text": "7 × 10 = 70",
+    "status": "ok",
+    "value": 70,
+    "stated": 70.0
+   },
+   {
+    "line": 706,
+    "text": "10 + 8 = 18",
+    "status": "ok",
+    "value": 18,
+    "stated": 18.0
+   },
+   {
+    "line": 830,
+    "text": "8 ÷ 250 = 0.032",
+    "status": "ok",
+    "value": 0.032,
+    "stated": 0.032
+   },
+   {
+    "line": 831,
+    "text": "8 ÷ 40 = 0.200",
+    "status": "ok",
+    "value": 0.2,
+    "stated": 0.2
+   },
+   {
+    "line": 942,
+    "text": "40 × (3,650 + 1,000) = 186,000",
+    "status": "ok",
+    "value": 186000,
+    "stated": 186000.0
+   },
+   {
+    "line": 942,
+    "text": "40 × 1,380 = 55,200",
+    "status": "ok",
+    "value": 55200,
+    "stated": 55200.0
+   },
+   {
+    "line": 943,
+    "text": "40 × 3,650 = 146,000",
+    "status": "ok",
+    "value": 146000,
+    "stated": 146000.0
+   },
+   {
+    "line": 1074,
+    "text": "40 × 2.31 = 92.4",
+    "status": "ok",
+    "value": 92.4,
+    "stated": 92.4
+   },
+   {
+    "line": 1087,
+    "text": "2,000 ÷ 20,000 = 10%",
+    "status": "ok",
+    "value": 0.1,
+    "stated": 10.0
+   },
+   {
+    "line": 1136,
+    "text": "300 ÷ 0.93 = 323",
+    "status": "ok",
+    "value": 322.5806451612903,
+    "stated": 323.0
+   },
+   {
+    "line": 1169,
+    "text": "10 × 2,000 = 20,000",
+    "status": "ok",
+    "value": 20000,
+    "stated": 20000.0
+   },
+   {
+    "line": 1170,
+    "text": "2,000 ÷ 20,000 = 10%",
+    "status": "ok",
+    "value": 0.1,
+    "stated": 10.0
+   },
+   {
+    "line": 1171,
+    "text": "10% × 24,000 = 2,400",
+    "status": "ok",
+    "value": 2400.0,
+    "stated": 2400.0
+   },
+   {
+    "line": 1331,
+    "text": "100 ÷ 100 = 1.000",
+    "status": "ok",
+    "value": 1.0,
+    "stated": 1.0
+   },
+   {
+    "line": 1331,
+    "text": "10 ÷ 100 = 0.100",
+    "status": "ok",
+    "value": 0.1,
+    "stated": 0.1
+   },
+   {
+    "line": 1332,
+    "text": "100 ÷ 300 = 0.333",
+    "status": "ok",
+    "value": 0.3333333333333333,
+    "stated": 0.333
+   },
+   {
+    "line": 1332,
+    "text": "10 ÷ 300 = 0.033",
+    "status": "ok",
+    "value": 0.03333333333333333,
+    "stated": 0.033
+   },
+   {
+    "line": 1496,
+    "text": "0.5 × 20 = 10",
+    "status": "ok",
+    "value": 10.0,
+    "stated": 10.0
+   },
+   {
+    "line": 1677,
+    "text": "1,380 - 218 = 1,162",
+    "status": "ok",
+    "value": 1162,
+    "stated": 1162.0
+   },
+   {
+    "line": 1814,
+    "text": "8 + 4 = 12",
+    "status": "ok",
+    "value": 12,
+    "stated": 12.0
+   },
+   {
+    "line": 1814,
+    "text": "8 + 10 = 18",
+    "status": "ok",
+    "value": 18,
+    "stated": 18.0
+   },
+   {
+    "line": 1890,
+    "text": "0.330 × 5,110 = +1,686",
+    "status": "ok",
+    "value": 1686.3000000000002,
+    "stated": 1686.0
+   },
+   {
+    "line": 1891,
+    "text": "1,686 - 5,110 = -3,424",
+    "status": "ok",
+    "value": -3424,
+    "stated": -3424.0
+   },
+   {
+    "line": 1917,
+    "text": "0.330 × 6 × 365 = 723",
+    "status": "ok",
+    "value": 722.7,
+    "stated": 723.0
+   },
+   {
+    "line": 2084,
+    "text": "1.2 × 10 × 365 = 4,380",
+    "status": "ok",
+    "value": 4380.0,
+    "stated": 4380.0
+   },
+   {
+    "line": 2149,
+    "text": "6,000 ÷ 20 = 300",
+    "status": "ok",
+    "value": 300.0,
+    "stated": 300.0
+   },
+   {
+    "line": 2149,
+    "text": "600 × 1.2 = 720",
+    "status": "ok",
+    "value": 720.0,
+    "stated": 720.0
+   },
+   {
+    "line": 2150,
+    "text": "100 × 1.2 = 120",
+    "status": "ok",
+    "value": 120.0,
+    "stated": 120.0
+   },
+   {
+    "line": 2332,
+    "text": "40 × 1,380 = 55,200",
+    "status": "ok",
+    "value": 55200,
+    "stated": 55200.0
+   },
+   {
+    "line": 2332,
+    "text": "22 × 1,380 = 30,360",
+    "status": "ok",
+    "value": 30360,
+    "stated": 30360.0
+   },
+   {
+    "line": 2334,
+    "text": "1,380 ÷ 365 = 3.78",
+    "status": "ok",
+    "value": 3.780821917808219,
+    "stated": 3.78
+   },
+   {
+    "line": 2334,
+    "text": "1.2 × 146,000 - 55,200 = +120,000",
+    "status": "ok",
+    "value": 120000.0,
+    "stated": 120000.0
+   },
+   {
+    "line": 2340,
+    "text": "1.017 × 29,200 - 55,200 = -25,504",
+    "status": "ok",
+    "value": -25503.600000000002,
+    "stated": -25504.0
+   },
+   {
+    "line": 2340,
+    "text": "742 - 1,380 = -638",
+    "status": "ok",
+    "value": -638,
+    "stated": -638.0
+   },
+   {
+    "line": 2341,
+    "text": "0.330 × 146,000 - 55,200 = -7,020",
+    "status": "ok",
+    "value": -7020.0,
+    "stated": -7020.0
+   },
+   {
+    "line": 2341,
+    "text": "1,205 - 1,380 = -175",
+    "status": "ok",
+    "value": -175,
+    "stated": -175.0
+   },
+   {
+    "line": 2342,
+    "text": "0.253 × 204,400 - 55,200 = -3,487",
+    "status": "ok",
+    "value": -3486.800000000003,
+    "stated": -3487.0
+   },
+   {
+    "line": 2342,
+    "text": "1,293 - 1,380 = -87",
+    "status": "ok",
+    "value": -87,
+    "stated": -87.0
+   },
+   {
+    "line": 2344,
+    "text": "0.330 × 3,650 = 1,205",
+    "status": "ok",
+    "value": 1204.5,
+    "stated": 1205.0
+   },
+   {
+    "line": 2351,
+    "text": "0.267 × 146,000 - 30,360 = +8,622",
+    "status": "ok",
+    "value": 8622.0,
+    "stated": 8622.0
+   },
+   {
+    "line": 2352,
+    "text": "0.277 × 146,000 - 30,360 = +10,082",
+    "status": "ok",
+    "value": 10082.0,
+    "stated": 10082.0
+   },
+   {
+    "line": 2384,
+    "text": "1,380 ÷ 365 = 3.78",
+    "status": "ok",
+    "value": 3.780821917808219,
+    "stated": 3.78
+   },
+   {
+    "line": 2502,
+    "text": "20 × 5 + 20 = 120",
+    "status": "ok",
+    "value": 120,
+    "stated": 120.0
+   },
+   {
+    "line": 2506,
+    "text": "120 ÷ 1,000 = 0.12",
+    "status": "ok",
+    "value": 0.12,
+    "stated": 0.12
+   },
+   {
+    "line": 2507,
+    "text": "200 ÷ 5,000 = 0.04",
+    "status": "ok",
+    "value": 0.04,
+    "stated": 0.04
+   },
+   {
+    "line": 2508,
+    "text": "120 ÷ 100 = 1.2",
+    "status": "ok",
+    "value": 1.2,
+    "stated": 1.2
+   },
+   {
+    "line": 2509,
+    "text": "10 ÷ 200 = 0.05",
+    "status": "ok",
+    "value": 0.05,
+    "stated": 0.05
+   },
+   {
+    "line": 2511,
+    "text": "1 ÷ 500 = 0.002",
+    "status": "ok",
+    "value": 0.002,
+    "stated": 0.002
+   },
+   {
+    "line": 2700,
+    "text": "10 × 365 = 3,650",
+    "status": "ok",
+    "value": 3650,
+    "stated": 3650.0
+   },
+   {
+    "line": 2705,
+    "text": "50% × 3,650 × 60 = 109,500",
+    "status": "ok",
+    "value": 109500.0,
+    "stated": 109500.0
+   },
+   {
+    "line": 2746,
+    "text": "0.330 × 8 - 8 = -5.36",
+    "status": "ok",
+    "value": -5.359999999999999,
+    "stated": -5.36
+   },
+   {
+    "line": 2746,
+    "text": "1.2 × 8 - 8 = +1.6",
+    "status": "ok",
+    "value": 1.5999999999999996,
+    "stated": 1.6
+   },
+   {
+    "line": 2759,
+    "text": "1,000 ÷ 10,000 = 0.1",
+    "status": "ok",
+    "value": 0.1,
+    "stated": 0.1
+   },
+   {
+    "line": 2771,
+    "text": "40 × 1,000 = 40,000",
+    "status": "ok",
+    "value": 40000,
+    "stated": 40000.0
+   },
+   {
+    "line": 2896,
+    "text": "500 × 2,000 = 1,000,000",
+    "status": "ok",
+    "value": 1000000,
+    "stated": 1000000.0
+   },
+   {
+    "line": 2898,
+    "text": "1,000,000 ÷ 1,000,000 = 1",
+    "status": "ok",
+    "value": 1.0,
+    "stated": 1.0
+   },
+   {
+    "line": 2965,
+    "text": "8,000 × 5 ÷ 20 = 2,000",
+    "status": "ok",
+    "value": 2000.0,
+    "stated": 2000.0
+   },
+   {
+    "line": 2967,
+    "text": "1.2 × 48,000 = 57,600",
+    "status": "ok",
+    "value": 57600.0,
+    "stated": 57600.0
+   },
+   {
+    "line": 3094,
+    "text": "1,000 ÷ 10,000 = 0.1",
+    "status": "ok",
+    "value": 0.1,
+    "stated": 0.1
+   },
+   {
+    "line": 3207,
+    "text": "965 ÷ (1.2 × 365) = 2.2",
+    "status": "ok",
+    "value": 2.2031963470319633,
+    "stated": 2.2
+   },
+   {
+    "line": 3207,
+    "text": "1.2 × 1 × 365 = 438",
+    "status": "ok",
+    "value": 438.0,
+    "stated": 438.0
+   },
+   {
+    "line": 3215,
+    "text": "965 ÷ 438 = 2.2",
+    "status": "ok",
+    "value": 2.2031963470319633,
+    "stated": 2.2
+   },
+   {
+    "line": 3216,
+    "text": "625 ÷ 438 = 1.4",
+    "status": "ok",
+    "value": 1.4269406392694064,
+    "stated": 1.4
+   },
+   {
+    "line": 3217,
+    "text": "553 ÷ 438 = 1.3",
+    "status": "ok",
+    "value": 1.2625570776255708,
+    "stated": 1.3
+   },
+   {
+    "line": 3219,
+    "text": "412 ÷ 965 = 43%",
+    "status": "ok",
+    "value": 0.42694300518134715,
+    "stated": 43.0
+   },
+   {
+    "line": 3219,
+    "text": "965 - 412 = 553",
+    "status": "ok",
+    "value": 553,
+    "stated": 553.0
+   },
+   {
+    "line": 3254,
+    "text": "826 ÷ (365 × 2) = 1.13",
+    "status": "ok",
+    "value": 1.1315068493150684,
+    "stated": 1.13
+   },
+   {
+    "line": 3266,
+    "text": "0.277 - 0.26 = 0.017",
+    "status": "ok",
+    "value": 0.017000000000000015,
+    "stated": 0.017
+   },
+   {
+    "line": 3268,
+    "text": "5,037 ÷ 1,380 = 3.65",
+    "status": "ok",
+    "value": 3.65,
+    "stated": 3.65
+   },
+   {
+    "line": 3296,
+    "text": "0.562 × 6 × 365 = 1,231",
+    "status": "ok",
+    "value": 1230.7800000000002,
+    "stated": 1231.0
+   },
+   {
+    "line": 3296,
+    "text": "0.485 × 6 × 365 = 1,062",
+    "status": "ok",
+    "value": 1062.15,
+    "stated": 1062.0
+   },
+   {
+    "line": 3316,
+    "text": "826 ÷ 3,650 = 0.226",
+    "status": "ok",
+    "value": 0.2263013698630137,
+    "stated": 0.226
+   },
+   {
+    "line": 3316,
+    "text": "965 ÷ 3,650 = 0.264",
+    "status": "ok",
+    "value": 0.26438356164383564,
+    "stated": 0.264
+   },
+   {
+    "line": 3328,
+    "text": "0.330 × 3,650 = 1,205",
+    "status": "ok",
+    "value": 1204.5,
+    "stated": 1205.0
+   },
+   {
+    "line": 3377,
+    "text": "730 + 627 = 1,357",
+    "status": "ok",
+    "value": 1357,
+    "stated": 1357.0
+   },
+   {
+    "line": 3377,
+    "text": "1,357 ÷ 103 = 13.2×",
+    "status": "ok",
+    "value": 13.174757281553399,
+    "stated": 13.2
+   },
+   {
+    "line": 3377,
+    "text": "24 ÷ 2 = 12×",
+    "status": "ok",
+    "value": 12.0,
+    "stated": 12.0
+   },
+   {
+    "line": 3377,
+    "text": "4,182 ÷ 3,118 = 1.34×",
+    "status": "ok",
+    "value": 1.3412443874278384,
+    "stated": 1.34
+   },
+   {
+    "line": 3416,
+    "text": "10 × 365 × 80 = 292,000",
+    "status": "ok",
+    "value": 292000,
+    "stated": 292000.0
+   },
+   {
+    "line": 3417,
+    "text": "24 × 365 × 80 = 700,800",
+    "status": "ok",
+    "value": 700800,
+    "stated": 700800.0
+   },
+   {
+    "line": 3418,
+    "text": "65,700 + 543,120 = 608,820",
+    "status": "ok",
+    "value": 608820,
+    "stated": 608820.0
+   },
+   {
+    "line": 3419,
+    "text": "362,500 + 109,500 = 472,000",
+    "status": "ok",
+    "value": 472000,
+    "stated": 472000.0
+   },
+   {
+    "line": 3421,
+    "text": "(12 + 10) = 6,600",
+    "status": "hard",
+    "value": 22,
+    "stated": 6600.0
+   },
+   {
+    "line": 3421,
+    "text": "30 × 3,650 = 109,500",
+    "status": "ok",
+    "value": 109500,
+    "stated": 109500.0
+   },
+   {
+    "line": 3471,
+    "text": "3 × 2.40 = 7.20×",
+    "status": "ok",
+    "value": 7.199999999999999,
+    "stated": 7.2
+   },
+   {
+    "line": 3487,
+    "text": "40 × 1,380 = 55,200",
+    "status": "ok",
+    "value": 55200,
+    "stated": 55200.0
+   },
+   {
+    "line": 3488,
+    "text": "40 × 1,380 = 55,200",
+    "status": "ok",
+    "value": 55200,
+    "stated": 55200.0
+   }
+  ],
+  "conclusions": [
+   {
+    "line": 231,
+    "text": "So the question a reader should ask about this document is not \"is that number right?\" It is \"is a system built this way the kind of thing anyone can check?\"",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 267,
+    "text": "So every proposed mechanism must pay its own maintainer from inside the system, as auditing does: a network's auditors are credited, and its subscribers, who asked for the work by subscribing, carry its hours (§4.7).",
+    "n_numbers": 1,
+    "ungrounded": [
+     "4.7"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 342,
+    "text": "In plain words: a weight is read in hours by tallying the work of every step that weight passed through.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 364,
+    "text": "So 2 hours that a person spends on a repair of their own roof go into the roof's record, and the holder of the roof carries them (§3.2).",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 406,
+    "text": "In plain words: the first two are attributed and the third is not yet, and A4's third line names the third case rather than excusing it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 520,
+    "text": "So a student's hours are work, and a network may credit them (§4.5).",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 534,
+    "text": "So a network ratifies the kinds of enrichment that it credits, with one published evidence rule for each kind.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 553,
+    "text": "In plain words: credited work meets a rule that the network published.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 571,
+    "text": "In plain words: with schooling on the list, the class adds 25 × 5 + 5 = 130 hours of credit for study and teaching that day, and 0 hours of debit.",
+    "n_numbers": 2,
+    "ungrounded": [
+     "130"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 590,
+    "text": "In plain words: under a fund, research earns the backing that people pledged for it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 596,
+    "text": "So a network can back research that some of its subscribers do not support.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 639,
+    "text": "So a network does not reward sleep.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 645,
+    "text": "So the baseline is credited at a contact, for every day since the last one, and never at a set time of day.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 659,
+    "text": "So an act that the baseline covers is not claimed a second time.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 709,
+    "text": "In plain words: naming *oneself* in the service row moved neither figure.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 738,
+    "text": "So a second-hand bicycle starts cheap for a new owner and grows heavier the longer they hold it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 776,
+    "text": "In plain words: ask what the person did, or what they agreed to.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1028,
+    "text": "In plain words: the maker chose the fuel and could have chosen another, so the fuel's pollution is the maker's.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1034,
+    "text": "In plain words: no maker of that thing can avoid making it, whatever fuel or method they choose.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1060,
+    "text": "So a shop that fuels its own van and delivers to customers carries every gram it burned, and the customers carry none of it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1064,
+    "text": "So the future emission is recorded at the hand-off, in litres, and it stays attached to the litres.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1090,
+    "text": "In plain words: the debit moves while the fuel is still liquid and stops moving the moment it is burned.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1102,
+    "text": "So the 44 kg belong to the cement's cost, and they ride the cement as its material does.",
+    "n_numbers": 1,
+    "ungrounded": [
+     "44"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 1129,
+    "text": "In plain words: the household's electricity is nearly free in the ledger, and the coal-burner's staff are ruined by it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1182,
+    "text": "In plain words: the round count cancels.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1245,
+    "text": "The result is systematic drift toward under-costing.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1256,
+    "text": "So the equilibrium is mutual understatement, not mutual policing.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1290,
+    "text": "So a network that cannot show how it audits its constants is not conforming.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1352,
+    "text": "In plain words: the layer the rule called a declared convention barely moved the answer, and the layer it called a measurement moved it by more than six times.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1385,
+    "text": "In plain words: reading the chain finely lowers the figure for anything that leaves early, and leaves the figure for the thing that goes all the way through unchanged.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1397,
+    "text": "So a ledger walk is a union over identified parcels, never a sum.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1480,
+    "text": "So it is a.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1492,
+    "text": "In plain words: a tenth of a whole steer carries a tenth of the steer.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1541,
+    "text": "In plain words: \"about a third\" is the k = 3 reading.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 1541,
+    "text": "So quote the ratio with its k, or quote the line. 06-simulation/ic-recompute-cost/KSWEEP_RESULTS.md.",
+    "n_numbers": 1,
+    "ungrounded": [
+     "06"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 1555,
+    "text": "In plain words: storing the log costs the re-weighting pass about a tenth of a record-check pass more, on both stacks, and the figure does not move between 10⁸ and 10⁹ events.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 1559,
+    "text": "So \"about a third\" above is the single-spelling memory level at k = 3, and a reader quoting it should say so.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 1583,
+    "text": "In plain words: a passage claim is checked only by a mass record made on a different path, at a boundary the lie crosses.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1652,
+    "text": "So the claim is not \"labour is never the constraint.\" Deployable labour binds at the US method and, at all but one corner of the swept band, at the peer method too.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1783,
+    "text": "So a network estimates both sides of their position.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1872,
+    "text": "So does a surgeon who operates on an accident victim.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1876,
+    "text": "So an entry on the list is credit with no debit beside it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1893,
+    "text": "In plain words: a false service that lands on the receiver costs the pair 3,424 hours a year each.",
+    "n_numbers": 1,
+    "ungrounded": [
+     "3,424"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 2095,
+    "text": "In plain words: the append-only rule settles where the record ends up, and the procedure settles how it got looked at.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2191,
+    "text": "So a network does not need to capture everything, and should not try. §4.5 says the same thing about work nobody can observe, and says why attempting it would be *futile and grotesque*.",
+    "n_numbers": 1,
+    "ungrounded": [
+     "4.5"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 2201,
+    "text": "So R = N - Y is not automatically a floor, and which operand is blind decides which way it is wrong.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2214,
+    "text": "So a derived figure is published as an interval and carries one of three labels.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2245,
+    "text": "In plain words: every one of these was found wrong in the direction that favoured us, and every one was found from outside.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2298,
+    "text": "In plain words: the leftover is covered and unattributed, which is a state A4 states rather than a gap A4 tolerates.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 2330,
+    "text": "So the hours a person consumed as a child are mostly on the people who raised them.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2344,
+    "text": "In plain words: at the US method and in the upper case, every ρ at which the gate rations gives the median joiner a negative margin.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2354,
+    "text": "In plain words: whether the median joiner is inside the gate at the edge depends on how much of their childhood was gifts.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2386,
+    "text": "In plain words: \"err against the party\" has no fixed meaning here, because the same act helps a filer in one conforming network and harms them in another.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2388,
+    "text": "So 24 ÷ F holds under a shortened span (§5.5.5), and the exposure is to the consumption gate D ≤ ρ·(C + P) alone.",
+    "n_numbers": 2,
+    "ungrounded": [
+     "24"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 2396,
+    "text": "So condition 2 never reaches subsistence, and a person who cannot document a life is not thereby impoverished by this rule.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 2485,
+    "text": "So is a city's record of a resident who consented to its services.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2511,
+    "text": "In plain words: the tickets always add up to the cost of the event, and never to more.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2656,
+    "text": "In plain words: the people who want the season carry its equipment, and the ten members do not carry it alone.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2708,
+    "text": "In plain words: the third row is the one this section forbids.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2714,
+    "text": "So the signal leg is the same P4 surface through a second door, and consent closes only the pledge leg.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 2761,
+    "text": "In plain words: both mowers may consume about the same, because the gate reads C + P.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2815,
+    "text": "So the objection assumes the price is a clean instrument.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2900,
+    "text": "In plain words: a subscriber carries about 1 hour a year for the keeping of the books.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 2952,
+    "text": "So C falls and D does not, because they really did take the things.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 2969,
+    "text": "In plain words: the false credit comes off, the cost of correcting it goes on, and the person sells only as much as they need to get back within the gate.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 3045,
+    "text": "So debit grows with every unit extracted while credit grows only with the extractor's own hours, capped at 24 a day.",
+    "n_numbers": 1,
+    "ungrounded": [
+     "24"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 3211,
+    "text": "So the part of E that a floor has to carry depends on the network's essential list (§4.2).",
+    "n_numbers": 1,
+    "ungrounded": [
+     "4.2"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 3256,
+    "text": "In plain words: at the US method a 2-hour floor cannot carry the broad essentials basket, and floors of 6, 10, 14 and 16 hours can carry either basket.",
+    "n_numbers": 4,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 3266,
+    "text": "In plain words: in the nearest run the upper edge is 16% lower at F = 10 and 21% lower at F = 14, and the broad-basket band is still open at both.",
+    "n_numbers": 4,
+    "ungrounded": [
+     "21"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 3283,
+    "text": "In plain words: at the US method the envelope delivers 85% of what people want.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 3314,
+    "text": "In plain words: at F = 10 the edge falls from 0.330 with no pledging to 0.165 when every earned hour is committed.",
+    "n_numbers": 3,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 3316,
+    "text": "So at the US method and F = 10 the broad-basket band closes once about a quarter to a half of lifetime budgets are committed.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 3328,
+    "text": "In plain words: with a joiner's past and future both priced at 1,380 h a year, the cumulative edge equals the one-day edge, and both sit below break-even.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 3330,
+    "text": "It follows from declaring a joiner's past rate equal to their later rate.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 3379,
+    "text": "In plain words: a person who lives on the floor and backs their own needs puts less demand pressure on what gets made than their budget suggests, and how much less is set by the floor.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 3385,
+    "text": "So a much-backed person may consume far beyond 24 ÷ F times a floor-only life, and this system does not prevent it.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 3444,
+    "text": "The result is only as tight as floors are generous.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 3479,
+    "text": "So a large part of every ledger is a debit figure that only ever rises, with nothing held against it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 3492,
+    "text": "In plain words: nobody enlarges their own budget by holding things, because holding a thing raises your own debit, and nobody enlarges it by eating, because eaten things leave a permanent debit and no asset.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 3512,
+    "text": "In plain words: on the specified gate a 30% loss lowers ρ from 0.33 to about 0.24 or 0.25, and nobody loses essentials.",
+    "n_numbers": 4,
+    "ungrounded": [
+     "30"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 3520,
+    "text": "So the run is a control observation about the statistic's sensitivity, and never evidence that the population was witnessed.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 3540,
+    "text": "In plain words: in plenty the line sits at 9.5 times a median life, and almost nobody is over it.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 3552,
+    "text": "So the 0.24% describes plenty.",
+    "n_numbers": 1,
+    "ungrounded": [
+     "0.24"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 3554,
+    "text": "So each share over the line is an upper bound, and it has not been recomputed with a pledge term in it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   }
+  ],
+  "followers": [
+   {
+    "line": 24,
+    "text": "---",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 224,
+    "text": "Nothing after this section restates them.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 265,
+    "text": "There is no fourth criterion.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 340,
+    "text": "(Illustrative digits.)*",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 352,
+    "text": "The table above is about the cost figure.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 364,
+    "text": "A person's own hours are in their debit only when the hours are in a thing.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 383,
+    "text": "(Illustrative digits.)*",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 406,
+    "text": "In plain words: the first two are attributed and the third is not yet, and A4's third line names the third case rather than excusing it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 434,
+    "text": "The ledger stores 1 tonne, not 50 hours (§3.2a).",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 553,
+    "text": "In plain words: credited work meets a rule that the network published.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 571,
+    "text": "In plain words: with schooling on the list, the class adds 25 × 5 + 5 = 130 hours of credit for study and teaching that day, and 0 hours of debit.",
+    "n_numbers": 2,
+    "ungrounded": [
+     "130"
+    ],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 590,
+    "text": "In plain words: under a fund, research earns the backing that people pledged for it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 606,
+    "text": "Three things limit this, and each one comes from how trust networks are built.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 614,
+    "text": "⚠️ Each limit works only as far as a subscriber can leave.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 709,
+    "text": "In plain words: naming *oneself* in the service row moved neither figure.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 738,
+    "text": "So a second-hand bicycle starts cheap for a new owner and grows heavier the longer they hold it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 774,
+    "text": "(Illustrative digits.)*",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 833,
+    "text": "The farmer is credited 8 hours either way.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 883,
+    "text": "A network must publish what it runs, and anyone else must be able to re-compute its claims (§4.2, §4.7).",
+    "n_numbers": 2,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 897,
+    "text": "This is not a way of avoiding hard questions.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 946,
+    "text": "Nobody's numbers ever went down.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1028,
+    "text": "In plain words: the maker chose the fuel and could have chosen another, so the fuel's pollution is the maker's.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 1043,
+    "text": "Four cases against the test.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1090,
+    "text": "In plain words: the debit moves while the fuel is still liquid and stops moving the moment it is burned.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 1129,
+    "text": "In plain words: the household's electricity is nearly free in the ledger, and the coal-burner's staff are ruined by it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 1173,
+    "text": "Now close the co-operative and open a new one with the same ten people.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1182,
+    "text": "In plain words: the round count cancels.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 1278,
+    "text": "Everything in §3.3's stock rules is governed by these too — the natural-remediation baseline and the ambient-stock measurement are the largest levers in the model, and they are constants like any other.",
+    "n_numbers": 1,
+    "ungrounded": [
+     "3.3"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 1335,
+    "text": "The 50 kg of pollutants came out of the 500 kg of materials, so they are the products' own (§3.2b, line 4, where the materials' make-up fixes them).",
+    "n_numbers": 2,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 1385,
+    "text": "In plain words: reading the chain finely lowers the figure for anything that leaves early, and leaves the figure for the thing that goes all the way through unchanged.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 1435,
+    "text": "Both products of the process now name M-0071.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 1445,
+    "text": "A mix or a split that consumes nothing adds nothing.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1492,
+    "text": "In plain words: a tenth of a whole steer carries a tenth of the steer.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 1530,
+    "text": "How the ratio moves with k, measured.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1539,
+    "text": "The fitted lines: ratio = 0.012 + 0.122 × k against the eight streaming checks, and 0.010 + 0.099 × k against all nine.",
+    "n_numbers": 4,
+    "ungrounded": [
+     "0.122",
+     "0.099"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 1555,
+    "text": "In plain words: storing the log costs the re-weighting pass about a tenth of a record-check pass more, on both stacks, and the figure does not move between 10⁸ and 10⁹ events.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 1579,
+    "text": "A meter the producer owns is not in the table, because the run did not measure one.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1650,
+    "text": "The best US case is 0.87, and it assumes full-time hours for 85% of every working-age adult.",
+    "n_numbers": 2,
+    "ungrounded": [
+     "85"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 1773,
+    "text": "---",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1816,
+    "text": "Both figures are correct.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1849,
+    "text": "B is not being judged and B is not being punished.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1865,
+    "text": "Two rules stop this becoming a route for fraud.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1893,
+    "text": "In plain words: a false service that lands on the receiver costs the pair 3,424 hours a year each.",
+    "n_numbers": 1,
+    "ungrounded": [
+     "3,424"
+    ],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 1915,
+    "text": "The evidence is that the child exists and is in the parent's care, from a second witness (above).",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1977,
+    "text": "Every rung must produce records that every other rung can read, and the system must degrade downward without breaking.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1999,
+    "text": "Read the last column downward.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 2080,
+    "text": "This is §3.3a's shape, applied to records rather than to constants.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 2154,
+    "text": "Both columns add to the same 6,000 t.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 2189,
+    "text": "The discipline needs nothing added to it: produce you do not enter into the network cannot be sold on the network.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 2212,
+    "text": "Same figure, same incompleteness, opposite labels.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 2330,
+    "text": "So the hours a person consumed as a child are mostly on the people who raised them.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 2344,
+    "text": "In plain words: at the US method and in the upper case, every ρ at which the gate rations gives the median joiner a negative margin.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 2354,
+    "text": "In plain words: whether the median joiner is inside the gate at the edge depends on how much of their childhood was gifts.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 2384,
+    "text": "Break-even is ρ·F = 1,380 ÷ 365 = 3.78 hours a day.",
+    "n_numbers": 3,
+    "ungrounded": [
+     "3.78"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 2449,
+    "text": "One line separates the work that adds debit from the work that does not: is the work needed to keep the person alive?",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 2475,
+    "text": "(Illustrative digits.)*",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 2498,
+    "text": "This is the split rule of §3.4a.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 2511,
+    "text": "In plain words: the tickets always add up to the cost of the event, and never to more.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 2560,
+    "text": "The beef did not build the barn.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 2656,
+    "text": "In plain words: the people who want the season carry its equipment, and the ten members do not carry it alone.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 2708,
+    "text": "In plain words: the third row is the one this section forbids.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 2761,
+    "text": "In plain words: both mowers may consume about the same, because the gate reads C + P.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 2797,
+    "text": "The pledgers spent 10,000 hours of budget on the day they pledged, in every branch.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 2900,
+    "text": "In plain words: a subscriber carries about 1 hour a year for the keeping of the books.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 2935,
+    "text": "A transaction never waits on a shared verdict.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 2952,
+    "text": "So C falls and D does not, because they really did take the things.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 2965,
+    "text": "Their share of the 8,000 h that made the boat stays with them.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 3077,
+    "text": "The first channel does not depend on consumers choosing the cleaner good.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 3097,
+    "text": "No credit moves from a resident to the city, so there is nothing to collect (A3).",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 3107,
+    "text": "A person who benefits without consenting carries nothing.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 3150,
+    "text": "That is the value used throughout §5.5, and it is one defensible setting rather than the right one.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 3166,
+    "text": "A person who does nothing else is still doing that work, and the books record it because it happened.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 3205,
+    "text": "Each range runs from care at the level of countries that cover everyone to care at the US level.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 3219,
+    "text": "Worked, for the broad basket at 965 h.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 3234,
+    "text": "At F = 10 and ρ = 1.2, being alive entitles a person to over three times a median material standard before they do a single hour of anything else.",
+    "n_numbers": 2,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 3254,
+    "text": "Worked, at F = 2 with the broad basket at 826 h.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 3266,
+    "text": "In plain words: in the nearest run the upper edge is 16% lower at F = 10 and 21% lower at F = 14, and the broad-basket band is still open at both.",
+    "n_numbers": 4,
+    "ungrounded": [
+     "21"
+    ],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 3283,
+    "text": "In plain words: at the US method the envelope delivers 85% of what people want.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 3296,
+    "text": "Worked, at F = 6 by the French method.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 3314,
+    "text": "In plain words: at F = 10 the edge falls from 0.330 with no pledging to 0.165 when every earned hour is committed.",
+    "n_numbers": 3,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 3328,
+    "text": "In plain words: with a joiner's past and future both priced at 1,380 h a year, the cumulative edge equals the one-day edge, and both sit below break-even.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 3377,
+    "text": "Now a person who works those hours instead.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 3400,
+    "text": "And every living person holds some of the first, because staying alive is credited work — which is what §4.6 calls the universal basic voice.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 3421,
+    "text": "Person P's working years, shown in full: 300 working days × (12 + 10) = 6,600 h, plus 65 rest days × 10 = 650 h, giving 7,250 h a year for 50 years.",
+    "n_numbers": 9,
+    "ungrounded": [
+     "6,600",
+     "65",
+     "650",
+     "7,250",
+     "50"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 3490,
+    "text": "The maximum worker's extra credit bought no extra durable holdings.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 3512,
+    "text": "In plain words: on the specified gate a 30% loss lowers ρ from 0.33 to about 0.24 or 0.25, and nobody loses essentials.",
+    "n_numbers": 4,
+    "ungrounded": [
+     "30"
+    ],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 3540,
+    "text": "In plain words: in plenty the line sits at 9.5 times a median life, and almost nobody is over it.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 3567,
+    "text": "A3 therefore does three separate defensive jobs: it forbids accumulation (§5.1), it makes permanent aggregate net-debit survivable (§3.5), and it makes the circulation failure impossible.",
+    "n_numbers": 2,
+    "ungrounded": [
+     "5.1",
+     "3.5"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 3605,
+    "text": "The version-by-version change history is held locally and is not published.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   }
+  ]
+ },
+ "Overview": {
+  "equations": [
+   {
+    "line": 790,
+    "text": "6,000 ÷ 5,000 ha = 1.2",
+    "status": "ok",
+    "value": 1.2,
+    "stated": 1.2
+   }
+  ],
+  "conclusions": [
+   {
+    "line": 189,
+    "text": "In plain words: working harder than everybody else has a hard ceiling.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 193,
+    "text": "So the most anyone can out-say anyone else is the ratio between a full day and the baseline everyone already gets for living.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 205,
+    "text": "In plain words: quote the formula, not the number.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 230,
+    "text": "In plain words: the first four say what the number depends on.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 241,
+    "text": "So the rule is that backing lets you carry more and grants no say.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 249,
+    "text": "So it is a limit on what cheating is worth, and it is not a way of finding cheating.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 251,
+    "text": "So the honest version is that inside one network's books, with sane baselines and that verification problem solved, the gap in who gets a say is capped in a way money never is.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 267,
+    "text": "In plain words: at the US method, baselines of 10 and 14 hours carry either basket.",
+    "n_numbers": 2,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 275,
+    "text": "So somebody widely admired can live well beyond the wall above.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 288,
+    "text": "In plain words: strip away the paper and the real gap is about a thousand times smaller than the money gap makes it look.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 309,
+    "text": "In plain words: at the American way of producing things the hours do not close, and the best case assumes full-time work from 85% of every working-age adult.",
+    "n_numbers": 1,
+    "ungrounded": [
+     "85"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 311,
+    "text": "So the claim is not that labour is never the constraint.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 322,
+    "text": "In plain words: two people can live the same material life and carry very different debit, because one of them is supplied by a wasteful chain.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 378,
+    "text": "In plain words: nobody's numbers ever went down.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 395,
+    "text": "So study is work, and a novel read for pleasure is not.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 677,
+    "text": "So Aequitas is not smashing a clean instrument and offering a worse one.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 688,
+    "text": "In plain words: the budget is bounded and stated as one number.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 694,
+    "text": "So four people wishing for it fills one box.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 704,
+    "text": "So yes — somebody well-liked can end up with a lot of backing, and Aequitas does not stop that.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 774,
+    "text": "In plain words: the audit of extent has people with a private reason to get it right.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 780,
+    "text": "So that half is answered a different way, and it is the ordinary way: measure the world from outside and compare.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 784,
+    "text": "So as good producers instrument themselves and leave that pool, the guess applied to whoever remains rises.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 801,
+    "text": "So what gets worse is the position you would inherit, not a debt accumulating against you.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 822,
+    "text": "In plain words: same figure, same incompleteness, opposite meanings.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 822,
+    "text": "So every figure of this shape is published as a range carrying one of three labels: floor, ceiling, or not identified. not identified is where every figure starts.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 828,
+    "text": "So a trust network must publish how a correction is asked for — who can raise one, what evidence it takes, and what happens to the record while the question is open.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   }
+  ],
+  "followers": [
+   {
+    "line": 205,
+    "text": "In plain words: quote the formula, not the number.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 218,
+    "text": "The figure to quote for a real life is about 1.6 times.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 230,
+    "text": "In plain words: the first four say what the number depends on.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 241,
+    "text": "So the rule is that backing lets you carry more and grants no say.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 265,
+    "text": "What essentials cost, measured for one US person: a narrow basket (food at home, clothing, shelter, utilities, care) is 516–655 h a year.",
+    "n_numbers": 2,
+    "ungrounded": [
+     "516",
+     "655"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 309,
+    "text": "In plain words: at the American way of producing things the hours do not close, and the best case assumes full-time work from 85% of every working-age adult.",
+    "n_numbers": 1,
+    "ungrounded": [
+     "85"
+    ],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 378,
+    "text": "In plain words: nobody's numbers ever went down.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 688,
+    "text": "In plain words: the budget is bounded and stated as one number.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 795,
+    "text": "Split by head count, a 100-hectare farm and a 600-hectare farm get the same figure.",
+    "n_numbers": 2,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 822,
+    "text": "In plain words: same figure, same incompleteness, opposite meanings.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   }
+  ]
+ },
+ "Objections": {
+  "equations": [
+   {
+    "line": 87,
+    "text": "12 + 18 = 30",
+    "status": "ok",
+    "value": 30,
+    "stated": 30.0
+   },
+   {
+    "line": 94,
+    "text": "14.4 + 21.6 = 36.0",
+    "status": "ok",
+    "value": 36.0,
+    "stated": 36.0
+   },
+   {
+    "line": 146,
+    "text": "8 ÷ 250 = 0.032",
+    "status": "ok",
+    "value": 0.032,
+    "stated": 0.032
+   },
+   {
+    "line": 146,
+    "text": "8 ÷ 40 = 0.200",
+    "status": "ok",
+    "value": 0.2,
+    "stated": 0.2
+   },
+   {
+    "line": 431,
+    "text": "12 + 18 = 30",
+    "status": "ok",
+    "value": 30,
+    "stated": 30.0
+   },
+   {
+    "line": 584,
+    "text": "0.330 × 14 × 365 = 1,686",
+    "status": "ok",
+    "value": 1686.3,
+    "stated": 1686.0
+   },
+   {
+    "line": 594,
+    "text": "0.330 × 14 × 365 = 1,686",
+    "status": "ok",
+    "value": 1686.3,
+    "stated": 1686.0
+   },
+   {
+    "line": 595,
+    "text": "0.330 × 400,000 = 132,000",
+    "status": "ok",
+    "value": 132000.0,
+    "stated": 132000.0
+   },
+   {
+    "line": 711,
+    "text": "0.330 × 5,110 = +1,686",
+    "status": "ok",
+    "value": 1686.3000000000002,
+    "stated": 1686.0
+   },
+   {
+    "line": 749,
+    "text": "22 × 1,380 = 30,360",
+    "status": "ok",
+    "value": 30360,
+    "stated": 30360.0
+   },
+   {
+    "line": 884,
+    "text": "2,400 ÷ (1.2 × 5,650) = 0.354",
+    "status": "ok",
+    "value": 0.35398230088495575,
+    "stated": 0.354
+   },
+   {
+    "line": 1036,
+    "text": "10 + 8 = 18",
+    "status": "ok",
+    "value": 18,
+    "stated": 18.0
+   },
+   {
+    "line": 1281,
+    "text": "20,000 ÷ 1.2 = 16,667",
+    "status": "ok",
+    "value": 16666.666666666668,
+    "stated": 16667.0
+   },
+   {
+    "line": 1325,
+    "text": "8 ÷ 250 = 0.032",
+    "status": "ok",
+    "value": 0.032,
+    "stated": 0.032
+   },
+   {
+    "line": 1325,
+    "text": "8 ÷ 40 = 0.200",
+    "status": "ok",
+    "value": 0.2,
+    "stated": 0.2
+   }
+  ],
+  "conclusions": [
+   {
+    "line": 82,
+    "text": "So society can simply pledge more for a job nobody wants, dull or dangerous alike — where the reserve only ever reached hazard, because only hazard leaves a causal tail.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 85,
+    "text": "So an influence-pumper is not starved of consumption, and is bounded only by the budget they earned.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 124,
+    "text": "In plain words: the error is not random, and it will not be caught by whoever made it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 146,
+    "text": "In plain words, with the steer.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 257,
+    "text": "So the competitive pressure that works everywhere else in the system is weakest exactly here.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 444,
+    "text": "So: what is the minimum an auditor must see to verify a claim without seeing a history?",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 533,
+    "text": "So the project spent public credibility conceding six points its own documents settle.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 608,
+    "text": "So the range described plenty, and it was printed with no setting beside it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 762,
+    "text": "In plain words: the efficient method narrows the hours gap by 13% to 16% and does not close it.",
+    "n_numbers": 2,
+    "ungrounded": [
+     "13",
+     "16"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 775,
+    "text": "In plain words: the only closed cell in the whole table is the US method at F = 2 on the broad basket.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 1039,
+    "text": "In plain words: naming *oneself* in the service row moved neither number.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1077,
+    "text": "In plain words: the gloss stated a test, then listed as passing it a case that fails it. §2.2 asserted conformance; it never derived it.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 1204,
+    "text": "The result survives a fortiori with no division performed. |",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1261,
+    "text": "So beef's price is not beef's cost, and A5 fails.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 1358,
+    "text": "So an influence-pumper pays in budget and not in consumption, and pledge-farming a task needs real verified colluders each burning their own budget on the public ledger.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   },
+   {
+    "line": 1412,
+    "text": "So electricity generation pollution is the consumer's (the plant is a tool under A1; the draw is the act) — aligning it with §3.2b's existing final-delivery-transport and personal-combustion rules.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true
+   },
+   {
+    "line": 1515,
+    "text": "So 3a is a weak filter, not a tight one.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true
+   }
+  ],
+  "followers": [
+   {
+    "line": 104,
+    "text": "Where the board stands (2026-11-07): 2 red, 9 orange, 1 green, 5 deferred, 1 paused, 17 closed.",
+    "n_numbers": 3,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 124,
+    "text": "In plain words: the error is not random, and it will not be caught by whoever made it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 183,
+    "text": "---",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 518,
+    "text": "Not folded — the document already said it.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 529,
+    "text": "Two things follow, and the second matters more than the first.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 601,
+    "text": "---",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 617,
+    "text": "The repair. §2.5's rule: a figure is printed beside its setting.",
+    "n_numbers": 1,
+    "ungrounded": [
+     "2.5"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 718,
+    "text": "Registered under OP-1 (service → influence): the care ring, the child as a sink, and the false concert.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 762,
+    "text": "In plain words: the efficient method narrows the hours gap by 13% to 16% and does not close it.",
+    "n_numbers": 2,
+    "ungrounded": [
+     "13",
+     "16"
+    ],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 775,
+    "text": "In plain words: the only closed cell in the whole table is the US method at F = 2 on the broad basket.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 808,
+    "text": "Exploits checked: the splitter (two accounts carry more, up to 1.76×, never less); the pooler (a hand-off moves each part's own share; two ledgers above the whole are allowed, §3.5); the token buyer (max never falls when a share is added); the passage liar (row 7, unchanged); the consolidator (the s",
+    "n_numbers": 3,
+    "ungrounded": [
+     "1.76",
+     "3.5",
+     "7,"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 876,
+    "text": "Half was already answered. §2.3 said the floor is *\"named activities with named durations, not a tally of a person's day\"*, which picks 8.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 1039,
+    "text": "In plain words: naming *oneself* in the service row moved neither number.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": true
+   },
+   {
+    "line": 1151,
+    "text": "Why this one closed in a day when OP-26 took a session.",
+    "n_numbers": 1,
+    "ungrounded": [
+     "26"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 1184,
+    "text": "What the rule needs, and what the split rule needed.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1210,
+    "text": "What it did not solve at the time, and where each went: labour across co-products (OP-18, closed in B9 by the same third move) and shared overhead (OP-23, closed in B8 by relocating it to the asset).",
+    "n_numbers": 2,
+    "ungrounded": [
+     "18,",
+     "23,"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 1255,
+    "text": "Spawned: OP-25 (illicit dumping) (illicit end-of-life dumping — a Level-2 attribution problem) and an enlarged lever for OP-24 (understatement drift) (the new stock/baseline constants).",
+    "n_numbers": 2,
+    "ungrounded": [
+     "25",
+     "24"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 1274,
+    "text": "Four exploits checked against the repaired axiom, all closed by existing machinery: the capital launderer (reclassify a consumed input as durable) → §4.5 physical fate + IC-4, closed in v0.5; the borrowed barn (A builds, B uses) → §4.5 holding-time accrues to B, and there is no rent (§5.1); scarcity",
+    "n_numbers": 3,
+    "ungrounded": [
+     "5.1"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 1351,
+    "text": "What the stress test changed before adoption:",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 1507,
+    "text": "What it does to exploit 1 above (generous-network arbitrage).",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   }
+  ]
+ },
+ "Conformance": {
+  "equations": [
+   {
+    "line": 110,
+    "text": "120 ÷ 1,000 = 0.12",
+    "status": "ok",
+    "value": 0.12,
+    "stated": 0.12
+   },
+   {
+    "line": 111,
+    "text": "120 ÷ 100 = 1.2",
+    "status": "ok",
+    "value": 1.2,
+    "stated": 1.2
+   },
+   {
+    "line": 131,
+    "text": "10 × 2,000 = 20,000",
+    "status": "ok",
+    "value": 20000,
+    "stated": 20000.0
+   },
+   {
+    "line": 132,
+    "text": "2,000 ÷ 20,000 = 10%",
+    "status": "ok",
+    "value": 0.1,
+    "stated": 10.0
+   },
+   {
+    "line": 133,
+    "text": "10% × 24,000 = 2,400",
+    "status": "ok",
+    "value": 2400.0,
+    "stated": 2400.0
+   },
+   {
+    "line": 155,
+    "text": "8 + 4 = 12",
+    "status": "ok",
+    "value": 12,
+    "stated": 12.0
+   },
+   {
+    "line": 155,
+    "text": "8 + 10 = 18",
+    "status": "ok",
+    "value": 18,
+    "stated": 18.0
+   },
+   {
+    "line": 156,
+    "text": "1.2 × 12 = 14.4",
+    "status": "ok",
+    "value": 14.399999999999999,
+    "stated": 14.4
+   },
+   {
+    "line": 156,
+    "text": "1.2 × 18 = 21.6",
+    "status": "ok",
+    "value": 21.599999999999998,
+    "stated": 21.6
+   },
+   {
+    "line": 160,
+    "text": "14.4 + 21.6 = 36.0",
+    "status": "ok",
+    "value": 36.0,
+    "stated": 36.0
+   },
+   {
+    "line": 241,
+    "text": "21.2 + 3 = 24.2",
+    "status": "ok",
+    "value": 24.2,
+    "stated": 24.2
+   },
+   {
+    "line": 242,
+    "text": "212 + 3 = 215",
+    "status": "ok",
+    "value": 215,
+    "stated": 215.0
+   },
+   {
+    "line": 333,
+    "text": "6,000 - 1,000 = 5,000",
+    "status": "ok",
+    "value": 5000,
+    "stated": 5000.0
+   },
+   {
+    "line": 334,
+    "text": "5,000 - 1,000 = 4,000",
+    "status": "ok",
+    "value": 4000,
+    "stated": 4000.0
+   },
+   {
+    "line": 335,
+    "text": "5,000 ÷ 4,000 = 1.25",
+    "status": "ok",
+    "value": 1.25,
+    "stated": 1.25
+   }
+  ],
+  "conclusions": [
+   {
+    "line": 74,
+    "text": "In plain words: the network can see 93 of every 100 tonnes that valley grew.",
+    "n_numbers": 2,
+    "ungrounded": [
+     "100"
+    ],
+    "has_digit": true
+   },
+   {
+    "line": 185,
+    "text": "So it adds nothing to the worker's own pledge budget.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false
+   }
+  ],
+  "followers": [
+   {
+    "line": 74,
+    "text": "In plain words: the network can see 93 of every 100 tonnes that valley grew.",
+    "n_numbers": 2,
+    "ungrounded": [
+     "100"
+    ],
+    "has_digit": true,
+    "marker": true
+   },
+   {
+    "line": 106,
+    "text": "Row 2g.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 123,
+    "text": "The beef did not build the barn.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 135,
+    "text": "Close the co-operative and open a new one with the same ten people.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 158,
+    "text": "Both figures are correct.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 174,
+    "text": "---",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 209,
+    "text": "One pledged hour remains against the mowing, and the resident's remaining budget is still 2 hours.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 222,
+    "text": "One buyer taking both carries 100 MJ, not 200 (row 10e), because both records name the same parcel.",
+    "n_numbers": 2,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 235,
+    "text": "Every product drawn from that tank names M-0071, so two products name one parcel and the union counts it once (row 10e).",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 244,
+    "text": "Row 10g is what makes either figure checkable.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 272,
+    "text": "Both are in the log.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 285,
+    "text": "Same printed figure, same incompleteness, opposite labels.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 312,
+    "text": "No improvement in the eighty farms' evidence will ever reveal the twenty.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 327,
+    "text": "Both methods add to 6,000 t across the twenty.",
+    "n_numbers": 1,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 338,
+    "text": "The five that came forward produced less per hectare than the pool assumed, so the fifteen who stayed carry more.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 376,
+    "text": "B is not being judged and B is not being punished.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   },
+   {
+    "line": 400,
+    "text": "Two more were proposed, tested, and rejected on 2026-08-22.",
+    "n_numbers": 2,
+    "ungrounded": [
+     "22"
+    ],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 418,
+    "text": "---",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   }
+  ]
+ },
+ "Strategy": {
+  "equations": [],
+  "conclusions": [],
+  "followers": [
+   {
+    "line": 96,
+    "text": "Critical path: C1 ✅ → C3 (in progress) → C4.",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": true,
+    "marker": false
+   },
+   {
+    "line": 190,
+    "text": "---",
+    "n_numbers": 0,
+    "ungrounded": [],
+    "has_digit": false,
+    "marker": false
+   }
+  ]
+ }
+}

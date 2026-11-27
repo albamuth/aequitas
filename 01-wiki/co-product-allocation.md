@@ -1,6 +1,6 @@
 ---
 title: Co-product allocation
-summary: A joint process's cost is not divided; every co-product carries the whole cost of the steps it passed through against its own mass, a ledger walk unions parcels rather than summing them, and a finer reading can only lower a figure.
+summary: A joint process's cost is not divided; every co-product has the whole cost of the steps it passed through against its own mass, a ledger walk unions parcels rather than summing them, and a finer reading can only lower a figure.
 type: mechanism
 ids: [§3.4a, OP-17]
 status: settled
@@ -23,8 +23,8 @@ edges:
   - {rel: tested_by, to: 06-simulation/method-spread/RESULTS.md}
   - {rel: tested_by, to: 06-simulation/chain-resolution/RESULTS.md}
   - {rel: tested_by, to: 06-simulation/allocation-engine/RECURSION_RESULTS.md}
-  - {rel: source, to: "Foundations §2.5"}
-  - {rel: source, to: "Foundations §3.4a"}
+  - {rel: source, to: "Foundations §2.8"}
+  - {rel: source, to: "Foundations §3.8"}
   - {rel: source, to: 00-strategy/open-problems/OP-17_coproduct_allocation.md}
 ---
 # Co-Product Allocation
@@ -32,7 +32,7 @@ edges:
 > **Version:** 0.1
 > **Date:** 2026-09-16
 
-> One process, several outputs, one pool of debit. **There is no split. Every co-product carries the whole process cost, read against its own output mass.**
+> One process, several outputs, one pool of debit. **There is no split. Every co-product has the whole process cost, read against its own output mass.**
 >
 > **⚠️ This page was rewritten on 2026-09-03.** It previously said the split was a measurement, because the process itself performed it. **That rule was withdrawn** after 36 methods that all satisfied its four obligations came out **6.31× apart**. What follows is the rule that replaced it.
 
@@ -48,7 +48,7 @@ The classical form is sharper. Once joint production is admitted, [Sraffa and St
 
 ## The answer
 
-> **A joint process's cost is not divided. Every co-product carries the whole cost of the process it came through, read against its own output mass.**
+> **A joint process's cost is not divided. Every co-product has the whole cost of the process it came through, read against its own output mass.**
 
 **Why there is nothing to divide.** The feed a steer eats is not spent partly on the beef and partly on the hide. **It is spent entirely on both.** Take the hide away and raising the animal costs the same. **So no fraction of the feed belongs to the beef, and any number claiming to be that fraction was invented.**
 
@@ -61,7 +61,7 @@ A process consumes **100 MJ** and **10 hours**, and yields **100 kg of A** and *
 | **A**, 100 kg | 100 ÷ 100 = **1.000 MJ/kg** | **0.100 h/kg** |
 | **B**, 300 kg | 100 ÷ 300 = **0.333 MJ/kg** | **0.033 h/kg** |
 
-**The books do not hold 200 MJ.** Both records point at **the same** 100 MJ — one supplier, one delivery, one record. [non-fungibility](non-fungibility.md) says a debit is a unique record of one specific event, **so a ledger walk is a union over identified parcels, never a sum.** One buyer taking both carries 100 MJ.
+**The books do not hold 200 MJ.** Both records point at **the same** 100 MJ — one supplier, one delivery, one record. [non-fungibility](non-fungibility.md) says a debit is a unique record of one specific event, **so a ledger walk is a union over identified parcels, never a sum.** One buyer taking both takes on 100 MJ.
 
 ### Where the parcel's identity comes from
 
@@ -72,13 +72,13 @@ A process consumes **100 MJ** and **10 hours**, and yields **100 kg of A** and *
 
 **So two deliveries pumped into one tank stop being two.** Anything drawn from the tank names the mixture, and two products drawn from it name the same thing.
 
-**A mix or a split is an ordinary process and carries what it consumed.** Two 100 MJ deliveries plus 12 MJ of pumping make a mix parcel of **212 MJ**. Draw 10 kg from that 100 kg tank at a 3 MJ pump and the child carries `21.2 + 3 =` **24.2 MJ**.
+**A mix or a split is an ordinary process and has what it consumed.** Two 100 MJ deliveries plus 12 MJ of pumping make a mix parcel of **212 MJ**. Draw 10 kg from that 100 kg tank at a 3 MJ pump and the child has `21.2 + 3 =` **24.2 MJ**.
 
-**A split is not joint production.** A joint process divides nothing. **A split divides a real thing, so it divides by mass, on each physical quantity separately** — see [debit-taxonomy](debit-taxonomy.md). Using the joint-production rule on a tank split would make that 10 kg carry the whole tank's 212 MJ, which is ten times too high.
+**A split is not joint production.** A joint process divides nothing. **A split divides a real thing, so it divides by mass, on each physical quantity separately** — see [debit-taxonomy](debit-taxonomy.md). Using the joint-production rule on a tank split would make that 10 kg have the whole tank's 212 MJ, which is ten times too high.
 
 **Where a parcel has no mix or split event behind it, that is a missing record**, not an unknowable fact. Conformance row 7 catches it.
 
-*Foundations §3.4a · conformance rows 10e, 10f, 10g. Found by @custos, @hemei and @amber, 2026-09-08.*
+*Foundations §3.8 · conformance rows 10e, 10f, 10g. Found by @custos, @hemei and @amber, 2026-09-08.*
 
 ### What each process now has to supply
 
@@ -94,7 +94,7 @@ A process consumes **100 MJ** and **10 hours**, and yields **100 kg of A** and *
 
 > **A coarse reading is a ceiling on a fine reading of the same chain**, because the steps a product passed through are a subset of all the steps and its mass is unchanged. **Equality holds only for a product that passes through the whole chain.**
 
-**A 600 kg steer, 20 h and 500 MJ over seven steps.** Read as one block, the hide carries **12.5 MJ/kg**. Read as seven steps, it carries **2.0** — it never entered the dry-aging room, and dry-aging is 300 of the 500 MJ. **The packaged beef reads 2.0 either way.**
+**A 600 kg steer, 20 h and 500 MJ over seven steps.** Read as one block, the hide has **12.5 MJ/kg**. Read as seven steps, it has **2.0** — it never entered the dry-aging room, and dry-aging is 300 of the 500 MJ. **The packaged beef reads 2.0 either way.**
 
 **So a producer wanting a lower figure has to buy more measurement.** Confirmed on 1,152 product-resolution pairs: `../06-simulation/chain-resolution/RESULTS.md`.
 | Emission | Atmospheric chemistry + mitigation technology | Hours to remove a tonne, at today's best method |
@@ -132,7 +132,7 @@ Where composition varies, mass is the **low-resolution reading**: recorded at lo
 ## What it does not solve
 
 <!-- struck-ok: names the withdrawn convention in order to record that it was withdrawn -->
-**Labour is no longer one of these.** The farmer's hours are the process's hours, and every co-product carries all of them against its own mass, exactly as the energy does. **The OP-18(α) convention — labour rides the material split — is withdrawn with the split it rode.** The *team* half of OP-18 is **closed as of 2026-09-09**: dividing a jointly-caused debit among the people who caused it is still a declared convention, and [§3.2c's hours basis](physical-trace-test.md) **is the answer**, checked against a metered delivery tailpipe.
+**Labour is no longer one of these.** The farmer's hours are the process's hours, and every co-product has all of them against its own mass, exactly as the energy does. **The OP-18(α) convention — labour rides the material split — is withdrawn with the split it rode.** The *team* half of OP-18 is **closed as of 2026-09-09**: dividing a jointly-caused debit among the people who caused it is still a declared convention, and [§3.2c's hours basis](physical-trace-test.md) **is the answer**, checked against a metered delivery tailpipe.
 
 **Shared overhead.** The barn shelters the whole animal. **All capital and overhead accrues to the asset**, never to the outputs, so there is nothing to inherit. OP-23.
 
@@ -143,7 +143,7 @@ Where composition varies, mass is the **low-resolution reading**: recorded at lo
 | Attack | Defence |
 |---|---|
 | **Ballast output** — make a worthless heavy output to soak up debit | **Nothing is soaked up.** Adding an output does not change any other output's figure, because no figure was ever a share of a pool |
-| **Call a co-product waste, so the rest looks cheap** | **The label buys nothing.** The remaining product already carries the whole process cost |
+| **Call a co-product waste, so the rest looks cheap** | **The label buys nothing.** The remaining product already has the whole process cost |
 | **Boundary gerrymandering** — read one process as two to lower the base | **Not an attack, it is resolution.** A coarse reading is a **ceiling** on a fine one, so a finer reading only ever lowers a figure — and it does so by being truer. **A producer wanting a lower figure has to buy more measurement** |
 | **Instrument shopping** | **No instrument is chosen.** The cost of the process, the output masses and the passage list are all read at the fence |
 | **Constant capture** — publish energetics favourable to your sector | [rival-sector-audit](rival-sector-audit.md). **Open — OP-24, unchanged** |
@@ -168,4 +168,4 @@ Where composition varies, mass is the **low-resolution reading**: recorded at lo
 
 ---
 *Status: settled (the rule) / unproven (recursion convergence)*
-*Source: `00-strategy/open-problems/OP-17_coproduct_allocation.md`; `00-strategy/Aequitas_Foundations.md` §3.4a*
+*Source: `00-strategy/open-problems/OP-17_coproduct_allocation.md`; `00-strategy/Aequitas_Foundations.md` §3.8*

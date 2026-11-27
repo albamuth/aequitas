@@ -139,4 +139,4 @@ python ceiling_rubric.py
 | Request | Method | Source | Status |
 |---|---|---|---|
 | `sr-20260923-run-the-rubric-s-12-self-tests-at-every-floo` | Negative control | Lipsitch et al. 2010 | ⚠️ **Blocked.** A negative control needs a population *known* to be good. **Nothing defines one yet**, so this waits on the population source above |
-| `sr-20260923-sweep-the-saturated-fraction-s-and-the-floor` | Vary `s` and `F` together, expected results declared first | Saltelli et al. 2019; Nosek et al. 2018 | **Method sourced. On hold:** it would score the rubric, which is void |
+| `sr-20260923-sweep-the-saturated-fraction-s-and-the-floor` | Vary `s` and `F` together, expected results declared first | Saltelli et al. 2019; Nosek et al. 2018 | **Method sourced. Run 2026-11-23:** [`SF_RESULTS.md`](SF_RESULTS.md). It maps the rubric's domain and is not evidence, because the rubric is void |

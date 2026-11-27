@@ -15,7 +15,7 @@ edges:
   - {rel: open_under, to: OP-22}
   - {rel: tested_by, to: 06-simulation/residual-unravelling/RESULTS.md}
   - {rel: source, to: "Foundations §4.3"}
-  - {rel: source, to: "Overview §7"}
+  - {rel: source, to: "Overview §5"}
 ---
 # Verification Ladder
 
@@ -61,7 +61,7 @@ Prior art worth mining when the ecosystem question becomes concrete: EigenTrust,
 
 ## What a check costs, rung by rung
 
-> **Moved here from Foundations §4 on 2026-08-27, when §4, §5 and §6 were consolidated. The rule stays in Foundations §4.3. This page carries the worked detail.**
+> **Moved here from Foundations §4 on 2026-08-27, when §4, §6 and §7 were consolidated. The rule stays in Foundations §4.3. This page has the worked detail.**
 
 **A rung has two prices, and they move in opposite directions.**
 
@@ -103,7 +103,7 @@ Suppose a producer reports that self-tracking costs **40%** of what they produce
 
 ### The measured threshold, and how to read it
 
-`06-simulation/residual-unravelling/residual_unravelling.py` sweeps a producer's disclosure cost against a population whose median unit carries about **1.0** in debit.
+`06-simulation/residual-unravelling/residual_unravelling.py` sweeps a producer's disclosure cost against a population whose median unit has about **1.0** in debit.
 
 | Disclosure cost | What happens to the dark pool |
 |---|---|

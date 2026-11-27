@@ -18,8 +18,8 @@ edges:
   - {rel: open_under, to: OP-10}
   - {rel: tested_by, to: 06-simulation/ic-recompute-cost/KSWEEP_RESULTS.md}
   - {rel: source, to: "Foundations §2.2"}
-  - {rel: source, to: "Foundations §3.2a"}
-  - {rel: source, to: "Foundations §3.4a"}
+  - {rel: source, to: "Foundations §3.3"}
+  - {rel: source, to: "Foundations §3.8"}
 ---
 # Debit is a vector
 
@@ -49,14 +49,14 @@ edges:
 
 ## An example, with the numbers
 
-**A tank holds a 100 kg parcel of gas carrying 212 MJ.** Somebody draws off 10 kg with a pump that consumes 3 MJ. *(Digits from Foundations §3.4a; the hour rates are illustrative.)*
+**A tank holds a 100 kg parcel of gas holding 212 MJ.** Somebody draws off 10 kg with a pump that consumes 3 MJ. *(Digits from Foundations §3.8; the hour rates are illustrative.)*
 
 | | Mass | Energy |
 |---|--:|--:|
 | The parent parcel | 100 kg | 212 MJ |
 | The 10 kg child, divided by mass on each line | 10 kg | 21.2 MJ |
 | Plus the pump | — | + 3 MJ |
-| **The child parcel carries** | **10 kg** | **24.2 MJ** |
+| **The child parcel has** | **10 kg** | **24.2 MJ** |
 
 **Now two networks read that same child parcel.**
 
@@ -65,13 +65,13 @@ edges:
 | The child's energy line | 24.2 MJ | 24.2 MJ |
 | What it reads as | **0.242 h** | **0.484 h** |
 
-**In plain words: both networks agree the child carries 24.2 MJ, because the split was done on the joules.** They disagree about the hours, and that is the only thing they are allowed to disagree about. Had the parent been stored as "2.12 hours" under A's model and split there, B could never have re-read it.
+**In plain words: both networks agree the child has 24.2 MJ, because the split was done on the joules.** They disagree about the hours, and that is the only thing they are allowed to disagree about. Had the parent been stored as "2.12 hours" under A's model and split there, B could never have re-read it.
 
 **The same rule is why a better capture method re-reads history.** 40 litres of petrol is stored as 40 litres. At 0.05 h per kg of CO₂ it reads 4.62 hours; halve what capture costs and the same 40 litres reads 2.31 hours, backwards through every record that ever held a litre ([retroactive-reweighting](retroactive-reweighting.md)).
 
 ## What this costs
 
-**A re-weighting pass has to touch every dimension of every event.** Measured: at `k` = 3 dimensions a billion-event log re-weights in about 26 seconds on one ordinary machine, about a third of a record-check pass, and each further dimension adds about 0.12 to that ratio (Foundations §3.4a). A real ledger carries more than three dimensions, so the figure is quoted with its `k`.
+**A re-weighting pass has to touch every dimension of every event.** Measured: at `k` = 3 dimensions a billion-event log re-weights in about 26 seconds on one ordinary machine, about a third of a record-check pass, and each further dimension adds about 0.12 to that ratio (Foundations §3.8). A real ledger has more than three dimensions, so the figure is quoted with its `k`.
 
 ## Depends on
 
@@ -85,4 +85,4 @@ edges:
 
 ---
 *Status: settled*
-*Source: `00-strategy/Aequitas_Foundations.md` §2.2 (a debit is stored as a bundle), §3.2a (the rule), §3.4a (a split is not joint production); `Aequitas_Conformance.md` rows 5, 10, 10f*
+*Source: `00-strategy/Aequitas_Foundations.md` §2.2 (a debit is stored as a bundle), §3.3 (the rule), §3.8 (a split is not joint production); `Aequitas_Conformance.md` rows 5, 10, 10f*

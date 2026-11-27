@@ -13,7 +13,7 @@ edges:
   - {rel: open_under, to: OP-16}
   - {rel: source, to: "Foundations §1"}
   - {rel: source, to: "Foundations §2.3"}
-  - {rel: source, to: "Foundations §3.4a"}
+  - {rel: source, to: "Foundations §3.8"}
 ---
 # Time as Yardstick
 
@@ -31,7 +31,7 @@ But there is **no wage rate**. No one's hour is worth 3× another's hour. Differ
 | Difference | How it resolves |
 |---|---|
 | **Hard labor** | Extra caloric intake → recorded as real food-production cost |
-| **Skilled labor** | **Training is credited work in its own right, discharged at the time of training.** Nothing flows downstream — a person who asks for care that their network does not count as essential carries the doctor's time and the materials the treatment used up, *not* the education. See [education-as-credited-work](education-as-credited-work.md). |
+| **Skilled labor** | **Training is credited work in its own right, discharged at the time of training.** Nothing flows downstream — a person who asks for care that their network does not count as essential has the doctor's time and the materials the treatment used up, *not* the education. See [education-as-credited-work](education-as-credited-work.md). |
 | **Hazardous labor** | Health harms, once discovered, are retroactively injected as debit into the products that caused them ([retroactive-reweighting](retroactive-reweighting.md)) |
 
 > **⚠ Amended in Foundations v0.3.** The skilled-labour row previously read *"training is a real cost that flows downstream into the debit of whoever receives the service."* That rule answered a *pricing* question and left the *incentive* question open — it made the service expensive without ever rewarding the trainee, which is exactly the failure 45 years of time-banking evidence attributes to flat-hour crediting. Front-loading dissolved OP-11 rather than solving it.
@@ -72,4 +72,4 @@ This turns out to solve a problem a century of life-cycle-assessment literature 
 
 ---
 *Status: settled (the axiom) / provisional (the caloric accounting method) / open (onerousness)*
-*Source: `00-strategy/Aequitas_Foundations.md` A2, §3.4a*
+*Source: `00-strategy/Aequitas_Foundations.md` A2, §3.8*

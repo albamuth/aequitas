@@ -9,7 +9,7 @@ edges:
   - {rel: depends_on, to: cost-not-price}
   - {rel: implies, to: capitalism-cannot-function}
   - {rel: source, to: "Foundations §3.2"}
-  - {rel: source, to: "Overview §1"}
+  - {rel: source, to: "Overview §3"}
 ---
 # The Self-Work Identity
 
