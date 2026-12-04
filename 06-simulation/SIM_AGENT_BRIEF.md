@@ -57,8 +57,8 @@
 **You do not choose it.** The picker does. Run it once, at the start, and take what it prints:
 
 ```bash
-python3 06-simulation/bin/pick_sim.py          # tonight's block
-python3 06-simulation/bin/pick_sim.py --list   # every open request, oldest first
+python 06-simulation/bin/pick_sim.py          # tonight's block
+python 06-simulation/bin/pick_sim.py --list   # every open request, oldest first
 ```
 
 > **The rule: the author's pin if there is one, otherwise the oldest open request that no report in `log/` has run.**

@@ -7,7 +7,7 @@
 **Retrieved:** 2026-11-23
 **URL:** [Egger et al., Econometrica 2022 (public-access copy, NSF PAR)](https://par.nsf.gov/servlets/purl/10445626). Also: [NBER working paper w26600 page](https://www.nber.org/papers/w26600), [NBER PDF](https://www.nber.org/system/files/working_papers/w26600/revisions/w26600.rev0.pdf), [Econometrica page](https://econometricsociety.org/publications/econometrica/browse/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-From-Kenya).
 **Read:** full text of the 41-page public-access copy of the published version (text extracted from the PDF). I read the introduction, study design, the household, firm and price results, the multiplier section (5.1), and the capacity discussion (section 7). Table V (the multiplier table) came out of the PDF as scrambled text, so I took the multiplier figures and their tests from the prose, not from the table. I did not read the supplementary appendices. I did not open the NBER PDF.
-**Local copy:** [files/Egger-et-al_2022_kenya-cash-transfers-ge_Econometrica-accepted.pdf](files/Egger-et-al_2022_kenya-cash-transfers-ge_Econometrica-accepted.pdf) (1.0 MB, the open public-access copy)
+**Local copy:** `files/Egger-et-al_2022_kenya-cash-transfers-ge_Econometrica-accepted.pdf` (kept on the author's computer, not published) (1.0 MB, the open public-access copy)
 
 ## Why this matters to Aequitas
 

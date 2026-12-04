@@ -10,7 +10,7 @@
 > **Regenerate with:** `python bin/distill.py`
 
 > **Source:** [`Aequitas_Foundations.md`](Aequitas_Foundations.md) · **version 1.2**
-> **Size:** 129,320 bytes, from 269,436 — **48% of the source**
+> **Size:** 129,320 bytes, from 269,424 — **48% of the source**
 
 **What was kept:** section 1 (the axioms) word for word, every heading, every rule, every table, and
 the stated result of every worked example. **What was dropped:** the explanation prose between them.

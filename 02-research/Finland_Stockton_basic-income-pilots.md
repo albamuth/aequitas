@@ -24,7 +24,7 @@
 - Verho et al.: the abstract (AEA page and catalogue entry) and the online appendix (dated 11 March 2021, read in full as text), which holds the robustness table with the exact estimates. I could not open the main paper or the working paper: the VATT PDF returned an access error (403) and the AEA article is behind a paywall.
 - Kangas et al. final report: not opened. Kela and ministry pages returned errors or no text. Everything on it below comes from a web search summary and is marked second-hand.
 - West et al.: the first-year report PDF, text extracted. I read the executive summary, the design pages and the employment section (pages 1, 3, 19–20). I did not read the sections on income volatility and health in full.
-**Local copy:** [files/West-et-al_SEED-first-year-preliminary-analysis.pdf](files/West-et-al_SEED-first-year-preliminary-analysis.pdf) (4.0 MB, public report). No local copy for the Finnish sources.
+**Local copy:** `files/West-et-al_SEED-first-year-preliminary-analysis.pdf` (kept on the author's computer, not published) (4.0 MB, public report). No local copy for the Finnish sources.
 
 ## Why this matters to Aequitas
 

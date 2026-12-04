@@ -1,0 +1,145 @@
+active sectors 174 | PCE dropped ($M) 59904.0
+rebuild vs published ERM, Frobenius error: 0.0154
+published   : 113.51 M jobs, 609.9 h/cap, Track-1 median adult 631.1 h
+rebuilt ITA : 115.56 M jobs, 620.9 h/cap, Track-1 median adult 642.5 h  (1.80% vs published)
+secondary share of total output by tau: {'0.0': 0.0764, '0.01': 0.062, '0.05': 0.0331, '0.1': 0.0221}
+
+GRID (move in PCE-embodied jobs vs ITA baseline)
+cap   home      tau   theta   jobs(M)   Track1(h)   move%   negative-input-cells
+none  largest   0.00  0.00    115.56      642.5   +0.000   0
+none  largest   0.00  0.25    115.48      642.0   -0.071   10125
+none  largest   0.00  0.50    115.37      641.4   -0.163   10666
+none  largest   0.00  0.75    115.23      640.7   -0.281   11072
+none  largest   0.00  1.00    115.06      639.7   -0.430   11446
+none  largest   0.01  0.00    115.56      642.5   +0.000   0
+none  largest   0.01  0.25    115.40      641.6   -0.142   4213
+none  largest   0.01  0.50    115.21      640.6   -0.300   4507
+none  largest   0.01  0.75    115.00      639.4   -0.479   4756
+none  largest   0.01  1.00    114.77      638.1   -0.683   5007
+none  largest   0.05  0.00    115.56      642.5   +0.000   0
+none  largest   0.05  0.25    115.52      642.2   -0.037   1446
+none  largest   0.05  0.50    115.47      642.0   -0.079   1580
+none  largest   0.05  0.75    115.41      641.7   -0.127   1684
+none  largest   0.05  1.00    115.35      641.3   -0.181   1782
+none  largest   0.10  0.00    115.56      642.5   +0.000   0
+none  largest   0.10  0.25    115.55      642.4   -0.011   784
+none  largest   0.10  0.50    115.53      642.3   -0.026   873
+none  largest   0.10  0.75    115.51      642.2   -0.046   933
+none  largest   0.10  1.00    115.48      642.0   -0.071   995
+none  weighted  0.00  0.00    115.56      642.5   +0.000   0
+none  weighted  0.00  0.25    115.45      641.9   -0.093   10122
+none  weighted  0.00  0.50    115.31      641.1   -0.214   10657
+none  weighted  0.00  0.75    115.13      640.1   -0.369   11059
+none  weighted  0.00  1.00    114.90      638.8   -0.567   11439
+none  weighted  0.01  0.00    115.56      642.5   +0.000   0
+none  weighted  0.01  0.25    115.37      641.4   -0.163   4225
+none  weighted  0.01  0.50    115.16      640.2   -0.349   4527
+none  weighted  0.01  0.75    114.91      638.9   -0.563   4781
+none  weighted  0.01  1.00    114.62      637.3   -0.810   5035
+none  weighted  0.05  0.00    115.56      642.5   +0.000   0
+none  weighted  0.05  0.25    115.52      642.2   -0.038   1465
+none  weighted  0.05  0.50    115.47      642.0   -0.080   1597
+none  weighted  0.05  0.75    115.41      641.7   -0.128   1702
+none  weighted  0.05  1.00    115.35      641.3   -0.182   1803
+none  weighted  0.10  0.00    115.56      642.5   +0.000   0
+none  weighted  0.10  0.25    115.55      642.4   -0.011   803
+none  weighted  0.10  0.50    115.53      642.3   -0.026   889
+none  weighted  0.10  0.75    115.51      642.2   -0.046   950
+none  weighted  0.10  1.00    115.48      642.0   -0.071   1014
+clip  largest   0.00  0.00    115.56      642.5   +0.000   0
+clip  largest   0.00  0.25    115.51      642.2   -0.042   0
+clip  largest   0.00  0.50    115.45      641.9   -0.094   0
+clip  largest   0.00  0.75    115.37      641.5   -0.161   0
+clip  largest   0.00  1.00    115.29      641.0   -0.235   0
+clip  largest   0.01  0.00    115.56      642.5   +0.000   0
+clip  largest   0.01  0.25    115.43      641.8   -0.112   0
+clip  largest   0.01  0.50    115.29      641.0   -0.230   0
+clip  largest   0.01  0.75    115.15      640.2   -0.355   0
+clip  largest   0.01  1.00    115.00      639.4   -0.482   0
+clip  largest   0.05  0.00    115.56      642.5   +0.000   0
+clip  largest   0.05  0.25    115.55      642.4   -0.010   0
+clip  largest   0.05  0.50    115.55      642.4   -0.011   0
+clip  largest   0.05  0.75    115.56      642.5   -0.003   0
+clip  largest   0.05  1.00    115.59      642.6   +0.025   0
+clip  largest   0.10  0.00    115.56      642.5   +0.000   0
+clip  largest   0.10  0.25    115.58      642.6   +0.017   0
+clip  largest   0.10  0.50    115.61      642.8   +0.042   0
+clip  largest   0.10  0.75    115.65      643.0   +0.077   0
+clip  largest   0.10  1.00    115.71      643.3   +0.133   0
+clip  weighted  0.00  0.00    115.56      642.5   +0.000   0
+clip  weighted  0.00  0.25    115.48      642.1   -0.065   0
+clip  weighted  0.00  0.50    115.39      641.6   -0.146   0
+clip  weighted  0.00  0.75    115.27      640.9   -0.253   0
+clip  weighted  0.00  1.00    115.12      640.0   -0.380   0
+clip  weighted  0.01  0.00    115.56      642.5   +0.000   0
+clip  weighted  0.01  0.25    115.40      641.6   -0.133   0
+clip  weighted  0.01  0.50    115.24      640.7   -0.279   0
+clip  weighted  0.01  0.75    115.05      639.7   -0.441   0
+clip  weighted  0.01  1.00    114.85      638.5   -0.615   0
+clip  weighted  0.05  0.00    115.56      642.5   +0.000   0
+clip  weighted  0.05  0.25    115.55      642.4   -0.010   0
+clip  weighted  0.05  0.50    115.54      642.4   -0.012   0
+clip  weighted  0.05  0.75    115.55      642.5   -0.004   0
+clip  weighted  0.05  1.00    115.59      642.6   +0.023   0
+clip  weighted  0.10  0.00    115.56      642.5   +0.000   0
+clip  weighted  0.10  0.25    115.58      642.6   +0.017   0
+clip  weighted  0.10  0.50    115.61      642.8   +0.042   0
+clip  weighted  0.10  0.75    115.65      643.0   +0.077   0
+clip  weighted  0.10  1.00    115.71      643.3   +0.133   0
+all   largest   0.00  0.00    115.56      642.5   +0.000   0
+all   largest   0.00  0.25    115.56      642.5   +0.000   0
+all   largest   0.00  0.50    115.56      642.5   +0.000   0
+all   largest   0.00  0.75    115.56      642.5   +0.000   0
+all   largest   0.00  1.00    115.56      642.5   +0.000   0
+all   largest   0.01  0.00    115.56      642.5   +0.000   0
+all   largest   0.01  0.25    115.56      642.5   -0.000   0
+all   largest   0.01  0.50    115.56      642.5   -0.000   0
+all   largest   0.01  0.75    115.56      642.5   -0.000   0
+all   largest   0.01  1.00    115.56      642.5   -0.000   0
+all   largest   0.05  0.00    115.56      642.5   +0.000   0
+all   largest   0.05  0.25    115.56      642.5   -0.000   0
+all   largest   0.05  0.50    115.56      642.5   -0.000   0
+all   largest   0.05  0.75    115.56      642.5   -0.000   0
+all   largest   0.05  1.00    115.56      642.5   -0.000   0
+all   largest   0.10  0.00    115.56      642.5   +0.000   0
+all   largest   0.10  0.25    115.56      642.5   -0.000   0
+all   largest   0.10  0.50    115.56      642.5   -0.000   0
+all   largest   0.10  0.75    115.56      642.5   -0.000   0
+all   largest   0.10  1.00    115.56      642.5   -0.000   0
+all   weighted  0.00  0.00    115.56      642.5   +0.000   0
+all   weighted  0.00  0.25    115.56      642.5   +0.000   0
+all   weighted  0.00  0.50    115.56      642.5   +0.000   0
+all   weighted  0.00  0.75    115.56      642.5   +0.000   0
+all   weighted  0.00  1.00    115.56      642.5   +0.000   0
+all   weighted  0.01  0.00    115.56      642.5   +0.000   0
+all   weighted  0.01  0.25    115.56      642.5   -0.000   0
+all   weighted  0.01  0.50    115.56      642.5   -0.000   0
+all   weighted  0.01  0.75    115.56      642.5   -0.000   0
+all   weighted  0.01  1.00    115.56      642.5   -0.000   0
+all   weighted  0.05  0.00    115.56      642.5   +0.000   0
+all   weighted  0.05  0.25    115.56      642.5   -0.000   0
+all   weighted  0.05  0.50    115.56      642.5   -0.000   0
+all   weighted  0.05  0.75    115.56      642.5   -0.000   0
+all   weighted  0.05  1.00    115.56      642.5   -0.000   0
+all   weighted  0.10  0.00    115.56      642.5   +0.000   0
+all   weighted  0.10  0.25    115.56      642.5   -0.000   0
+all   weighted  0.10  0.50    115.56      642.5   -0.000   0
+all   weighted  0.10  0.75    115.56      642.5   -0.000   0
+all   weighted  0.10  1.00    115.56      642.5   -0.000   0
+
+grid move % (theta>0), cap=none: min -0.810  max -0.011  mean -0.214
+
+grid move % (theta>0), cap=clip: min -0.615  max +0.133  mean -0.109
+
+grid move % (theta>0), cap=all: min -0.000  max +0.000  mean -0.000
+monte carlo cap=none (200 draws, per-cell theta ~ U(0,1)): mean -0.213 sd 0.149 p05 -0.486 p95 +0.004 min -0.585 max +0.103
+monte carlo cap=clip (200 draws, per-cell theta ~ U(0,1)): mean -0.136 sd 0.150 p05 -0.385 p95 +0.074 min -0.537 max +0.162
+gross reallocation across commodities under full redefinition: 4.15 M jobs
+   +0.441 M jobs  All other food and drinking places
+   +0.316 M jobs  Home healthcare services
+   -0.263 M jobs  Gambling industries (except casino hotels)
+   -0.262 M jobs  Hospitals; private
+   -0.205 M jobs  Funds, trusts, and other financial vehicles
+   -0.200 M jobs  Pharmaceutical and medicine manufacturing
+   -0.163 M jobs  Electric power generation, transmission and distribution
+   -0.132 M jobs  Accommodation

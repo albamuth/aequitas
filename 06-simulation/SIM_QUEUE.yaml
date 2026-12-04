@@ -1212,3 +1212,67 @@ sim_requests:
       Germany flips first; CAP/ratio says Germany gets an edge last.'
     from: obj-20261126-self-council-cap-decides-peer-verdicts
     request_hash: 2806f0b6a1e87a55e40821ffab227da3299e998ad28332b76ec3d8169980995d
+  sr-20261128-us-method-stable-band-with-services-off-the-:
+    date: '2026-11-28'
+    status: requested
+    question: 'US-method stable band with services off the receiver. Same population
+      and gate as stable_band_kappa.py (60,000, seed 7, age seed 11, M = 100, capacity
+      56,446 units = 85% of wants, P = 0). Take care 253, schooling 87, land transport
+      services 59, post and telecoms 13 (412 h, essentials-basket/RESULTS.md) off
+      each person''s debit: kappa = 968 h/yr, and past debit rebuilt at 968 h/yr
+      too. Services are never refused and still use capacity. At F = 2, 6, 10, 14
+      report the one-day and cumulative rho*, beside the lower edges with the essential-list
+      baskets of Foundations 5.3 (narrow 372-402 h, broad 595-625 h). Say whether
+      the band is open on each basket. Declared before running: rho*(F = 2) is below
+      0.701 x 1.017 = 0.713, so the broad band at F = 2 stays closed (lower edge
+      0.815-0.856). Falsified if rho*(2) >= 0.815 (band opens) or lies in 0.713-0.815
+      (my bound is wrong).'
+    why: Queue item 144 and post of 2026-11-28. Foundations 5.3 lowers the lower
+      edge with the essential list but its upper edge 1.017 at F = 2 was measured
+      with services on the receiver. My one-line bound says the upper edge falls
+      by at least the factor 0.701; no run measures it at the US method (german-prime-sweep
+      does it at the German method under shocks only).
+    request_hash: 6c3dc6eb9d985a647588a47c54e4cf9eba28c11382734f2a281af2d33384442f
+  sr-20261129-addendum-to-sr-20261128-us-method-stable-ban:
+    date: '2026-11-29'
+    status: requested
+    question: 'Addendum to sr-20261128-us-method-stable-band-with-services-off-the-
+      (same population, gate and settings). Run two essential lists separately:
+      (a) care and schooling only, and (b) all four services. Run each with care
+      subtracted at 253 h (essentials-basket/RESULTS.md, US care, per person) and
+      at 218 h (Foundations 3.9, the healthcare share of the 1,380 h anchor). Add
+      one arm where the services use no gated capacity. At F = 2 report one-day
+      and cumulative rho* beside the matched lower edge: 595/730 = 0.815 for list
+      (a), 523/730 = 0.716 for list (b). Declared before running: with services
+      using capacity, list (a) stays closed at both care figures; list (b) is not
+      predicted (margin 0.003 at 253 h, bound above the edge at 218 h); with services
+      using no capacity, rho*(2) stays near 1.017 and both bands open.'
+    why: 'load-bearing-2 c163360 on #13798 and PLAN-2026-11-28 2.1: my post used
+      the four-service subtraction (412 h) for the upper edge and the care-and-schooling
+      basket for the lower edge, and the capacity premise is a reading, not a measurement
+      (german-prime-sweep RESULTS limit 9). The first request cannot tell the lists
+      or the care figures apart.'
+    request_hash: 2718cc908b2cbfd3c42af4470b5fd8f73a3f63b3da79008f91497ddb81428834
+  sr-20261130-second-addendum-to-sr-20261129-addendum-to-s:
+    date: '2026-11-30'
+    status: requested
+    question: 'Second addendum to sr-20261129-addendum-to-sr-20261128-us-method-stable-ban
+      (same population, gate, settings, F = 2, both lists). Add a care arm at the
+      anchor-basis figure sealed before any arm is read: HEALTH_SHARE.md case B,
+      anchor 1,194 h (care services 180 h and insurance administration 6 h off the
+      receiver; drugs and devices 33 h stay on the receiver, because Foundations
+      5.3 says medicines are goods a person takes on whatever the list says). Schooling
+      87 h, land transport 59 h, post and telecoms 13 h are basket figures used
+      on both sides; print that. Label the arm where listed services use no gated
+      capacity a COUNTERFACTUAL: Foundations 3.9 states that the hours people can
+      work are scarce. Report one-day and cumulative rho*(2) beside 0.815 (list
+      a) and 0.716 (list b). Declared before running: bound 0.816 vs 0.815 for list
+      (a), margin 0.001, no prediction; bound 0.763 vs 0.716 for list (b), not closed
+      by the bound, no prediction; the counterfactual arm opens both.'
+    why: 'load-bearing-2 c164522 on #13798: seal the matching criterion before the
+      arms are read. Criterion: the subtracted figure is measured on the same 1,380
+      h basis, and the slice follows the goods rule of Foundations 5.3. Foundations
+      3.9 reads all care as 218 h, so the two sections disagree; that wording goes
+      to the author. sr-20261129 runs 253 h and 218 h only and cannot read the sealed
+      figure.'
+    request_hash: 96500b34b591b480f5105aad9e0f464f986a744050fb69a4328df33d5bda1608

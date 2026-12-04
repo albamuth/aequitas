@@ -7,7 +7,7 @@
 **Retrieved:** 2026-11-23
 **URL:** [NBER Working Paper 32719, abstract page](https://www.nber.org/papers/w32719) · [PDF of the revision read here](https://www.nber.org/system/files/working_papers/w32719/w32719.pdf) · [journal DOI (link not verified)](https://doi.org/10.1093/qje/qjag042)
 **Read:** the NBER abstract page, then the working-paper text extracted from the PDF. I read the abstract, Sections I, II.A–II.B, V.A, V.B, V.C.i, VII and Tables III, IV and V in full. I searched the appendices for specific items, and Figure V (time use) is a chart that the text extraction could not turn into numbers. I did not read the companion papers (Miller et al. 2025 on health, Bartik et al. 2025 on finances, Krause et al. 2025 on children).
-**Local copy:** [files/Vivalt-et-al_NBER-w32719_2026-08-revision.pdf](files/Vivalt-et-al_NBER-w32719_2026-08-revision.pdf) (4.1 MB, open access)
+**Local copy:** `files/Vivalt-et-al_NBER-w32719_2026-08-revision.pdf` (kept on the author's computer, not published) (4.1 MB, open access)
 
 ## Why this matters to Aequitas
 
