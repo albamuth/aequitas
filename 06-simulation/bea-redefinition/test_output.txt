@@ -1,0 +1,8 @@
+[ok] theta = 0 returns the baseline tables unchanged
+[ok] redefinition moves output and conserves total output, inputs and jobs
+[ok] full redefinition on a toy recovers the exact commodity-technology answer; ITA does not
+[ok] cap='clip' keeps every table entry non-negative; cap='none' does not (the two arms differ)
+[ok] the industry-by-industry reading fits worse (0.1088 vs 0.0154): the check can tell assumptions apart
+[ok] ITA rebuild matches the published ERM, Frobenius error 0.0154 (< 0.03)
+
+All self-tests passed.

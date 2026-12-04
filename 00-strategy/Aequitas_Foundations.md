@@ -2914,7 +2914,7 @@ A3 therefore does three separate defensive jobs: it forbids accumulation (§6.1)
 
 [^ceiling-sim]: [The disparity ceiling, stated and simulated](../06-simulation/disparity-ceiling/DISPARITY_CEILING.md). Setting: 200,000 simulated people, credit between `F` and 24 hours a day.
 
-[^clearing]: [The clearing ρ, tied to the anchor](../06-simulation/disparity-ceiling/RHO_SWEEP_ANCHOR_RESULTS.md) and [the consumption gate on everything consumed](../06-simulation/stock-consumption gate-clearing/RESULTS.md). Settings: `F` = 10, the US method, one population draw. Essentials are the first 826 h a year of each person's request.
+[^clearing]: [The clearing ρ, tied to the anchor](../06-simulation/disparity-ceiling/RHO_SWEEP_ANCHOR_RESULTS.md) and [the consumption gate on everything consumed](../06-simulation/stock-gate-clearing/RESULTS.md). Settings: `F` = 10, the US method, one population draw. Essentials are the first 826 h a year of each person's request.
 
 [^locked]: [Q4, locked ledgers](../06-simulation/scenario-suite/Q4_LOCKED.md) and [gated against locked](../06-simulation/stable-band/RESULTS_gated_vs_locked.md). The data are the Survey of Consumer Finances for 2022, the Forbes list, and Oxfam's figures for personal footprints. The two shares at ρ = 0.330 are for two spreads of consumption, σ = 0.45 and σ = 0.80.
 

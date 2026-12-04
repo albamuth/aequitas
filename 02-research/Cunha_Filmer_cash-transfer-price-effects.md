@@ -17,7 +17,7 @@
 - Source 2: **the 2018 World Bank working paper only** (full text, extracted from the PDF): abstract, introduction, price results, stunting results, and the discussion of supply. I did **not** read the 2023 journal version, which is behind a paywall. I read its abstract on IDEAS. Numbers below come from the working paper and may differ from the journal version. One difference I know of: the working paper says egg and fish prices rose 6–8% (p. 4), while Egger et al. (2022) quote the 2021 version of Filmer et al. as finding 5–7%. I could not check which the journal version states.
 **Local copy:**
 - Source 1: none (the PDF I read is a publisher copy; I did not save it).
-- Source 2: [files/Filmer-et-al_2018_cash-transfers-food-prices_WB-PRWP-8377.pdf](files/Filmer-et-al_2018_cash-transfers-food-prices_WB-PRWP-8377.pdf) (2.8 MB, World Bank open-access working paper).
+- Source 2: `files/Filmer-et-al_2018_cash-transfers-food-prices_WB-PRWP-8377.pdf` (kept on the author's computer, not published) (2.8 MB, World Bank open-access working paper).
 
 ## Why this matters to Aequitas
 
