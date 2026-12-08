@@ -5,6 +5,7 @@
 >
 > **⚠️ Dated note, 2026-11-04, narrowed 2026-11-07.** §14 now carries the anchor-tied figures. §13.3 below quotes the clearing rate at the pre-anchor unit (baseline about 1.20, −30% disaster about 0.68). Re-measured with demand tied to the 1,380 h/yr anchor, those read **0.33** and **0.19** at `F` = 10 (`../../06-simulation/disparity-ceiling/RHO_SWEEP_ANCHOR_RESULTS.md`; Foundations v0.67 §5.5.7). The argument both sections make — ρ is the adjusting instrument and moves below 1 under stress — is unchanged, and held at the old unit too. The quoted sentences stay as the record of what was argued from.
 > **⚠️ Dated note, 2026-11-18.** Three statements in this paper were changed by the author's rulings of 2026-11-16 and are folded in Foundations v0.72. **Ruling 7** (a child carries no debit): a child takes on debit by their own act; what a child is given stays with the giver; care adds no debit to the child (Foundations §4.4). **§13.1** (a service moves no debit): that holds for an essential service and for a service nobody asked for. A person who asked for a service that is not essential carries its hours (Foundations §4.5). **The verge example** (the mower is credited): work that a pledge named, and that nobody asked to receive, earns the pledge as backing and does not count as credit (Foundations §4.6). The sentences below stay as the record of what was ruled on 2026-09-18.
+> **⚠️ Dated note, 2026-12-08.** This paper quotes Foundations §4.7 as saying that pledges drawn from false credit stand. The author ruled otherwise on 2026-12-08, and Foundations v1.3 §2.4 and §4.7 state the rule: a pledge is drawn in proportion from the credit not yet pledged, and it falls with any part of that credit that a network supersedes as false. The "one asymmetry" box in this paper is written for the earlier rule.
 > **Status:** Rulings settled. **Not folded** — the core documents still carry the old rules. **Two code jobs remain**; see §16.
 >
 > **Fourteen author rulings, all 2026-09-18.**
@@ -280,6 +281,7 @@ The core documents write the gate as `D ≤ ρ·C`. That form has no place in it
 
 **This is the §2.6 move, and `Aequitas_Foundations.md` §4.7 already makes it:** *"it does not replace existing recourse. Courts, small claims, contract law and ordinary social pressure continue to exist and continue to handle fraud between people."* **The accounting is identical whether or not coercion is prevented, so it is not foundational.**
 
+<!-- struck-ok: a dated record of the rule before Foundations v1.3; see the note of 2026-12-08 at the top of this paper -->
 > **⚠️ One asymmetry to state rather than bury.** A coerced money payment can be clawed back by a court. **A coerced pledge cannot be, by this system.** §4.7 says false credit is superseded but *"the pledges themselves are permanent and the work they summoned really happened, so nothing unwinds."*
 >
 > **So a court can punish the coercer and cannot restore the room.** That is a narrower remedy than money offers, and the documents should say so rather than leaving a reader to find it.

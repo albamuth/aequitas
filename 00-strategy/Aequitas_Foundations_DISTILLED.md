@@ -9,8 +9,8 @@
 >
 > **Regenerate with:** `python bin/distill.py`
 
-> **Source:** [`Aequitas_Foundations.md`](Aequitas_Foundations.md) · **version 1.2**
-> **Size:** 129,320 bytes, from 269,424 — **48% of the source**
+> **Source:** [`Aequitas_Foundations.md`](Aequitas_Foundations.md) · **version 1.3**
+> **Size:** 131,419 bytes, from 271,799 — **48% of the source**
 
 **What was kept:** section 1 (the axioms) word for word, every heading, every rule, every table, and
 the stated result of every worked example. **What was dropped:** the explanation prose between them.
@@ -442,6 +442,7 @@ These are the immutable core. Nothing in Aequitas may contradict them, and nothi
 | **An organisation's debit, across its members** | **A convention, on a measurable basis** | **Hours worked**, which are already recorded for credit and already capped at 24 a day by IC-7, so the basis adds no new lever (§3.5) |
 | **The hours a baseline credit activity counts for** | **A convention, on a measurable basis** | **Proof of life is the physical trace: it shows the person lived the day.** How long each recognised activity took is not read off the person. The network publishes one duration per activity, and every living subscriber is credited that duration (§2.3, §5.1). **At `F` = 10, a person who sleeps 6 hours is credited 10 h that day, not 8 h** |
 | **A durable asset's creation-cost, split across its holders** | **A convention, on a measurable basis** | **Holding time is a physical trace, so the split is measured rather than invented:** your share is your holding time divided by the total holding time over the asset's whole life (§4.5) |
+| **A pledge, across the credit records it is drawn from** | **A convention, on a measurable basis** | **In proportion to the hours of each record that the pledger has not yet pledged.** Those hours are recorded. Which of them a pledge used left no trace (§2.4) |
 #### Shared overhead is not divided
 > **The project's hard problem is division, and specifically division of what left no trace.** See the objections register, §0.
 ### 2.9 What this document answers, and what it does not
@@ -985,7 +986,7 @@ These are the immutable core. Nothing in Aequitas may contradict them, and nothi
 | A service that is not essential | A receiver who asked for it confirms it |
 | Essential care, and self-care | The network's evidence rule is met. No receiver has to consent (§4.2) |
 | Enrichment that the network has ratified, such as study | The network's evidence rule for that kind is met (§2.3, §4.2) |
-> **A pair can fake a service.** A friend confirms 8 hours a day of concerts that never happened. The player gains 8 hours of credit, and the friend gains 8 hours of debit. At ρ = 0.330, what the pair may take on together changes by 0.330 × 8 − 8 = −5.36 hours a day. At ρ = 1.2 it changes by 1.2 × 8 − 8 = +1.6 hours a day. This is the wash trade registered as OP-1 (service → influence). IC-7 caps it at 24 hours a day.
+> **A pair can fake a service.** A friend confirms 8 hours a day of concerts that never happened. The player gains 8 hours of credit, and the friend gains 8 hours of debit. The 8 hours are also 8 hours of pledge budget. The player may pledge them to themself, which adds 8 hours of backing, so the player's debit limit rises by 2 × ρ × 8 hours. At ρ = 0.330, what the pair may take on together changes by 2 × 0.330 × 8 − 8 = −2.72 hours a day. At ρ = 1.2 it changes by 2 × 1.2 × 8 − 8 = +11.2 hours a day. **The pair gain where ρ is above 0.5.** With no pledge the two figures are −5.36 and +1.6 hours a day. This is the wash trade registered as OP-1 (service → influence). IC-7 caps it at 24 hours a day. Where the network finds the fake, it supersedes the credit, and the backing that was drawn from it (§4.7).
 ##### Pledged work with no receiver earns the backing, and does not count as credit
 > **Work that a pledge named, and that nobody asked to receive, earns the pledge as backing. The same work done for people who consented to it counts as credit, and they share its hours.**
 ###### An example, with the numbers
@@ -1038,6 +1039,7 @@ These are the immutable core. Nothing in Aequitas may contradict them, and nothi
 | **2** | **Finding the fraud is the network's ordinary work.** The people who do it are credited for their hours whether or not fraud is found. The network's subscribers take on those hours, as they take on the rest of the network's work (above) | §4.3, §4.5 |
 | **3** | **Correcting what the fraud caused is debit on the person who committed it.** Where a legal system that keeps its books in Aequitas spends time and materials on the case, those may land on them too | A4: a consequence is assigned to whoever caused it |
 | **4** | **A thing handed on during its working life keeps the seller's holding-time share of its creation cost.** Only the material leaves with it | §3.2, §4.5 |
+| **5** | **Backing that was drawn from the false credit falls with it.** A pledge is drawn in proportion from the credit that the pledger had not yet pledged. So each pledge falls by the share that it drew from the false credit, and the backing of the person it named falls by the same hours. This holds for a pledge to oneself and for a pledge to another person | §2.4 |
 ##### An example, with the numbers
 **A network with ρ = 1.2.** A person's records show `C` = 50,000 h, `P` = 0 and `D` = 52,000 h. The network finds that 10,000 h of the credit describe work that never happened. Part of their debit is a boat they have held for 5 years: 6,000 h of material, and the 8,000 h that made it, all of it theirs while they are its only holder.
 | Step | `C` | `D` | `ρ·(C + P)` | May still take on |
@@ -1050,6 +1052,16 @@ These are the immutable core. Nothing in Aequitas may contradict them, and nothi
 **Had the network found 2,000 h of false credit instead**, the consumption gate would read 1.2 × 48,000 = 57,600 h against 52,300 h, and nothing need be sold.
 **In plain words: the false credit comes off, the cost of correcting it goes on, and the person sells only as much as they need to get back within the consumption gate.** No fine is added. The correction debit is work that was really done.
 **Three things follow.**
+##### An example of backing after a finding, with the numbers
+**A network with ρ = 1.2.** A person has 50,000 h of credit and has pledged all of it: 49,000 h to themself and 1,000 h to a neighbour. The network finds that 10,000 h of the credit describe work that never happened. That is one fifth of the credit, so it is one fifth of every pledged hour. *(Illustrative digits.)*
+| | Before the finding | After the finding |
+|---|--:|--:|
+| The person's credit, `C` | 50,000 h | 40,000 h |
+| The person's backing, `P` | 49,000 h | 39,200 h |
+| The person's debit limit, `ρ·(C + P)` | 118,800 h | 95,040 h |
+| The neighbour's backing from this pledge | 1,000 h | 800 h |
+**In plain words: no part of the debit limit that came from the false credit is left.** 95,040 h is the debit limit of a person who earned 40,000 h and pledged it in the same way.
+**What it does not do.** It does not protect a person who received backing from a pledger whose credit was false. The neighbour's backing falls by 200 h. What the neighbour took on before the finding stands.
 > **One real load stays, and it is not a disagreement about weights.** Deciding whether a particular past task caused a particular later harm is a contested finding of fact wherever no physical trace exists. It goes to the existing recourse of courts and law.
 ### 4.8 It takes people in, it merges with other networks, and it can end
 #### Joining replaces an assigned average with your real record
