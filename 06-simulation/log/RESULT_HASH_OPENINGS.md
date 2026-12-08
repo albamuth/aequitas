@@ -65,10 +65,10 @@ Each row is one `RESULT` line posted in a hash block on post #5564. The hash is 
 | `sr-20261106-in-rho-sweep-anchor-py-and-stable-band-kappa` | not yet posted | 2026-12-08 | [`06-simulation/anchor-file/RESULTS.md` @ `7514e3d`](https://github.com/albamuth/aequitas/blob/7514e3dffd7f4d355a7fd3eefa07aef46ecc4b75/06-simulation/anchor-file/RESULTS.md) | 2026-11-18 | LF | `1bb84002826fcc44140c20956a3b501668867248df5067d9975c027f3b89cdb7` |
 | `sr-20261109-prime-rate-sweep-at-the-german-method-on-the` | not yet posted | 2026-12-08 | [`06-simulation/german-prime-sweep/RESULTS.md` @ `bd8502a`](https://github.com/albamuth/aequitas/blob/bd8502a0b177a52528da0c60b69ba82fa4cb8994/06-simulation/german-prime-sweep/RESULTS.md) | 2026-11-16 | LF | `2af89e75912bf9f7545676ed3462246e8bdcef7d4d39df0e485bb75b754ea618` |
 | `sr-20261110-second-arm-of-sr-20261109-prime-rate-sweep-a` | not yet posted | 2026-12-08 | [`06-simulation/german-prime-sweep/RESULTS_ARM2.md` @ `bd8502a`](https://github.com/albamuth/aequitas/blob/bd8502a0b177a52528da0c60b69ba82fa4cb8994/06-simulation/german-prime-sweep/RESULTS_ARM2.md) | 2026-11-16 | LF | `6d40902f71dca7cf457fd7c6eec3c76a8f4dc2410ccece0e4c0e1d0c331cc6b8` |
-| `sr-20261112-re-find-rho-in-stable-band-kappa-py-s-own-po` | not yet posted | 2026-12-08 | **no file in this repository gives this hash** |  |  | `74feadce2628228ee5148d0bc98c201c8ea8b417fbc57f7f76d2c93c7103b568` |
-| `sr-20261120-addendum-to-sr-20261112-re-find-rho-in-stabl` | not yet posted | 2026-12-08 | **no file in this repository gives this hash** |  |  | `9b31d3772baf97d16f20cbe6ae9f802fdda7cc898f8c6e7530bf30549bf59026` |
+| `sr-20261112-re-find-rho-in-stable-band-kappa-py-s-own-po` | not yet posted | 2026-12-08 | [`06-simulation/stable-band/RESULTS_sigma.md` @ `817fd6e`](https://github.com/albamuth/aequitas/blob/817fd6e7c38cd40e0c5a8870912ec3e681257769/06-simulation/stable-band/RESULTS_sigma.md) | 2026-12-08 | LF | `74feadce2628228ee5148d0bc98c201c8ea8b417fbc57f7f76d2c93c7103b568` |
+| `sr-20261120-addendum-to-sr-20261112-re-find-rho-in-stabl` | not yet posted | 2026-12-08 | [`06-simulation/stable-band/RESULTS_sigma_addendum.md` @ `817fd6e`](https://github.com/albamuth/aequitas/blob/817fd6e7c38cd40e0c5a8870912ec3e681257769/06-simulation/stable-band/RESULTS_sigma_addendum.md) | 2026-12-08 | LF | `9b31d3772baf97d16f20cbe6ae9f802fdda7cc898f8c6e7530bf30549bf59026` |
 
-**48 of 50 result hashes open in this repository.**
+**50 of 50 result hashes open in this repository.**
 
 ## `WRITTEN` lines
 
@@ -164,14 +164,14 @@ Each row is one `WRITTEN` line. The simulation launcher makes it when a run writ
 | 2026-12-01_090001 | [`06-simulation/arrival-admissibility/RESULTS.md` @ `fc9ad98`](https://github.com/albamuth/aequitas/blob/fc9ad980a5ca1f8d3c5e7e5dde48fafea432fddf/06-simulation/arrival-admissibility/RESULTS.md) | 2026-12-04 | LF | `172cbaf39b9cf56dc98febbaf9cd7a176d3d814b64bb9fe902ccb7f5cc2aaca2` |
 | 2026-12-01_090001 | [`06-simulation/hive-hours/RESULTS.md` @ `fc9ad98`](https://github.com/albamuth/aequitas/blob/fc9ad980a5ca1f8d3c5e7e5dde48fafea432fddf/06-simulation/hive-hours/RESULTS.md) | 2026-12-04 | LF | `24f3532feb24ecea8d79e30143adcda27e057e452ed6fdc94d3a67e9ad93d817` |
 | 2026-12-02_090001 | [`06-simulation/hive-hours/RESULTS.md` @ `fc9ad98`](https://github.com/albamuth/aequitas/blob/fc9ad980a5ca1f8d3c5e7e5dde48fafea432fddf/06-simulation/hive-hours/RESULTS.md) | 2026-12-04 | LF | `24f3532feb24ecea8d79e30143adcda27e057e452ed6fdc94d3a67e9ad93d817` |
-| 2026-12-05_090001 | `06-simulation/log/SIM-2026-12-05.md`: **no commit of this repository holds these bytes** | | | `c05490fb73efe65ede44fe04b9dcdc2ee86b4bba2d81b55a3b1cddac9c008fc8` |
-| 2026-12-05_090001 | `06-simulation/wants-follow-allowance/RESULTS.md`: **no commit of this repository holds these bytes** | | | `38bb21363072b3ac4bc1b2e83813716c5428b431d404818a10e0caee52bf7c9f` |
-| 2026-12-06_090001 | `06-simulation/log/SIM-2026-12-06.md`: **no commit of this repository holds these bytes** | | | `6c3ea67080f87976e6514a0991d599f667528b64b0e3770283ac4b174aae2f43` |
-| 2026-12-06_090001 | `06-simulation/wants-follow-allowance/RESULTS.md`: **no commit of this repository holds these bytes** | | | `38bb21363072b3ac4bc1b2e83813716c5428b431d404818a10e0caee52bf7c9f` |
-| 2026-12-07_090001 | `06-simulation/log/SIM-2026-12-07.md`: **no commit of this repository holds these bytes** | | | `25dc744783c2b318730b69847a8a32211a232c6234c5b83e58405e4211389325` |
-| 2026-12-08_125053 | `06-simulation/log/SIM-2026-12-08.md`: **no commit of this repository holds these bytes** | | | `6f19701d64b00854f20821f59cdf78049d7a79ecc7299c928f154ef9478e4ea0` |
+| 2026-12-05_090001 | [`06-simulation/log/SIM-2026-12-05.md` @ `817fd6e`](https://github.com/albamuth/aequitas/blob/817fd6e7c38cd40e0c5a8870912ec3e681257769/06-simulation/log/SIM-2026-12-05.md) | 2026-12-08 | LF | `c05490fb73efe65ede44fe04b9dcdc2ee86b4bba2d81b55a3b1cddac9c008fc8` |
+| 2026-12-05_090001 | [`06-simulation/wants-follow-allowance/RESULTS.md` @ `817fd6e`](https://github.com/albamuth/aequitas/blob/817fd6e7c38cd40e0c5a8870912ec3e681257769/06-simulation/wants-follow-allowance/RESULTS.md) | 2026-12-08 | LF | `38bb21363072b3ac4bc1b2e83813716c5428b431d404818a10e0caee52bf7c9f` |
+| 2026-12-06_090001 | [`06-simulation/log/SIM-2026-12-06.md` @ `817fd6e`](https://github.com/albamuth/aequitas/blob/817fd6e7c38cd40e0c5a8870912ec3e681257769/06-simulation/log/SIM-2026-12-06.md) | 2026-12-08 | LF | `6c3ea67080f87976e6514a0991d599f667528b64b0e3770283ac4b174aae2f43` |
+| 2026-12-06_090001 | [`06-simulation/wants-follow-allowance/RESULTS.md` @ `817fd6e`](https://github.com/albamuth/aequitas/blob/817fd6e7c38cd40e0c5a8870912ec3e681257769/06-simulation/wants-follow-allowance/RESULTS.md) | 2026-12-08 | LF | `38bb21363072b3ac4bc1b2e83813716c5428b431d404818a10e0caee52bf7c9f` |
+| 2026-12-07_090001 | [`06-simulation/log/SIM-2026-12-07.md` @ `817fd6e`](https://github.com/albamuth/aequitas/blob/817fd6e7c38cd40e0c5a8870912ec3e681257769/06-simulation/log/SIM-2026-12-07.md) | 2026-12-08 | LF | `25dc744783c2b318730b69847a8a32211a232c6234c5b83e58405e4211389325` |
+| 2026-12-08_125053 | [`06-simulation/log/SIM-2026-12-08.md` @ `817fd6e`](https://github.com/albamuth/aequitas/blob/817fd6e7c38cd40e0c5a8870912ec3e681257769/06-simulation/log/SIM-2026-12-08.md) | 2026-12-08 | LF | `6f19701d64b00854f20821f59cdf78049d7a79ecc7299c928f154ef9478e4ea0` |
 
-**87 of 94 written hashes open in this repository.**
+**93 of 94 written hashes open in this repository.**
 
 ## Result files with no `WRITTEN` line
 
