@@ -1,8 +1,8 @@
 <!-- tag: fnd-aequitas-foundations-and-long-term -->
 # Aequitas — Foundations & Long-Term Strategy
 
-> **Version:** 1.2
-> **Date:** 2026-11-20
+> **Version:** 1.3
+> **Date:** 2026-12-08
 > **Audience:** the people who implement Aequitas, and readers who want its exact rules.
 > **What it is for:** it states the operating rules of Aequitas, so that a person can implement them. The simulations, the arguments and the history are in the other documents (§7).
 > **Companion:** [`Aequitas_Conformance.md`](Aequitas_Conformance.md) — what must be true for an implementation to *be* Aequitas.
@@ -591,6 +591,8 @@ A network credits a night nurse for 8 hours beside a patient. In those hours she
 
 **Backing that a person receives adds nothing to their pledge budget.** A pledge budget is credit that the person earned, and nothing else.
 
+**A pledger does not say which credit a pledge uses.** The pledge is drawn from every credit record that the pledger has not yet pledged in full, in proportion to the hours of each record that are left. A pledge of 1 h, made when 5 h of one record and 2 h of another are left, is 5/7 h from the first record and 2/7 h from the second. No physical trace says which credit a pledge used, so this is a declared convention (§2.8).
+
 #### What a pledge names
 
 **A pledge names a person, or it names the conditions under which one person or more will be named** (A3). A pledge to a fund, a cause, an organisation or a prize is a pledge under conditions. It backs nobody until its conditions name a person.
@@ -792,6 +794,7 @@ A shop holds a bicycle. Its record holds **18 kg** of steel and aluminium, 40 ho
 | **An organisation's debit, across its members** | **A convention, on a measurable basis** | **Hours worked**, which are already recorded for credit and already capped at 24 a day by IC-7, so the basis adds no new lever (§3.5) |
 | **The hours a baseline credit activity counts for** | **A convention, on a measurable basis** | **Proof of life is the physical trace: it shows the person lived the day.** How long each recognised activity took is not read off the person. The network publishes one duration per activity, and every living subscriber is credited that duration (§2.3, §5.1). **At `F` = 10, a person who sleeps 6 hours is credited 10 h that day, not 8 h** |
 | **A durable asset's creation-cost, split across its holders** | **A convention, on a measurable basis** | **Holding time is a physical trace, so the split is measured rather than invented:** your share is your holding time divided by the total holding time over the asset's whole life (§4.5) |
+| **A pledge, across the credit records it is drawn from** | **A convention, on a measurable basis** | **In proportion to the hours of each record that the pledger has not yet pledged.** Those hours are recorded. Which of them a pledge used left no trace (§2.4) |
 
 #### Shared overhead is not divided
 
@@ -2273,7 +2276,7 @@ A standing pledge to a sector backs nobody until its criteria name a person. At 
 
 **A service that nobody received is like a loaf that nobody took.** The hour is recorded, because recording is never gated. It does not count as credit. A violinist who plays alone cannot claim to have given a concert. A band that plays in a park, with no consumption gate and no tickets, has no receiver either, so its hours do not count as credit.
 
-> **A pair can fake a service.** A friend confirms 8 hours a day of concerts that never happened. The player gains 8 hours of credit, and the friend gains 8 hours of debit. At ρ = 0.330, what the pair may take on together changes by 0.330 × 8 − 8 = −5.36 hours a day. At ρ = 1.2 it changes by 1.2 × 8 − 8 = +1.6 hours a day. This is the wash trade registered as OP-1 (service → influence). IC-7 caps it at 24 hours a day.
+> **A pair can fake a service.** A friend confirms 8 hours a day of concerts that never happened. The player gains 8 hours of credit, and the friend gains 8 hours of debit. The 8 hours are also 8 hours of pledge budget. The player may pledge them to themself, which adds 8 hours of backing, so the player's debit limit rises by 2 × ρ × 8 hours. At ρ = 0.330, what the pair may take on together changes by 2 × 0.330 × 8 − 8 = −2.72 hours a day. At ρ = 1.2 it changes by 2 × 1.2 × 8 − 8 = +11.2 hours a day. **The pair gain where ρ is above 0.5.** With no pledge the two figures are −5.36 and +1.6 hours a day. This is the wash trade registered as OP-1 (service → influence). IC-7 caps it at 24 hours a day. Where the network finds the fake, it supersedes the credit, and the backing that was drawn from it (§4.7).
 
 ##### Pledged work with no receiver earns the backing, and does not count as credit
 
@@ -2414,7 +2417,7 @@ A network has **1,000,000 subscribers**. Its 500 workers each work 2,000 hours i
 
 **Reversal would be wrong rather than merely difficult.** The goods moved, and you cannot un-eat a sandwich. The counterparty acted on the record as it then stood and was credited for work that really happened. Unwinding the buyer's fraud would corrupt the seller's books to punish someone else's lie.
 
-**Four rules govern what happens.**
+**Five rules govern what happens.**
 
 | | The rule | Where it comes from |
 |---|---|---|
@@ -2422,6 +2425,7 @@ A network has **1,000,000 subscribers**. Its 500 workers each work 2,000 hours i
 | **2** | **Finding the fraud is the network's ordinary work.** The people who do it are credited for their hours whether or not fraud is found. The network's subscribers take on those hours, as they take on the rest of the network's work (above) | §4.3, §4.5 |
 | **3** | **Correcting what the fraud caused is debit on the person who committed it.** Where a legal system that keeps its books in Aequitas spends time and materials on the case, those may land on them too | A4: a consequence is assigned to whoever caused it |
 | **4** | **A thing handed on during its working life keeps the seller's holding-time share of its creation cost.** Only the material leaves with it | §3.2, §4.5 |
+| **5** | **Backing that was drawn from the false credit falls with it.** A pledge is drawn in proportion from the credit that the pledger had not yet pledged. So each pledge falls by the share that it drew from the false credit, and the backing of the person it named falls by the same hours. This holds for a pledge to oneself and for a pledge to another person | §2.4 |
 
 **So `C` falls and `D` does not**, because they really did take the things. If `D` is now above `ρ·(C + P)`, discretionary purchases stop. Handing on some of what they hold is how they get back within the consumption gate, and who takes it does not matter. After a small fraud that leaves them within the consumption gate, nothing need be sold. Essentials stay within reach throughout (§5.4).
 
@@ -2446,7 +2450,22 @@ A network has **1,000,000 subscribers**. Its 500 workers each work 2,000 hours i
 
 - **Consumption debit cannot be sold off.** If what they took was eaten, burned or emitted, selling does not help. They cannot trade their way out.
 - **There is no bankruptcy, because there is no creditor.** A debit is not a bill and nobody collects it (§2.2), so there is nothing to discharge (§3.9).
-- **Influence corrects the same way.** Superseding false credit can put a person retroactively over their lifetime pledging cap. The pledges themselves are permanent and the work they summoned really happened, so nothing unwinds. They cannot pledge again until their earned credit passes what they have already pledged (§4.6).
+- **Backing is corrected too (rule 5).** What a person took on before the finding stands, because the consumption gate is checked at the moment of a transaction (§3.6).
+
+##### An example of backing after a finding, with the numbers
+
+**A network with ρ = 1.2.** A person has 50,000 h of credit and has pledged all of it: 49,000 h to themself and 1,000 h to a neighbour. The network finds that 10,000 h of the credit describe work that never happened. That is one fifth of the credit, so it is one fifth of every pledged hour. *(Illustrative digits.)*
+
+| | Before the finding | After the finding |
+|---|--:|--:|
+| The person's credit, `C` | 50,000 h | 40,000 h |
+| The person's backing, `P` | 49,000 h | 39,200 h |
+| The person's debit limit, `ρ·(C + P)` | 118,800 h | 95,040 h |
+| The neighbour's backing from this pledge | 1,000 h | 800 h |
+
+**In plain words: no part of the debit limit that came from the false credit is left.** 95,040 h is the debit limit of a person who earned 40,000 h and pledged it in the same way.
+
+**What it does not do.** It does not protect a person who received backing from a pledger whose credit was false. The neighbour's backing falls by 200 h. What the neighbour took on before the finding stands.
 
 > **One real load stays, and it is not a disagreement about weights.** Deciding whether a particular past task caused a particular later harm is a contested finding of fact wherever no physical trace exists. It goes to the existing recourse of courts and law.
 

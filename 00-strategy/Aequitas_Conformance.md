@@ -1,7 +1,7 @@
 <!-- tag: cnf-aequitas-conformance -->
 # Aequitas — Conformance Requirements
 
-> **Version:** 0.31 · **Date:** 2026-11-20
+> **Version:** 0.32 · **Date:** 2026-12-08
 > **Audience: implementers.** Anyone building a trust network.
 > **Companion:** [`Aequitas_Foundations.md`](Aequitas_Foundations.md) — the system itself, and the argument behind every row below. **Where the two differ, Foundations governs.**
 > **Two row numbers are retired and are never reused: the bare `17`, and `14c`.**
@@ -184,6 +184,7 @@ Worked: *"records are never deleted"* is something you can read off an implement
 | 9b | **Awarding criteria are published before the pledge is made.** Criteria may be any conditional thing, including a judging panel. **A network that lets criteria change after pledges are taken cannot show what a pledger agreed to.** | §4.6, §4.2, A8 |
 | 9c | **Work that a pledge named, and that nobody asked to receive, earns the pledge as backing and does not count as credit.** So it adds nothing to the worker's own pledge budget. The same work done for people who consented to it counts as credit, and they take on its hours (row 2g). | §4.6, §6.4 |
 | 9d | **Backing never changes hands, and a pledge moves no debit.** Backing that is awarded to a person only rises. It is not taken back, reassigned, traded or lent, and it does not pass on at death. **A purchase takes nothing from the buyer's backing, and the seller receives none of it.** A pledge is not a record of goods, of a service, or of enrichment. A thing given as a reward for a pledge follows the ordinary rules: with no hand-off recorded, its debit stays with the giver. | A3, §2.4, §2.6 |
+| 9e | **A pledge records the credit it is drawn from: every credit record that the pledger has not yet pledged in full, in proportion to the hours of each record that are left.** A pledge of 1 h, made when 5 h of one record and 2 h of another are left, is 5/7 h from the first and 2/7 h from the second. **When a network supersedes a credit record as false, every pledge drawn from that record falls in the same proportion, and so does the backing of each person the pledge named.** This corrects a false record. It is not backing taken back (row 9d). What the person took on before the finding stands. | §2.4, §2.8, §3.6, §4.7 |
 | 10 | **A debit is a list of physical quantities, not one number.** Any division — across co-products, across a team, across anything — **is computed on each quantity separately, before they are combined into one figure.** | §3.3 |
 | 10a | **A joint process's cost is not divided among its outputs.** Every co-product has the **whole** cost of the process it came through, read against its **own output mass**. **What must be recorded is which steps each product passed through — a binary fact, never a share.** A cost may still never depend on **demand or desirability**; it may depend on output mass, because a scale reads one. | §3.8, §2.8 |
 | 10b | **No quantity a product has is negative.** A product's cost is a total of the steps it passed through, and a step cannot consume less than nothing. A negative result is a measurement error or a badly drawn process boundary. | §3.8 · *IC-10* |

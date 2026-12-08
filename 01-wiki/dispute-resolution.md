@@ -82,12 +82,13 @@ Sorting them apart dissolves three of the four classes.
 
 **And reversal would be wrong, not merely difficult.** The goods moved. You cannot un-eat a sandwich. The counterparty acted on the record as it then stood, shed their property-debit legitimately under custody (§3.2), and was credited for work that really happened. **Unwinding the buyer's fraud would corrupt the seller's books to punish someone else's lie.**
 
-**Four rules govern what happens** (Foundations §4.7):
+**Five rules govern what happens** (Foundations §4.7):
 
 1. **The network supersedes the false credit records with its own research.** How it ranks evidence is its own published choice (§4.2). The finding is itself a dated record and can be challenged through the network's correction procedure (§4.4).
 2. **Finding the fraud is the network's ordinary work.** The people who do it are credited for their hours whatever the finding. The network's subscribers take on those hours in equal parts, as they take on the rest of the network's work (§4.7).
 3. **Correcting what the fraud caused is debit on the person who committed it** (A4). Where a legal system that keeps its books in Aequitas spends time and materials on the case, those may land on them too.
 4. **A thing handed on during its working life keeps the seller's holding-time share of its creation cost** (§3.2, §4.5). Only the material leaves with it.
+5. **Backing that was drawn from the false credit falls with it** (§2.4). A pledge is drawn in proportion from the credit that the pledger had not yet pledged, so each pledge falls by the share it drew from the false credit.
 
 **So `C` falls and `D` does not.** If `D ≤ ρ·(C + P)` now fails, discretionary purchases stop. Selling lowers `D` by the material that leaves, and who buys does not matter. After a small fraud that leaves the person within the gate, nothing need be sold. Essentials are untouched throughout: §5.4's backstop reaches non-essentials only, and it does so for the fraudster on exactly the terms it does for anyone mis-measured.
 
@@ -110,7 +111,7 @@ Sorting them apart dissolves three of the four classes.
 
 - **Consumption debit cannot be sold off.** If what they took was eaten, burned or emitted, selling does not help — consumption debit is permanent (§3.2). **They are over their ratio and cannot trade their way out.**
 - **There is no bankruptcy, because there is no creditor.** A debit is not a bill and nobody collects it (§2.2), so there is nothing to discharge (§3.9).
-- **The influence axis corrects the same way.** IC-8 caps cumulative pledges at lifetime earned credit. Superseding false credit can put a person retroactively over that cap; the pledges themselves are permanent and the work they summoned was really done, so nothing unwinds. **They cannot pledge again until their earned credit passes what they have already pledged.** Same mechanism, no second procedure.
+- **Backing is corrected in the same way.** A pledge is drawn in proportion from the credit that the pledger had not yet pledged. Where the network supersedes part of that credit as false, the pledge falls by that part, and so does the backing of the person it named. This holds for a pledge to oneself and for a pledge to another person. What that person took on before the finding stands. **Worked:** a person with 50,000 h of credit, one fifth of it false, pledged 1,000 h to a neighbour. After the finding the neighbour has 800 h of backing from that pledge.
 
 > **⚠️ One real load stays, and it is not a weighting dispute.** The pledge-reserve claims process (§4.6) asks whether a *particular past task caused a particular later harm*. Where a physical trace exists, the trace decides and it is arithmetic. **Where it does not, this is a contested finding of fact with no analogue in the list above**, and it is the genuine adjudication load flagged when the reserve was folded. **It routes to existing recourse. Registered; not solved here.**
 

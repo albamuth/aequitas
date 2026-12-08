@@ -1,7 +1,7 @@
 # Struck phrases — wordings that must not appear in a live document
 
-> **Version:** 0.18
-> **Date:** 2026-11-19
+> **Version:** 0.19
+> **Date:** 2026-12-08
 
 > **Read by [`bin/consistency.py`](../bin/consistency.py). The table below is the machine-readable part; everything else on this page is for people.**
 
@@ -41,6 +41,7 @@ That is not a hypothetical. **It happened three times in a single day, 2026-08-2
 
 | Struck phrase | Struck on | Why | What is true instead |
 |---|---|---|---|
+| `the pledges themselves are permanent and the work they summoned` | 2026-12-08 | **Author's ruling 2026-12-08.** A pledge is drawn in proportion from the credit not yet pledged. Where a network supersedes part of that credit as false, the pledge and the backing it gave fall by that part. A pledge to oneself summons no work, so the old reason did not cover it | **Backing that was drawn from the false credit falls with it** — Foundations §4.7 rule 5, §2.4 |
 | `work that is credited has a structure that warrants it` | 2026-11-19 | **Author's ruling 2026-11-19.** Accreditation is an example of how a network ratifies a kind of enrichment work. It is not a rule of Aequitas, and Aequitas does not prescribe how a network decides | **A network ratifies the kinds of enrichment that it credits, with one published evidence rule for each kind** — Foundations §2.3 |
 | `Accreditation does that job for education` | 2026-11-19 | Same ruling. The sentence stated one network's possible rule as the rule | **A network can write its rule for study on accreditation. That is one example** — Foundations §2.3 |
 | `enrichment that benefits one person or many` | 2026-11-19 | **Author's ruling 2026-11-19.** Enrichment can seem to benefit one person, such as a student. Its benefit is to society as a whole. Read alone, the old wording also made a novel read for pleasure into work | **Enrichment is knowledge, skill or culture that a person gains or passes on. It benefits society as a whole. What a person does only for their own rest or pleasure is not work** — Foundations A1, §2.3 |
