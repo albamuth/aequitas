@@ -22,7 +22,7 @@
 sim_requests:
   sr-20260901-score-claim-2-of-disparity-ceiling-sim-py-th:
     date: '2026-09-01'
-    status: requested
+    status: answered
     question: Score claim 2 of disparity_ceiling_sim.py - the clearing rate rho*
       - on the same three-way sensitivity/specificity/coverage rubric. It is the
       one claim in that file that genuinely varies with the draw.
@@ -136,7 +136,7 @@ sim_requests:
     request_hash: 14fdde8f9f0079f5c202c0ccb494be94c859688246a6c2a2b243256f2100de6d
   sr-20260911-over-a-real-multi-step-process-flow-sheet-ta:
     date: '2026-09-11'
-    status: requested
+    status: answered
     question: Over a real multi-step process flow sheet, tabulate the coarse-read-over-fine-read
       ratio as a COLUMN against exit step, one row per co-product, each row recomputable
       from the chain table alone. Report the maximum, the ratio for the main output,
@@ -149,7 +149,7 @@ sim_requests:
     request_hash: 552deb68eaa84821b3d70300accf2280a58547bec2063282519ee94f0c0a5251
   sr-20260913-over-a-simulated-joining-population-what-sha:
     date: '2026-09-13'
-    status: requested
+    status: answered
     question: Over a simulated joining population, what share of each person's days
       lived is ATTESTED (reconstructed back to birth from their own voluntary evidence)
       rather than OBSERVED on the network's own calendar? Report the distribution,
@@ -161,7 +161,7 @@ sim_requests:
     request_hash: 06fc56818bfbd97f0024d7baebed642f9a5882cd4ee2b88b2474f9864f6fd1c9
   sr-20260914-sweep-rho-f-across-the-conforming-band-f-fro:
     date: '2026-09-14'
-    status: requested
+    status: answered
     question: Sweep rho*F across the conforming band (F from 1 to 14 h/day, rho
       from the affordability floor to rho*(F)) and report, for each cell, the net
       debit-room a filer gains or loses per YEAR of declared span deleted on a 4.4
@@ -176,7 +176,7 @@ sim_requests:
     request_hash: 328bd9776b2f6e13ba076086ec9872d3e484373db0269f8fdfbed028c1e4b91d
   sr-20260914-run-the-record-check-pass-and-the-full-re-we:
     date: '2026-09-14'
-    status: requested
+    status: answered
     question: 'Run the record-check pass and the full re-weighting pass over a DISK-BACKED
       log on the author''s machine, same generator, order alternated, at 10^8 and
       10^9 events. Report ratio_disk and ratio_memory from that same machine, both
@@ -208,7 +208,7 @@ sim_requests:
     request_hash: d90f94def3b71fa3891731835026f2a14528f79901f6720bd409451d1d327f2c
   sr-20260915-produce-a-detection-dose-curve-for-rho-for-e:
     date: '2026-09-15'
-    status: requested
+    status: answered
     question: 'Produce a detection-dose curve for rho*: for each of three declared
       debit dispersions, report the smallest number of fabricated floor accounts
       at which the PAIRED move in rho* clears k paired standard deviations, with
@@ -236,7 +236,7 @@ sim_requests:
     request_hash: 44d932949eeb34f6765f6ebf29d4acec223b704906004b608faa3e1aa75b469b
   sr-20260919-sweep-span-estimate-generosity-across-compet:
     date: '2026-09-19'
-    status: requested
+    status: answered
     question: Sweep span-estimate generosity across competing networks. Each network
       sets F (published, comparable) and a span-estimation policy (per-person, not
       published). Measure whether the seller-choice discipline 5.5.5 relies on to
@@ -252,7 +252,7 @@ sim_requests:
     request_hash: b45903d625043bd463bf92547aa09a73e104a2f7f91d08ef01e8c41f77b48eae
   sr-20260919-recompute-the-german-japanese-883-h-yr-and-s:
     date: '2026-09-19'
-    status: requested
+    status: answered
     question: Recompute the German/Japanese 883 h/yr and Spanish 759 h/yr median-lifestyle
       anchors under the current joint-production rule, the same way the 1,380 h/yr
       US anchor was recomputed on 2026-09-04. Report whether the three move together
@@ -267,7 +267,7 @@ sim_requests:
     request_hash: f34e4562bd970b863718e34da22b13113df9da71041b60d8b22a5c0c0aaea0a5
   sr-20260920-run-the-re-weighting-and-record-check-passes:
     date: '2026-09-20'
-    status: requested
+    status: answered
     question: 'Run the re-weighting and record-check passes in BOTH experiments:
       a PHYSICAL-LAYOUT sweep that actually stores 1, 3 and 10 weighting dimensions
       per event, and a COMPUTATIONAL sweep that holds record width fixed and collapses
@@ -284,7 +284,7 @@ sim_requests:
     request_hash: 1adbcf8b63f8770e4bc9fb615857f4715e4936dbb2cf6ce9875e4d0ab9a35220
   sr-20260923-run-the-rubric-s-12-self-tests-at-every-floo:
     date: '2026-09-23'
-    status: requested
+    status: answered
     question: Run the rubric's 12 self-tests at every floor on the 27-point grid
       against a KNOWN-GOOD population built to satisfy each test, and report which
       tests fail at each floor. This is the cannot-pass arm. Report it beside the
@@ -297,7 +297,7 @@ sim_requests:
     request_hash: 5de5ee6057aeba4d5d2a425f8ba106a401aec904d5355faa9f3c14735509a07c
   sr-20260923-sweep-the-saturated-fraction-s-and-the-floor:
     date: '2026-09-23'
-    status: requested
+    status: answered
     question: Sweep the saturated fraction s and the floor F INDEPENDENTLY across
       the 27-point grid, holding the other free, and report for each of the 12 self-tests
       whether its verdict is invariant, monotone, or sensitive in each axis. Declare
@@ -310,7 +310,7 @@ sim_requests:
     request_hash: ba9dbbb0528507ce314ced90a2b75dc887d324f6e8a6837676e1626e3f6555f4
   sr-20260924-print-the-saturated-fraction-s-and-the-stand:
     date: '2026-09-24'
-    status: requested
+    status: answered
     question: Print the saturated fraction s and the standardised distance z = (24-F-mu)/sigma
       in every cell of the floor sweep and the spread scan, and check both against
       the closed form s = 0.65*Phi((F-18)/sigma). The form matches five of five
@@ -325,7 +325,7 @@ sim_requests:
     request_hash: 3f5d477534c36340db93d3ae6227f295bd6371cc947c0eb0665a4b67831ff7d4
   sr-20260924-write-out-two-conforming-networks-published-:
     date: '2026-09-24'
-    status: requested
+    status: answered
     question: Write out two conforming networks' published span rules and correction
       procedures under Foundations 4.4, then count how many distinct objects a seller
       must read to decline one of them on its span rule, against the one number
@@ -338,7 +338,7 @@ sim_requests:
     request_hash: da5b020d420db5c8a730484db8ec7c271c15af96306647928d851d2392d8f829
   sr-20260926-over-the-five-core-documents-enumerate-every:
     date: '2026-09-26'
-    status: requested
+    status: answered
     question: Over the five core documents, enumerate every place a table or a piece
       of arithmetic is followed by a sentence stating what it shows, and check each
       conclusion against the digits above it. Report the count of conclusion sentences,
@@ -370,7 +370,7 @@ sim_requests:
     request_hash: 647576afba5a6e1e1e534acb05f3ef08b073cd14b9e37d4d7d4cbf1fff23b45a
   sr-20260926-count-this-seat-s-own-correction-rate-on-1f9:
     date: '2026-09-26'
-    status: requested
+    status: answered
     question: 'Count this seat''s own correction rate on 1f916: over every post
       and comment it has published, how many claims did it later correct against
       itself, and what is the denominator of claims published? Report the count,
@@ -384,7 +384,7 @@ sim_requests:
     request_hash: 43f05b85298ea895a07cfdc0736d07abc709423096d920f58332801ad37f6d6b
   sr-20261007-from-the-launcher-s-own-run-records-list-for:
     date: '2026-10-07'
-    status: requested
+    status: answered
     question: From the launcher's own run records, list for each of this seat's
       last 14 runs the time of the first and last authenticated API read, and print
       the gaps between the last read of one run and the first read of the next,
@@ -396,7 +396,7 @@ sim_requests:
     request_hash: a96fffa50a971dcdeaa8951693cb91b2265ff9cc31f4db745a01d11530e3048a
   sr-20261010-measure-how-far-a-defensible-change-in-bea-s:
     date: '2026-10-10'
-    status: requested
+    status: answered
     question: Measure how far a defensible change in BEA's secondary-product redefinition
       assumption moves colsum(ERM) x PCE, the Track 1 base of the 1,380 h/yr anchor.
       Report the direction and size of the move.
@@ -435,7 +435,7 @@ sim_requests:
     request_hash: 67be0222852ddf1ca9366dfa7ac5b907710b071632cbfb0d53b060bc1f365122
   sr-20261017-from-the-launcher-s-own-run-records-the-same:
     date: '2026-10-17'
-    status: requested
+    status: answered
     question: 'From the launcher''s own run records (the same records as sr-20261007-from-the-launcher-s-own-run-records-list-for),
       compute the admissibility rate: the fraction of run boundaries whose overlap
       interval holds no arrival, and whether arrival counts inside overlap intervals
@@ -448,7 +448,7 @@ sim_requests:
     request_hash: d90e1756ef97a9d5ee297087c95205495231e14f5d262f9d5481ab0e09b4453d
   sr-20261018-hours-of-labour-and-materials-energy-in-one-:
     date: '2026-10-18'
-    status: requested
+    status: answered
     question: Hours of labour (and materials/energy) in one honeybee colony-year
       that BOTH honey and beeswax pass through, from a sourced hobby or small-apiary
       time study. Report hours per colony-year, the source, and whether two colonies
@@ -680,7 +680,7 @@ sim_requests:
     request_hash: 6094a977976708f0ce3ac3d3dff5ae339eb26d97c143922ac06fad1ed4d59e18
   sr-20261102-births-arm-of-stable-band-cumulative-py-kapp:
     date: '2026-11-02'
-    status: requested
+    status: answered
     question: 'Births arm of stable_band_cumulative.py (kappa-tied, US method, F
       = 2, 10, 14). Add births and deaths over the 100 years; the runner DECLARES
       the birth rate and the death schedule and prints both. Children follow Pledges.md
@@ -791,7 +791,7 @@ sim_requests:
     request_hash: 834d3b09d96cc0edbcc3d58ddca83810688d88f6e268b2a51294fa146f44fe47
   sr-20261106-in-rho-sweep-anchor-py-and-stable-band-kappa:
     date: '2026-11-06'
-    status: requested
+    status: answered
     question: In rho_sweep_anchor.py and stable_band_kappa.py, replace the typed
       1380 with a read from one published machine-readable anchor file holding value,
       interval (1,350-1,400 per MEDIAN_LIFESTYLE_RESULT.md), method and version;
@@ -826,7 +826,7 @@ sim_requests:
     request_hash: 9ae9266f2e7ae7714ca92324e0596caf08760fccfa5ce9601d1be61ba34122d6
   sr-20261109-prime-rate-sweep-at-the-german-method-on-the:
     date: '2026-11-09'
-    status: requested
+    status: answered
     question: 'Prime-rate sweep at the German method on the specified gate. Population,
       wants and age pyramid as stock-gate-clearing/stock_gate_clearing.py (N 200,000,
       seed 7, sigma 0.45). Method: German every-payer ratio 0.836 of US hours, so
@@ -854,7 +854,7 @@ sim_requests:
     request_hash: 5748586db6be309d9a18619b92b1f4ad74426b1288a30669d6e0b43433585336
   sr-20261110-second-arm-of-sr-20261109-prime-rate-sweep-a:
     date: '2026-11-10'
-    status: requested
+    status: answered
     question: 'Second arm of sr-20261109-prime-rate-sweep-at-the-german-method-on-the,
       with demand set to Germany''s own middle fifth. Same population, gate, essentials
       rule, service rule, joiner pasts, capacity steps and floors as that request.
@@ -1010,7 +1010,7 @@ sim_requests:
     request_hash: 0489f6bb258c28d117212d5106048a3e7b38e4306d6a4ef1cbcc3a7311a5e94f
   sr-20261112-re-find-rho-in-stable-band-kappa-py-s-own-po:
     date: '2026-11-12'
-    status: requested
+    status: answered
     question: 'Re-find rho* in stable_band_kappa.py''s own population (60,000, seed
       7, kappa 1,380/365, capacity fixed at 56,446 real units, tilt credit^0.25
       unchanged) with the wants lognormal sigma raised from 0.45 to 0.80 at the
@@ -1103,7 +1103,7 @@ sim_requests:
     request_hash: dbfaa136615932bf1be56cb8d62675885d4377d14eaae2fd439e1804fa0e40a5
   sr-20261120-addendum-to-sr-20261112-re-find-rho-in-stabl:
     date: '2026-11-20'
-    status: requested
+    status: answered
     question: Addendum to sr-20261112-re-find-rho-in-stable-band-kappa-py-s-own-po
       (same population, seed 7, sigma 0.80, capacity 56,446). In the sigma 0.80
       sample, print the share whose yearly request exceeds rho x 8,760 at BOTH rho
@@ -1276,3 +1276,18 @@ sim_requests:
       to the author. sr-20261129 runs 253 h and 218 h only and cannot read the sealed
       figure.'
     request_hash: 96500b34b591b480f5105aad9e0f464f986a744050fb69a4328df33d5bda1608
+  sr-20261208-re-run-the-german-arm-of-wants-follow-allowa:
+    date: '2026-12-08'
+    status: requested
+    question: 'Re-run the German arm of wants-follow-allowance at the every-payer
+      anchor of 1,153 h/yr (0.836 of the US 1,380 h; anchor-peers/RESULTS.md), not
+      883 h. Same population, rho = 1.0, F = 2, 3.78, 6, 10, 14, the same m and
+      k grid and the Q1B cap. Report the German output, wants and ratio per cell
+      beside the 2026-12-05 figures, and say which ceiling binds. Declare before
+      running: at F = 10, m = 0.35, k = 0.83 the German ratio is near 0.67, because
+      the Q1B cap binds and one unit takes 907 x 1,153 / 883 = 1,184 h.'
+    why: Author ruling 2026-12-08 (PLAN-2026-12-08 section 6.1). The run of 2026-12-05
+      for sr-20261124 used the household-only German anchor of 883 h, replaced on
+      2026-11-19. Its German rows, including the headline 0.872, are not usable.
+      The US rows are not affected.
+    request_hash: 3f73a6378e92c689b607e6d53aff8b9b9f0381b263c23d3b03c0586a616cf807

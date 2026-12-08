@@ -1,0 +1,30 @@
+N=60,000 seed=7 kappa=3.7808 R_max=56,446 wants_total=66,407 M=100 age seeds (11, 12, 13, 14, 15)
+basket figures (essentials-basket/RESULTS.md): care 253, schooling 87, land transport 59, post and telecoms 13; care 218 = Foundations 3.9 (healthcare share of 1,380)
+
+row: list | care | S | s | arm | F | gated limit (units) | one-day rho* | cumulative mean (sd) min..max | cum/one-day
+a: care+schooling  care 253 S  340 s 0.2464 cap           F= 2 limit    40,085 (gated wants 50,046) | one-day      0.642 | cum 0.643 (sd 0.0000) 0.643..0.643  | ratio 1.001
+a: care+schooling  care 253 S  340 s 0.2464 nocap         F= 2 limit    56,446 (gated wants 50,046) | one-day 4.000 (>=) | cum 4.000 (sd 0.0000) 4.000..4.000 censored | ratio 1.000
+a: care+schooling  care 253 S  340 s 0.2464 nocap_scaled  F= 2 limit    42,539 (gated wants 50,046) | one-day      0.766 | cum 0.766 (sd 0.0000) 0.766..0.766  | ratio 1.000
+a: care+schooling  care 218 S  305 s 0.2210 cap           F= 2 limit    41,769 (gated wants 51,730) | one-day      0.679 | cum 0.679 (sd 0.0000) 0.679..0.679  | ratio 1.000
+a: care+schooling  care 218 S  305 s 0.2210 nocap         F= 2 limit    56,446 (gated wants 51,730) | one-day 4.000 (>=) | cum 4.000 (sd 0.0000) 4.000..4.000 censored | ratio 1.000
+a: care+schooling  care 218 S  305 s 0.2210 nocap_scaled  F= 2 limit    43,970 (gated wants 51,730) | one-day      0.792 | cum 0.792 (sd 0.0000) 0.792..0.792  | ratio 1.000
+b: all four        care 253 S  412 s 0.2986 cap           F= 2 limit    36,620 (gated wants 46,581) | one-day      0.569 | cum 0.572 (sd 0.0001) 0.572..0.572  | ratio 1.005
+b: all four        care 253 S  412 s 0.2986 nocap         F= 2 limit    56,446 (gated wants 46,581) | one-day 4.000 (>=) | cum 4.000 (sd 0.0000) 4.000..4.000 censored | ratio 1.000
+b: all four        care 253 S  412 s 0.2986 nocap_scaled  F= 2 limit    39,594 (gated wants 46,581) | one-day      0.713 | cum 0.713 (sd 0.0000) 0.713..0.713  | ratio 1.000
+b: all four        care 218 S  377 s 0.2732 cap           F= 2 limit    38,304 (gated wants 48,265) | one-day      0.604 | cum 0.606 (sd 0.0001) 0.606..0.606  | ratio 1.003
+b: all four        care 218 S  377 s 0.2732 nocap         F= 2 limit    56,446 (gated wants 48,265) | one-day 4.000 (>=) | cum 4.000 (sd 0.0000) 4.000..4.000 censored | ratio 1.000
+b: all four        care 218 S  377 s 0.2732 nocap_scaled  F= 2 limit    41,025 (gated wants 48,265) | one-day      0.739 | cum 0.739 (sd 0.0000) 0.739..0.739  | ratio 1.000
+a: care+schooling  care 253 S  340 s 0.2464 cap           F=10 limit    40,085 (gated wants 50,046) | one-day      0.219 | cum 0.219 (sd 0.0000) 0.219..0.219  | ratio 1.000
+a: care+schooling  care 253 S  340 s 0.2464 nocap         F=10 limit    56,446 (gated wants 50,046) | one-day 4.000 (>=) | cum 4.000 (sd 0.0000) 4.000..4.000 censored | ratio 1.000
+a: care+schooling  care 253 S  340 s 0.2464 nocap_scaled  F=10 limit    42,539 (gated wants 50,046) | one-day      0.249 | cum 0.249 (sd 0.0000) 0.249..0.249  | ratio 1.000
+a: care+schooling  care 218 S  305 s 0.2210 cap           F=10 limit    41,769 (gated wants 51,730) | one-day      0.230 | cum 0.230 (sd 0.0000) 0.230..0.230  | ratio 1.000
+a: care+schooling  care 218 S  305 s 0.2210 nocap         F=10 limit    56,446 (gated wants 51,730) | one-day 4.000 (>=) | cum 4.000 (sd 0.0000) 4.000..4.000 censored | ratio 1.000
+a: care+schooling  care 218 S  305 s 0.2210 nocap_scaled  F=10 limit    43,970 (gated wants 51,730) | one-day      0.257 | cum 0.257 (sd 0.0000) 0.257..0.257  | ratio 1.000
+b: all four        care 253 S  412 s 0.2986 cap           F=10 limit    36,620 (gated wants 46,581) | one-day      0.197 | cum 0.197 (sd 0.0000) 0.197..0.197  | ratio 1.000
+b: all four        care 253 S  412 s 0.2986 nocap         F=10 limit    56,446 (gated wants 46,581) | one-day 4.000 (>=) | cum 4.000 (sd 0.0000) 4.000..4.000 censored | ratio 1.000
+b: all four        care 253 S  412 s 0.2986 nocap_scaled  F=10 limit    39,594 (gated wants 46,581) | one-day      0.232 | cum 0.232 (sd 0.0000) 0.232..0.232  | ratio 1.000
+b: all four        care 218 S  377 s 0.2732 cap           F=10 limit    38,304 (gated wants 48,265) | one-day      0.208 | cum 0.208 (sd 0.0000) 0.208..0.208  | ratio 1.000
+b: all four        care 218 S  377 s 0.2732 nocap         F=10 limit    56,446 (gated wants 48,265) | one-day 4.000 (>=) | cum 4.000 (sd 0.0000) 4.000..4.000 censored | ratio 1.000
+b: all four        care 218 S  377 s 0.2732 nocap_scaled  F=10 limit    41,025 (gated wants 48,265) | one-day      0.240 | cum 0.240 (sd 0.0000) 0.240..0.240  | ratio 1.000
+
+lower edges at F = 2 (broad basket, 730 = 2 x 365): list a 595/730 = 0.815 (to 625/730 = 0.856); list b 523/730 = 0.716 (to 553/730 = 0.758)
