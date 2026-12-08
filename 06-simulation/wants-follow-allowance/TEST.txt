@@ -1,0 +1,11 @@
+[ok] 1 fifths' levels rise, middle = 1 US [0.806 0.889 1.    1.157 1.791] DE [0.6   0.835 1.    1.129 1.415]
+[ok] 2 mix shares sum to 1 
+[ok] 3 US baseline: physical envelope binds near 0.85 of wants ratio 0.850 binds physical
+[ok] 4 hours from work only, never F (wants fixed, m=0: F cannot move output) 56,445.7 vs 56,445.7
+[ok] 5 CAN return 'wants met': DE, wants fixed, k=1 meets wants ratio 1.000
+[ok] 6 more m never raises labour: worked hours fall as m rises 
+[ok] 7 more k never lowers output 
+[ok] 8 output <= wants and shortfall >= 0 
+[ok] 9 Q1B cap can bind (and uncapped is higher) 
+[ok] 10 wants-follow changes wants at F=10 (not a no-op) 109,139 vs 66,407
+ALL PASS

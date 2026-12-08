@@ -1,0 +1,195 @@
+seed 7 N 60000 rho 1.0
+
+=== US method: kappa 3.7808 h/day, yearly 1380 h, R_phys 56,446, baseline wants 66,407 ===
+levels L (fifths, middle=1):  0.806  0.889  1.000  1.157  1.791
+hours per unit by fifth (Q3=1): 1.022  1.017  1.000  1.006  1.013
+mix shares (rows fifth 1..5; cols Food,Housing,Apparel,Transport,Health,Recreation,Education,Other)
+   0.163 0.413 0.028 0.146 0.105 0.043 0.022 0.082
+   0.152 0.381 0.025 0.160 0.099 0.046 0.011 0.126
+   0.144 0.346 0.025 0.182 0.088 0.042 0.016 0.157
+   0.140 0.318 0.028 0.181 0.080 0.044 0.013 0.196
+   0.123 0.292 0.026 0.168 0.064 0.053 0.032 0.242
+BASELINE (wants fixed, m=0, k=0):  F=10    m=0    k=0    wants    66,407 out    56,446 ratio 0.850 binds physical ess_fill 0.850 ess_met 0.439 work  1,496 h/hd new     0 top5 0.20 unused40   145,229 (1.00>0)
+F=2     m=0    k=0    wants    85,718 out    56,446 ratio 0.659 binds physical ess_fill 0.711 ess_met 0.523 work  1,496 h/hd new     0 top5 0.53 unused40    33,911 (0.83>0)
+F=2     m=0    k=0.5  wants    85,718 out    56,446 ratio 0.659 binds physical ess_fill 0.711 ess_met 0.523 work  1,496 h/hd new     0 top5 0.53 unused40    33,911 (0.83>0) CAPPED
+F=2     m=0    k=0.83 wants    85,718 out    56,446 ratio 0.659 binds physical ess_fill 0.711 ess_met 0.523 work  1,496 h/hd new     0 top5 0.53 unused40    33,911 (0.83>0) CAPPED
+F=2     m=0    k=1    wants    85,718 out    56,446 ratio 0.659 binds physical ess_fill 0.711 ess_met 0.523 work  1,496 h/hd new     0 top5 0.53 unused40    33,911 (0.83>0) CAPPED
+F=2     m=0.2  k=0    wants    85,718 out    56,446 ratio 0.659 binds physical ess_fill 0.711 ess_met 0.523 work  1,398 h/hd new     0 top5 0.53 unused40    33,911 (0.83>0)
+F=2     m=0.2  k=0.5  wants    85,718 out    56,446 ratio 0.659 binds physical ess_fill 0.711 ess_met 0.523 work  1,398 h/hd new     0 top5 0.53 unused40    33,911 (0.83>0) CAPPED
+F=2     m=0.2  k=0.83 wants    85,718 out    56,446 ratio 0.659 binds physical ess_fill 0.711 ess_met 0.523 work  1,398 h/hd new     0 top5 0.53 unused40    33,911 (0.83>0) CAPPED
+F=2     m=0.2  k=1    wants    85,718 out    56,446 ratio 0.659 binds physical ess_fill 0.711 ess_met 0.523 work  1,398 h/hd new     0 top5 0.53 unused40    33,911 (0.83>0) CAPPED
+F=2     m=0.35 k=0    wants    85,718 out    56,446 ratio 0.659 binds physical ess_fill 0.711 ess_met 0.523 work  1,324 h/hd new     0 top5 0.53 unused40    33,911 (0.83>0)
+F=2     m=0.35 k=0.5  wants    85,718 out    56,446 ratio 0.659 binds physical ess_fill 0.711 ess_met 0.523 work  1,324 h/hd new     0 top5 0.53 unused40    33,911 (0.83>0) CAPPED
+F=2     m=0.35 k=0.83 wants    85,718 out    56,446 ratio 0.659 binds physical ess_fill 0.711 ess_met 0.523 work  1,324 h/hd new     0 top5 0.53 unused40    33,911 (0.83>0) CAPPED
+F=2     m=0.35 k=1    wants    85,718 out    56,446 ratio 0.659 binds physical ess_fill 0.711 ess_met 0.523 work  1,324 h/hd new     0 top5 0.53 unused40    33,911 (0.83>0) CAPPED
+F=2     m=0.5  k=0    wants    85,718 out    53,764 ratio 0.627 binds labour   ess_fill 0.677 ess_met 0.481 work  1,251 h/hd new     0 top5 0.53 unused40    36,472 (0.85>0)
+F=2     m=0.5  k=0.5  wants    85,718 out    53,764 ratio 0.627 binds labour   ess_fill 0.677 ess_met 0.481 work  1,251 h/hd new     0 top5 0.53 unused40    36,472 (0.85>0) CAPPED
+F=2     m=0.5  k=0.83 wants    85,718 out    53,764 ratio 0.627 binds labour   ess_fill 0.677 ess_met 0.481 work  1,251 h/hd new     0 top5 0.53 unused40    36,472 (0.85>0) CAPPED
+F=2     m=0.5  k=1    wants    85,718 out    53,764 ratio 0.627 binds labour   ess_fill 0.677 ess_met 0.481 work  1,251 h/hd new     0 top5 0.53 unused40    36,472 (0.85>0) CAPPED
+F=3.78  m=0    k=0    wants    94,282 out    56,446 ratio 0.599 binds physical ess_fill 0.659 ess_met 0.555 work  1,496 h/hd new     0 top5 0.62 unused40    53,057 (0.98>0)
+F=3.78  m=0    k=0.5  wants    94,282 out    56,446 ratio 0.599 binds physical ess_fill 0.659 ess_met 0.555 work  1,496 h/hd new     0 top5 0.62 unused40    53,057 (0.98>0) CAPPED
+F=3.78  m=0    k=0.83 wants    94,282 out    56,446 ratio 0.599 binds physical ess_fill 0.659 ess_met 0.555 work  1,496 h/hd new     0 top5 0.62 unused40    53,057 (0.98>0) CAPPED
+F=3.78  m=0    k=1    wants    94,282 out    56,446 ratio 0.599 binds physical ess_fill 0.659 ess_met 0.555 work  1,496 h/hd new     0 top5 0.62 unused40    53,057 (0.98>0) CAPPED
+F=3.78  m=0.2  k=0    wants    94,282 out    56,446 ratio 0.599 binds physical ess_fill 0.659 ess_met 0.555 work  1,337 h/hd new     0 top5 0.62 unused40    53,057 (0.98>0)
+F=3.78  m=0.2  k=0.5  wants    94,282 out    56,446 ratio 0.599 binds physical ess_fill 0.659 ess_met 0.555 work  1,337 h/hd new     0 top5 0.62 unused40    53,057 (0.98>0) CAPPED
+F=3.78  m=0.2  k=0.83 wants    94,282 out    56,446 ratio 0.599 binds physical ess_fill 0.659 ess_met 0.555 work  1,337 h/hd new     0 top5 0.62 unused40    53,057 (0.98>0) CAPPED
+F=3.78  m=0.2  k=1    wants    94,282 out    56,446 ratio 0.599 binds physical ess_fill 0.659 ess_met 0.555 work  1,337 h/hd new     0 top5 0.62 unused40    53,057 (0.98>0) CAPPED
+F=3.78  m=0.35 k=0    wants    94,282 out    52,413 ratio 0.556 binds labour   ess_fill 0.612 ess_met 0.098 work  1,219 h/hd new     0 top5 0.62 unused40    56,912 (0.98>0)
+F=3.78  m=0.35 k=0.5  wants    94,282 out    52,413 ratio 0.556 binds labour   ess_fill 0.612 ess_met 0.098 work  1,219 h/hd new     0 top5 0.62 unused40    56,912 (0.98>0) CAPPED
+F=3.78  m=0.35 k=0.83 wants    94,282 out    52,413 ratio 0.556 binds labour   ess_fill 0.612 ess_met 0.098 work  1,219 h/hd new     0 top5 0.62 unused40    56,912 (0.98>0) CAPPED
+F=3.78  m=0.35 k=1    wants    94,282 out    52,413 ratio 0.556 binds labour   ess_fill 0.612 ess_met 0.098 work  1,219 h/hd new     0 top5 0.62 unused40    56,912 (0.98>0) CAPPED
+F=3.78  m=0.5  k=0    wants    94,282 out    47,318 ratio 0.502 binds labour   ess_fill 0.552 ess_met 0.064 work  1,100 h/hd new     0 top5 0.62 unused40    61,746 (0.99>0)
+F=3.78  m=0.5  k=0.5  wants    94,282 out    51,687 ratio 0.548 binds labour   ess_fill 0.594 ess_met 0.087 work  1,100 h/hd new   102 top5 0.62 unused40    57,594 (0.99>0) CAPPED
+F=3.78  m=0.5  k=0.83 wants    94,282 out    51,687 ratio 0.548 binds labour   ess_fill 0.594 ess_met 0.087 work  1,100 h/hd new   102 top5 0.62 unused40    57,594 (0.99>0) CAPPED
+F=3.78  m=0.5  k=1    wants    94,282 out    51,687 ratio 0.548 binds labour   ess_fill 0.594 ess_met 0.087 work  1,100 h/hd new   102 top5 0.62 unused40    57,594 (0.99>0) CAPPED
+F=6     m=0    k=0    wants   102,814 out    56,446 ratio 0.549 binds physical ess_fill 0.622 ess_met 0.730 work  1,496 h/hd new     0 top5 0.83 unused40    87,079 (1.00>0)
+F=6     m=0    k=0.5  wants   102,814 out    56,446 ratio 0.549 binds physical ess_fill 0.622 ess_met 0.730 work  1,496 h/hd new     0 top5 0.83 unused40    87,079 (1.00>0) CAPPED
+F=6     m=0    k=0.83 wants   102,814 out    56,446 ratio 0.549 binds physical ess_fill 0.622 ess_met 0.730 work  1,496 h/hd new     0 top5 0.83 unused40    87,079 (1.00>0) CAPPED
+F=6     m=0    k=1    wants   102,814 out    56,446 ratio 0.549 binds physical ess_fill 0.622 ess_met 0.730 work  1,496 h/hd new     0 top5 0.83 unused40    87,079 (1.00>0) CAPPED
+F=6     m=0.2  k=0    wants   102,814 out    52,943 ratio 0.515 binds labour   ess_fill 0.583 ess_met 0.081 work  1,233 h/hd new     0 top5 0.83 unused40    90,595 (1.00>0)
+F=6     m=0.2  k=0.5  wants   102,814 out    52,943 ratio 0.515 binds labour   ess_fill 0.583 ess_met 0.081 work  1,233 h/hd new     0 top5 0.83 unused40    90,595 (1.00>0) CAPPED
+F=6     m=0.2  k=0.83 wants   102,814 out    52,943 ratio 0.515 binds labour   ess_fill 0.583 ess_met 0.081 work  1,233 h/hd new     0 top5 0.83 unused40    90,595 (1.00>0) CAPPED
+F=6     m=0.2  k=1    wants   102,814 out    52,943 ratio 0.515 binds labour   ess_fill 0.583 ess_met 0.081 work  1,233 h/hd new     0 top5 0.83 unused40    90,595 (1.00>0) CAPPED
+F=6     m=0.35 k=0    wants   102,814 out    44,876 ratio 0.436 binds labour   ess_fill 0.494 ess_met 0.039 work  1,045 h/hd new     0 top5 0.83 unused40    98,628 (1.00>0)
+F=6     m=0.35 k=0.5  wants   102,814 out    51,613 ratio 0.502 binds labour   ess_fill 0.553 ess_met 0.064 work  1,045 h/hd new   157 top5 0.83 unused40    91,844 (1.00>0) CAPPED
+F=6     m=0.35 k=0.83 wants   102,814 out    51,613 ratio 0.502 binds labour   ess_fill 0.553 ess_met 0.064 work  1,045 h/hd new   157 top5 0.83 unused40    91,844 (1.00>0) CAPPED
+F=6     m=0.35 k=1    wants   102,814 out    51,613 ratio 0.502 binds labour   ess_fill 0.553 ess_met 0.064 work  1,045 h/hd new   157 top5 0.83 unused40    91,844 (1.00>0) CAPPED
+F=6     m=0.5  k=0    wants   102,814 out    36,985 ratio 0.360 binds labour   ess_fill 0.407 ess_met 0.014 work    861 h/hd new     0 top5 0.83 unused40   106,446 (1.00>0)
+F=6     m=0.5  k=0.5  wants   102,814 out    51,613 ratio 0.502 binds labour   ess_fill 0.539 ess_met 0.057 work    861 h/hd new   341 top5 0.83 unused40    91,800 (1.00>0) CAPPED
+F=6     m=0.5  k=0.83 wants   102,814 out    51,613 ratio 0.502 binds labour   ess_fill 0.539 ess_met 0.057 work    861 h/hd new   341 top5 0.83 unused40    91,800 (1.00>0) CAPPED
+F=6     m=0.5  k=1    wants   102,814 out    51,613 ratio 0.502 binds labour   ess_fill 0.539 ess_met 0.057 work    861 h/hd new   341 top5 0.83 unused40    91,800 (1.00>0) CAPPED
+F=10    m=0    k=0    wants   109,139 out    56,446 ratio 0.517 binds physical ess_fill 0.597 ess_met 0.089 work  1,496 h/hd new     0 top5 1.00 unused40   148,531 (1.00>0)
+F=10    m=0    k=0.5  wants   109,139 out    56,446 ratio 0.517 binds physical ess_fill 0.597 ess_met 0.089 work  1,496 h/hd new     0 top5 1.00 unused40   148,531 (1.00>0) CAPPED
+F=10    m=0    k=0.83 wants   109,139 out    56,446 ratio 0.517 binds physical ess_fill 0.597 ess_met 0.089 work  1,496 h/hd new     0 top5 1.00 unused40   148,531 (1.00>0) CAPPED
+F=10    m=0    k=1    wants   109,139 out    56,446 ratio 0.517 binds physical ess_fill 0.597 ess_met 0.089 work  1,496 h/hd new     0 top5 1.00 unused40   148,531 (1.00>0) CAPPED
+F=10    m=0.2  k=0    wants   109,139 out    42,696 ratio 0.391 binds labour   ess_fill 0.451 ess_met 0.024 work    995 h/hd new     0 top5 1.00 unused40   161,488 (1.00>0)
+F=10    m=0.2  k=0.5  wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.525 ess_met 0.051 work    995 h/hd new   207 top5 1.00 unused40   153,157 (1.00>0) CAPPED
+F=10    m=0.2  k=0.83 wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.525 ess_met 0.051 work    995 h/hd new   207 top5 1.00 unused40   153,157 (1.00>0) CAPPED
+F=10    m=0.2  k=1    wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.525 ess_met 0.051 work    995 h/hd new   207 top5 1.00 unused40   153,157 (1.00>0) CAPPED
+F=10    m=0.35 k=0    wants   109,139 out    28,579 ratio 0.262 binds labour   ess_fill 0.302 ess_met 0.002 work    666 h/hd new     0 top5 1.00 unused40   174,808 (1.00>0)
+F=10    m=0.35 k=0.5  wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.501 ess_met 0.042 work    666 h/hd new   536 top5 1.00 unused40   153,157 (1.00>0) CAPPED
+F=10    m=0.35 k=0.83 wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.501 ess_met 0.042 work    666 h/hd new   536 top5 1.00 unused40   153,157 (1.00>0) CAPPED
+F=10    m=0.35 k=1    wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.501 ess_met 0.042 work    666 h/hd new   536 top5 1.00 unused40   153,157 (1.00>0) CAPPED
+F=10    m=0.5  k=0    wants   109,139 out    15,630 ratio 0.143 binds labour   ess_fill 0.165 ess_met 0.000 work    364 h/hd new     0 top5 1.00 unused40   186,953 (1.00>0)
+F=10    m=0.5  k=0.5  wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.486 ess_met 0.036 work    364 h/hd new   838 top5 1.00 unused40   153,157 (1.00>0) CAPPED
+F=10    m=0.5  k=0.83 wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.486 ess_met 0.036 work    364 h/hd new   838 top5 1.00 unused40   153,157 (1.00>0) CAPPED
+F=10    m=0.5  k=1    wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.486 ess_met 0.036 work    364 h/hd new   838 top5 1.00 unused40   153,157 (1.00>0) CAPPED
+F=14    m=0    k=0    wants   109,139 out    56,446 ratio 0.517 binds physical ess_fill 0.597 ess_met 0.089 work  1,496 h/hd new     0 top5 1.00 unused40   206,931 (1.00>0)
+F=14    m=0    k=0.5  wants   109,139 out    56,446 ratio 0.517 binds physical ess_fill 0.597 ess_met 0.089 work  1,496 h/hd new     0 top5 1.00 unused40   206,931 (1.00>0) CAPPED
+F=14    m=0    k=0.83 wants   109,139 out    56,446 ratio 0.517 binds physical ess_fill 0.597 ess_met 0.089 work  1,496 h/hd new     0 top5 1.00 unused40   206,931 (1.00>0) CAPPED
+F=14    m=0    k=1    wants   109,139 out    56,446 ratio 0.517 binds physical ess_fill 0.597 ess_met 0.089 work  1,496 h/hd new     0 top5 1.00 unused40   206,931 (1.00>0) CAPPED
+F=14    m=0.2  k=0    wants   109,139 out    34,293 ratio 0.314 binds labour   ess_fill 0.363 ess_met 0.007 work    799 h/hd new     0 top5 1.00 unused40   227,799 (1.00>0)
+F=14    m=0.2  k=0.5  wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.510 ess_met 0.045 work    799 h/hd new   403 top5 1.00 unused40   211,557 (1.00>0) CAPPED
+F=14    m=0.2  k=0.83 wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.510 ess_met 0.045 work    799 h/hd new   403 top5 1.00 unused40   211,557 (1.00>0) CAPPED
+F=14    m=0.2  k=1    wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.510 ess_met 0.045 work    799 h/hd new   403 top5 1.00 unused40   211,557 (1.00>0) CAPPED
+F=14    m=0.35 k=0    wants   109,139 out    16,368 ratio 0.150 binds labour   ess_fill 0.173 ess_met 0.000 work    382 h/hd new     0 top5 1.00 unused40   244,669 (1.00>0)
+F=14    m=0.35 k=0.5  wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.487 ess_met 0.036 work    382 h/hd new   820 top5 1.00 unused40   211,557 (1.00>0) CAPPED
+F=14    m=0.35 k=0.83 wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.487 ess_met 0.036 work    382 h/hd new   820 top5 1.00 unused40   211,557 (1.00>0) CAPPED
+F=14    m=0.35 k=1    wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.487 ess_met 0.036 work    382 h/hd new   820 top5 1.00 unused40   211,557 (1.00>0) CAPPED
+F=14    m=0.5  k=0    wants   109,139 out     3,364 ratio 0.031 binds labour   ess_fill 0.036 ess_met 0.000 work     78 h/hd new     0 top5 1.00 unused40   256,718 (1.00>0)
+F=14    m=0.5  k=0.5  wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.475 ess_met 0.032 work     78 h/hd new 1,124 top5 1.00 unused40   211,557 (1.00>0) CAPPED
+F=14    m=0.5  k=0.83 wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.475 ess_met 0.032 work     78 h/hd new 1,124 top5 1.00 unused40   211,557 (1.00>0) CAPPED
+F=14    m=0.5  k=1    wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.475 ess_met 0.032 work     78 h/hd new 1,124 top5 1.00 unused40   211,557 (1.00>0) CAPPED
+-- sensitivity at the declared cell (F=10, m=0.35, k=0.83) --
+declared                                F=10    m=0.35 k=0.83 wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.501 ess_met 0.042 work    666 h/hd new   536 top5 1.00 unused40   153,157 (1.00>0) CAPPED
+no Q1B cap                              F=10    m=0.35 k=0.83 wants   109,139 out    56,446 ratio 0.517 binds physical ess_fill 0.521 ess_met 0.050 work    666 h/hd new 1,558 top5 1.00 unused40   148,531 (1.00>0)
+allowance recomputed on reduced work    F=10    m=0.35 k=0.83 wants   109,139 out    51,570 ratio 0.473 binds labour   ess_fill 0.519 ess_met 0.049 work    927 h/hd new   275 top5 1.00 unused40   153,157 (1.00>0) CAPPED
+wants fixed (no follow)                 F=10    m=0.35 k=0.83 wants    66,407 out    51,705 ratio 0.779 binds labour   ess_fill 0.779 ess_met 0.325 work    486 h/hd new   716 top5 0.20 unused40   149,837 (1.00>0) CAPPED
+shortfall by sector at declared cell (share of demand unmet): Food 0.50, Housing 0.50, Apparel 0.52, Transport 0.52, Health 0.48, Recreation 0.55, Education 0.59, Other 0.57
+
+=== DE method: kappa 2.4192 h/day, yearly 883 h, R_phys 88,216, baseline wants 66,407 ===
+levels L (fifths, middle=1):  0.600  0.835  1.000  1.129  1.415
+hours per unit by fifth (Q3=1): 0.943  0.990  1.000  1.028  1.027
+mix shares (rows fifth 1..5; cols Food,Housing,Apparel,Transport,Health,Recreation,Education,Other)
+   0.205 0.447 0.036 0.081 0.032 0.087 0.006 0.106
+   0.195 0.401 0.041 0.102 0.037 0.103 0.007 0.115
+   0.189 0.382 0.040 0.121 0.041 0.106 0.007 0.114
+   0.190 0.356 0.044 0.131 0.045 0.110 0.010 0.115
+   0.179 0.322 0.048 0.171 0.042 0.115 0.013 0.111
+BASELINE (wants fixed, m=0, k=0):  F=10    m=0    k=0    wants    66,407 out    66,407 ratio 1.000 binds none     ess_fill 1.000 ess_met 0.481 work  1,496 h/hd new     0 top5 0.20 unused40   158,911 (1.00>0)
+F=2     m=0    k=0    wants    84,655 out    84,577 ratio 0.999 binds none     ess_fill 1.000 ess_met 0.886 work  1,496 h/hd new     0 top5 0.69 unused40    28,617 (0.82>0)
+F=2     m=0    k=0.5  wants    84,655 out    84,577 ratio 0.999 binds none     ess_fill 1.000 ess_met 0.886 work  1,496 h/hd new     0 top5 0.69 unused40    28,617 (0.82>0) CAPPED
+F=2     m=0    k=0.83 wants    84,655 out    84,577 ratio 0.999 binds none     ess_fill 1.000 ess_met 0.886 work  1,496 h/hd new     0 top5 0.69 unused40    28,617 (0.82>0) CAPPED
+F=2     m=0    k=1    wants    84,655 out    84,577 ratio 0.999 binds none     ess_fill 1.000 ess_met 0.886 work  1,496 h/hd new     0 top5 0.69 unused40    28,617 (0.82>0) CAPPED
+F=2     m=0.2  k=0    wants    84,655 out    82,648 ratio 0.976 binds labour   ess_fill 0.977 ess_met 0.883 work  1,288 h/hd new     0 top5 0.69 unused40    29,939 (0.85>0)
+F=2     m=0.2  k=0.5  wants    84,655 out    82,648 ratio 0.976 binds labour   ess_fill 0.977 ess_met 0.883 work  1,288 h/hd new     0 top5 0.69 unused40    29,939 (0.85>0) CAPPED
+F=2     m=0.2  k=0.83 wants    84,655 out    82,648 ratio 0.976 binds labour   ess_fill 0.977 ess_met 0.883 work  1,288 h/hd new     0 top5 0.69 unused40    29,939 (0.85>0) CAPPED
+F=2     m=0.2  k=1    wants    84,655 out    82,648 ratio 0.976 binds labour   ess_fill 0.977 ess_met 0.883 work  1,288 h/hd new     0 top5 0.69 unused40    29,939 (0.85>0) CAPPED
+F=2     m=0.35 k=0    wants    84,655 out    75,079 ratio 0.887 binds labour   ess_fill 0.900 ess_met 0.870 work  1,132 h/hd new     0 top5 0.69 unused40    34,930 (0.88>0)
+F=2     m=0.35 k=0.5  wants    84,655 out    79,702 ratio 0.941 binds labour   ess_fill 0.948 ess_met 0.877 work  1,132 h/hd new    70 top5 0.69 unused40    31,813 (0.86>0) CAPPED
+F=2     m=0.35 k=0.83 wants    84,655 out    79,702 ratio 0.941 binds labour   ess_fill 0.948 ess_met 0.877 work  1,132 h/hd new    70 top5 0.69 unused40    31,813 (0.86>0) CAPPED
+F=2     m=0.35 k=1    wants    84,655 out    79,702 ratio 0.941 binds labour   ess_fill 0.948 ess_met 0.877 work  1,132 h/hd new    70 top5 0.69 unused40    31,813 (0.86>0) CAPPED
+F=2     m=0.5  k=0    wants    84,655 out    64,760 ratio 0.765 binds labour   ess_fill 0.776 ess_met 0.718 work    977 h/hd new     0 top5 0.69 unused40    41,794 (0.92>0)
+F=2     m=0.5  k=0.5  wants    84,655 out    74,707 ratio 0.882 binds labour   ess_fill 0.888 ess_met 0.869 work    977 h/hd new   150 top5 0.69 unused40    35,125 (0.88>0)
+F=2     m=0.5  k=0.83 wants    84,655 out    79,702 ratio 0.941 binds labour   ess_fill 0.944 ess_met 0.876 work    977 h/hd new   225 top5 0.69 unused40    31,784 (0.86>0) CAPPED
+F=2     m=0.5  k=1    wants    84,655 out    79,702 ratio 0.941 binds labour   ess_fill 0.944 ess_met 0.876 work    977 h/hd new   225 top5 0.69 unused40    31,784 (0.86>0) CAPPED
+F=3.78  m=0    k=0    wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40    56,342 (0.97>0)
+F=3.78  m=0    k=0.5  wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40    56,342 (0.97>0) CAPPED
+F=3.78  m=0    k=0.83 wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40    56,342 (0.97>0) CAPPED
+F=3.78  m=0    k=1    wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40    56,342 (0.97>0) CAPPED
+F=3.78  m=0.2  k=0    wants    91,160 out    78,522 ratio 0.861 binds labour   ess_fill 0.879 ess_met 1.000 work  1,187 h/hd new     0 top5 1.00 unused40    62,253 (0.98>0)
+F=3.78  m=0.2  k=0.5  wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.888 ess_met 1.000 work  1,187 h/hd new    15 top5 1.00 unused40    61,657 (0.98>0) CAPPED
+F=3.78  m=0.2  k=0.83 wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.888 ess_met 1.000 work  1,187 h/hd new    15 top5 1.00 unused40    61,657 (0.98>0) CAPPED
+F=3.78  m=0.2  k=1    wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.888 ess_met 1.000 work  1,187 h/hd new    15 top5 1.00 unused40    61,657 (0.98>0) CAPPED
+F=3.78  m=0.35 k=0    wants    91,160 out    63,260 ratio 0.694 binds labour   ess_fill 0.708 ess_met 0.211 work    956 h/hd new     0 top5 1.00 unused40    71,752 (0.99>0)
+F=3.78  m=0.35 k=0.5  wants    91,160 out    77,210 ratio 0.847 binds labour   ess_fill 0.854 ess_met 1.000 work    956 h/hd new   211 top5 1.00 unused40    63,060 (0.98>0)
+F=3.78  m=0.35 k=0.83 wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.878 ess_met 1.000 work    956 h/hd new   246 top5 1.00 unused40    61,657 (0.98>0) CAPPED
+F=3.78  m=0.35 k=1    wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.878 ess_met 1.000 work    956 h/hd new   246 top5 1.00 unused40    61,657 (0.98>0) CAPPED
+F=3.78  m=0.5  k=0    wants    91,160 out    48,053 ratio 0.527 binds labour   ess_fill 0.538 ess_met 0.079 work    727 h/hd new     0 top5 1.00 unused40    81,307 (1.00>0)
+F=3.78  m=0.5  k=0.5  wants    91,160 out    69,606 ratio 0.764 binds labour   ess_fill 0.769 ess_met 1.000 work    727 h/hd new   326 top5 1.00 unused40    67,784 (0.99>0)
+F=3.78  m=0.5  k=0.83 wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.875 ess_met 1.000 work    727 h/hd new   475 top5 1.00 unused40    61,657 (0.98>0) CAPPED
+F=3.78  m=0.5  k=1    wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.875 ess_met 1.000 work    727 h/hd new   475 top5 1.00 unused40    61,657 (0.98>0) CAPPED
+F=6     m=0    k=0    wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40    88,754 (1.00>0)
+F=6     m=0    k=0.5  wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40    88,754 (1.00>0) CAPPED
+F=6     m=0    k=0.83 wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40    88,754 (1.00>0) CAPPED
+F=6     m=0    k=1    wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40    88,754 (1.00>0) CAPPED
+F=6     m=0.2  k=0    wants    91,160 out    68,970 ratio 0.757 binds labour   ess_fill 0.772 ess_met 1.000 work  1,043 h/hd new     0 top5 1.00 unused40   100,580 (1.00>0)
+F=6     m=0.2  k=0.5  wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.880 ess_met 1.000 work  1,043 h/hd new   159 top5 1.00 unused40    94,069 (1.00>0) CAPPED
+F=6     m=0.2  k=0.83 wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.880 ess_met 1.000 work  1,043 h/hd new   159 top5 1.00 unused40    94,069 (1.00>0) CAPPED
+F=6     m=0.2  k=1    wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.880 ess_met 1.000 work  1,043 h/hd new   159 top5 1.00 unused40    94,069 (1.00>0) CAPPED
+F=6     m=0.35 k=0    wants    91,160 out    48,346 ratio 0.530 binds labour   ess_fill 0.541 ess_met 0.082 work    731 h/hd new     0 top5 1.00 unused40   113,529 (1.00>0)
+F=6     m=0.35 k=0.5  wants    91,160 out    69,753 ratio 0.765 binds labour   ess_fill 0.770 ess_met 1.000 work    731 h/hd new   324 top5 1.00 unused40   100,110 (1.00>0)
+F=6     m=0.35 k=0.83 wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.875 ess_met 1.000 work    731 h/hd new   471 top5 1.00 unused40    94,069 (1.00>0) CAPPED
+F=6     m=0.35 k=1    wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.875 ess_met 1.000 work    731 h/hd new   471 top5 1.00 unused40    94,069 (1.00>0) CAPPED
+F=6     m=0.5  k=0    wants    91,160 out    29,589 ratio 0.325 binds labour   ess_fill 0.331 ess_met 0.006 work    447 h/hd new     0 top5 1.00 unused40   125,114 (1.00>0)
+F=6     m=0.5  k=0.5  wants    91,160 out    60,374 ratio 0.662 binds labour   ess_fill 0.666 ess_met 0.174 work    447 h/hd new   465 top5 1.00 unused40   105,973 (1.00>0)
+F=6     m=0.5  k=0.83 wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.873 ess_met 1.000 work    447 h/hd new   755 top5 1.00 unused40    94,069 (1.00>0) CAPPED
+F=6     m=0.5  k=1    wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.873 ess_met 1.000 work    447 h/hd new   755 top5 1.00 unused40    94,069 (1.00>0) CAPPED
+F=10    m=0    k=0    wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40   147,154 (1.00>0)
+F=10    m=0    k=0.5  wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40   147,154 (1.00>0) CAPPED
+F=10    m=0    k=0.83 wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40   147,154 (1.00>0) CAPPED
+F=10    m=0    k=1    wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40   147,154 (1.00>0) CAPPED
+F=10    m=0.2  k=0    wants    91,160 out    55,224 ratio 0.606 binds labour   ess_fill 0.618 ess_met 0.136 work    835 h/hd new     0 top5 1.00 unused40   167,613 (1.00>0)
+F=10    m=0.2  k=0.5  wants    91,160 out    73,192 ratio 0.803 binds labour   ess_fill 0.809 ess_met 1.000 work    835 h/hd new   272 top5 1.00 unused40   156,343 (1.00>0)
+F=10    m=0.2  k=0.83 wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.876 ess_met 1.000 work    835 h/hd new   367 top5 1.00 unused40   152,469 (1.00>0) CAPPED
+F=10    m=0.2  k=1    wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.876 ess_met 1.000 work    835 h/hd new   367 top5 1.00 unused40   152,469 (1.00>0) CAPPED
+F=10    m=0.35 k=0    wants    91,160 out    28,720 ratio 0.315 binds labour   ess_fill 0.321 ess_met 0.005 work    434 h/hd new     0 top5 1.00 unused40   184,061 (1.00>0)
+F=10    m=0.35 k=0.5  wants    91,160 out    59,940 ratio 0.658 binds labour   ess_fill 0.661 ess_met 0.170 work    434 h/hd new   472 top5 1.00 unused40   164,643 (1.00>0)
+F=10    m=0.35 k=0.83 wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.873 ess_met 1.000 work    434 h/hd new   768 top5 1.00 unused40   152,469 (1.00>0) CAPPED
+F=10    m=0.35 k=1    wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.873 ess_met 1.000 work    434 h/hd new   768 top5 1.00 unused40   152,469 (1.00>0) CAPPED
+F=10    m=0.5  k=0    wants    91,160 out     7,727 ratio 0.085 binds labour   ess_fill 0.086 ess_met 0.000 work    117 h/hd new     0 top5 1.00 unused40   196,856 (1.00>0)
+F=10    m=0.5  k=0.5  wants    91,160 out    49,444 ratio 0.542 binds labour   ess_fill 0.543 ess_met 0.083 work    117 h/hd new   631 top5 1.00 unused40   171,194 (1.00>0)
+F=10    m=0.5  k=0.83 wants    91,160 out    76,976 ratio 0.844 binds labour   ess_fill 0.845 ess_met 1.000 work    117 h/hd new 1,047 top5 1.00 unused40   154,014 (1.00>0)
+F=10    m=0.5  k=1    wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.872 ess_met 1.000 work    117 h/hd new 1,085 top5 1.00 unused40   152,469 (1.00>0) CAPPED
+F=14    m=0    k=0    wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40   205,554 (1.00>0)
+F=14    m=0    k=0.5  wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40   205,554 (1.00>0) CAPPED
+F=14    m=0    k=0.83 wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40   205,554 (1.00>0) CAPPED
+F=14    m=0    k=1    wants    91,160 out    88,216 ratio 0.968 binds physical ess_fill 0.965 ess_met 1.000 work  1,496 h/hd new     0 top5 1.00 unused40   205,554 (1.00>0) CAPPED
+F=14    m=0.2  k=0    wants    91,160 out    43,846 ratio 0.481 binds labour   ess_fill 0.491 ess_met 0.053 work    663 h/hd new     0 top5 1.00 unused40   233,118 (1.00>0)
+F=14    m=0.2  k=0.5  wants    91,160 out    67,503 ratio 0.740 binds labour   ess_fill 0.745 ess_met 1.000 work    663 h/hd new   358 top5 1.00 unused40   218,286 (1.00>0)
+F=14    m=0.2  k=0.83 wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.874 ess_met 1.000 work    663 h/hd new   539 top5 1.00 unused40   210,869 (1.00>0) CAPPED
+F=14    m=0.2  k=1    wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.874 ess_met 1.000 work    663 h/hd new   539 top5 1.00 unused40   210,869 (1.00>0) CAPPED
+F=14    m=0.35 k=0    wants    91,160 out    13,593 ratio 0.149 binds labour   ess_fill 0.152 ess_met 0.000 work    206 h/hd new     0 top5 1.00 unused40   251,721 (1.00>0)
+F=14    m=0.35 k=0.5  wants    91,160 out    52,376 ratio 0.575 binds labour   ess_fill 0.576 ess_met 0.104 work    206 h/hd new   586 top5 1.00 unused40   227,766 (1.00>0)
+F=14    m=0.35 k=0.83 wants    91,160 out    77,973 ratio 0.855 binds labour   ess_fill 0.856 ess_met 1.000 work    206 h/hd new   973 top5 1.00 unused40   211,800 (1.00>0)
+F=14    m=0.35 k=1    wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.873 ess_met 1.000 work    206 h/hd new   996 top5 1.00 unused40   210,869 (1.00>0) CAPPED
+F=14    m=0.5  k=0    wants    91,160 out       332 ratio 0.004 binds labour   ess_fill 0.004 ess_met 0.000 work      5 h/hd new     0 top5 1.00 unused40   259,647 (1.00>0)
+F=14    m=0.5  k=0.5  wants    91,160 out    45,746 ratio 0.502 binds labour   ess_fill 0.502 ess_met 0.059 work      5 h/hd new   687 top5 1.00 unused40   231,937 (1.00>0)
+F=14    m=0.5  k=0.83 wants    91,160 out    75,719 ratio 0.831 binds labour   ess_fill 0.831 ess_met 1.000 work      5 h/hd new 1,140 top5 1.00 unused40   213,191 (1.00>0)
+F=14    m=0.5  k=1    wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.872 ess_met 1.000 work      5 h/hd new 1,197 top5 1.00 unused40   210,869 (1.00>0) CAPPED
+-- sensitivity at the declared cell (F=10, m=0.35, k=0.83) --
+declared                                F=10    m=0.35 k=0.83 wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.873 ess_met 1.000 work    434 h/hd new   768 top5 1.00 unused40   152,469 (1.00>0) CAPPED
+no Q1B cap                              F=10    m=0.35 k=0.83 wants    91,160 out    80,545 ratio 0.884 binds labour   ess_fill 0.885 ess_met 1.000 work    434 h/hd new   784 top5 1.00 unused40   151,828 (1.00>0)
+allowance recomputed on reduced work    F=10    m=0.35 k=0.83 wants    91,160 out    79,501 ratio 0.872 binds labour   ess_fill 0.875 ess_met 1.000 work    755 h/hd new   447 top5 1.00 unused40   152,469 (1.00>0) CAPPED
+wants fixed (no follow)                 F=10    m=0.35 k=0.83 wants    66,407 out    59,442 ratio 0.895 binds labour   ess_fill 0.895 ess_met 0.400 work    378 h/hd new   505 top5 0.20 unused40   163,489 (1.00>0)
+shortfall by sector at declared cell (share of demand unmet): Food 0.12, Housing 0.12, Apparel 0.13, Transport 0.14, Health 0.13, Recreation 0.13, Education 0.14, Other 0.13

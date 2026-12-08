@@ -34,3 +34,19 @@ sr-20261031-re-run-stable-band-cumulative-py-kappa-tied-
 sr-20261105-add-a-scale-the-anchor-self-test-to-rho-swee
 # 5. Replace the typed 1380 with a read from the anchor file.
 sr-20261106-in-rho-sweep-anchor-py-and-stable-band-kappa
+# Pin list of 2026-12-04 (PLAN-2026-12-04 section 7.4, author ruling). Seven runs, one a night.
+# 1. The author's ruling of 2026-11-23: rho = 1.0, sweep F.
+sr-20261124-at-rho-1-0-sweep-f-2-3-78-6-10-14-at-the-us-
+# 2 and 3. The pair promised on post #12739 for 2026-11-25.
+sr-20261112-re-find-rho-in-stable-band-kappa-py-s-own-po
+sr-20261120-addendum-to-sr-20261112-re-find-rho-in-stabl
+# 4 and 5. The care rows: 218 h, then 186 h.
+sr-20261129-addendum-to-sr-20261128-us-method-stable-ban
+# Inserted 2026-12-08 (PLAN-2026-12-08 section 6.7, author ruling): schooling on the anchor basis first,
+# then the German arm of the rho = 1.0 run again at 1,153 h. Then pins 5 to 7 as before.
+sr-20261103-of-the-1-380-h-yr-median-adult-anchor-us-met
+sr-20261208-re-run-the-german-arm-of-wants-follow-allowa
+sr-20261130-second-addendum-to-sr-20261129-addendum-to-s
+# 6 and 7. The capacity sweep, then its addendum.
+sr-20261126-sweep-the-capacity-share-cap-illustrative-0-
+sr-20261127-addendum-to-sr-20261126-sweep-the-capacity-s

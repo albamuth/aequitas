@@ -213,3 +213,4 @@ When the three things in section 5 exist on disk, you are done. **Do not run git
 | Raw run transcripts | `06-simulation/log/runs/` |
 | The open requests | `07-outreach/memory/index.yaml`, via `python 06-simulation/bin/pick_sim.py --list` |
 | The theory | `00-strategy/` — **read-only to you** |
+| **The hours of a peer production method** | Germany and Japan take **0.836** of the US hours, which is **1,153 h** a year beside the US 1,380 h. France takes 0.858 and Sweden 0.873. These count every payer: [`anchor-peers/RESULTS.md`](anchor-peers/RESULTS.md). **Never use 883 h or 759 h.** Those count households only, and they were replaced on 2026-11-19. A run of 2026-12-05 used 883 h, and its German rows are not usable |

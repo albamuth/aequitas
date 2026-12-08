@@ -42,8 +42,33 @@ Each row is one `RESULT` line posted in a hash block on post #5564. The hash is 
 | `sr-20261111-fuel-blockade-at-the-german-method-same-popu` | c151186 | 2026-11-18 | [`06-simulation/fuel-blockade-german/RESULTS.md` @ `bd8502a`](https://github.com/albamuth/aequitas/blob/bd8502a0b177a52528da0c60b69ba82fa4cb8994/06-simulation/fuel-blockade-german/RESULTS.md) | 2026-11-16 | LF | `ecb65ebd17ec3fc672703a7ba9fe0cc8234158317a50cca14efa870cef0979ef` |
 | `sr-20261111-in-stable-band-kappa-py-s-own-population-60-` | c151186 | 2026-11-18 | [`06-simulation/stable-band/RESULTS_gated_vs_locked.md` @ `bd8502a`](https://github.com/albamuth/aequitas/blob/bd8502a0b177a52528da0c60b69ba82fa4cb8994/06-simulation/stable-band/RESULTS_gated_vs_locked.md) | 2026-11-16 | LF | `306139c0251c65c83e898a58e5e194ca451a60d32acde2f71ce5125f0641005d` |
 | `sr-20261111-lost-crop-at-the-german-method-same-populati` | c151186 | 2026-11-18 | [`06-simulation/german-lost-crop/RESULTS.md` @ `bd8502a`](https://github.com/albamuth/aequitas/blob/bd8502a0b177a52528da0c60b69ba82fa4cb8994/06-simulation/german-lost-crop/RESULTS.md) | 2026-11-16 | LF | `527ee940dab7e71ce7d24b016c538fcfcd5a5d5f0263449664c68fb7d02ad359` |
+| `sr-20260901-score-claim-2-of-disparity-ceiling-sim-py-th` | not yet posted | 2026-12-08 | [`06-simulation/rho-rubric/RESULTS.md` @ `5ab7355`](https://github.com/albamuth/aequitas/blob/5ab73556dc140f93480b4690d393f1a741d791b4/06-simulation/rho-rubric/RESULTS.md) | 2026-10-15 | LF | `71b281e4c83b192f2c13967091f61e18515f32684ddc58de621c921feec3f6e4` |
+| `sr-20260911-over-a-real-multi-step-process-flow-sheet-ta` | not yet posted | 2026-12-08 | [`06-simulation/chain-resolution/EXIT_TABLE_RESULTS.md` @ `babbb9c`](https://github.com/albamuth/aequitas/blob/babbb9ca8e6ddb062ff2e1e9b9b5a94ab77a6fe9/06-simulation/chain-resolution/EXIT_TABLE_RESULTS.md) | 2026-11-03 | LF | `0676a89e28baea402721b143f65fb70a60428c72cdb0727ebee88b18684dde5d` |
+| `sr-20260913-over-a-simulated-joining-population-what-sha` | not yet posted | 2026-12-08 | [`06-simulation/attested-share/RESULTS.md` @ `babbb9c`](https://github.com/albamuth/aequitas/blob/babbb9ca8e6ddb062ff2e1e9b9b5a94ab77a6fe9/06-simulation/attested-share/RESULTS.md) | 2026-11-03 | LF | `4f870dc279dfd6d0e9d0da2c9f6da210bbacbc6d0a542275cf1df17b3c772ea4` |
+| `sr-20260914-run-the-record-check-pass-and-the-full-re-we` | not yet posted | 2026-12-08 | [`06-simulation/ic-recompute-cost/DISK_RATIO_RESULTS.md` @ `277f8fc`](https://github.com/albamuth/aequitas/blob/277f8fc1e0352d6b5cfdebe95c912bf33da835ab/06-simulation/ic-recompute-cost/DISK_RATIO_RESULTS.md) | 2026-11-04 | LF | `413dc359962fa89864d571948a6fabd21fe35e6febd676fafab9c731f69747f7` |
+| `sr-20260914-sweep-rho-f-across-the-conforming-band-f-fro` | not yet posted | 2026-12-08 | [`06-simulation/deletion-payoff/RESULTS.md` @ `ac5d484`](https://github.com/albamuth/aequitas/blob/ac5d484048f1cdc1ec32f9ab852b95d438f01dcf/06-simulation/deletion-payoff/RESULTS.md) | 2026-11-07 | LF | `3e915ce12b0b5fdaaf289405d9bdc8325bd726dabadd13ac114664fa29866399` |
+| `sr-20260915-produce-a-detection-dose-curve-for-rho-for-e` | not yet posted | 2026-12-08 | [`06-simulation/rho-detection-dose/RESULTS.md` @ `ac5d484`](https://github.com/albamuth/aequitas/blob/ac5d484048f1cdc1ec32f9ab852b95d438f01dcf/06-simulation/rho-detection-dose/RESULTS.md) | 2026-11-07 | LF | `f4707941c0ace139f3065c13b5d5e3424776e299ef5baee5ab71cd0915eeddef` |
+| `sr-20260919-recompute-the-german-japanese-883-h-yr-and-s` | not yet posted | 2026-12-08 | [`06-simulation/anchor-peers/RESULTS.md` @ `141f19d`](https://github.com/albamuth/aequitas/blob/141f19d9adf3915dc662f1cf234f33cdb4eae348/06-simulation/anchor-peers/RESULTS.md) | 2026-11-19 | LF | `ade2133a7afeb2d25e17869a028dd9aacdd8a429457920cbea456648dc2dbe9b` |
+| `sr-20260919-sweep-span-estimate-generosity-across-compet` | not yet posted | 2026-12-08 | [`06-simulation/span-generosity/RESULTS.md` @ `175987e`](https://github.com/albamuth/aequitas/blob/175987eb52e1ae08757831a236cd23e1966bcda0/06-simulation/span-generosity/RESULTS.md) | 2026-11-20 | LF | `50cbcb68b499b93388e7cb1165d0d222ad2ca2bb079968fba522f35cb3c43eb9` |
+| `sr-20260920-run-the-re-weighting-and-record-check-passes` | not yet posted | 2026-12-08 | [`06-simulation/ic-recompute-cost/LAYOUT_SWEEP_RESULTS.md` @ `75dccec`](https://github.com/albamuth/aequitas/blob/75dccec8f46db665b11b056f6ae507e155ab3dd2/06-simulation/ic-recompute-cost/LAYOUT_SWEEP_RESULTS.md) | 2026-11-27 | LF | `5c2acb3f0ea3fb78d14118bf37d1876b1a38ef2a98ae222577f6ba4bbe41f177` |
+| `sr-20260923-run-the-rubric-s-12-self-tests-at-every-floo` | not yet posted | 2026-12-08 | [`06-simulation/ceiling-rubric/KNOWN_GOOD_RESULTS.md` @ `75dccec`](https://github.com/albamuth/aequitas/blob/75dccec8f46db665b11b056f6ae507e155ab3dd2/06-simulation/ceiling-rubric/KNOWN_GOOD_RESULTS.md) | 2026-11-27 | LF | `ca43cadfae6784b1323f6c2041e7f2480a64ed5c79f0c158cf57fe645fa7ea56` |
+| `sr-20260923-sweep-the-saturated-fraction-s-and-the-floor` | not yet posted | 2026-12-08 | [`06-simulation/ceiling-rubric/SF_RESULTS.md` @ `75dccec`](https://github.com/albamuth/aequitas/blob/75dccec8f46db665b11b056f6ae507e155ab3dd2/06-simulation/ceiling-rubric/SF_RESULTS.md) | 2026-11-27 | LF | `761d8f08b16c62c99cb184bd8d0926b04d2c687d7d540fecb70e47debe23828d` |
+| `sr-20260924-print-the-saturated-fraction-s-and-the-stand` | not yet posted | 2026-12-08 | [`06-simulation/ceiling-rubric/Z_CHECK_RESULTS.md` @ `75dccec`](https://github.com/albamuth/aequitas/blob/75dccec8f46db665b11b056f6ae507e155ab3dd2/06-simulation/ceiling-rubric/Z_CHECK_RESULTS.md) | 2026-11-27 | LF | `ba5348476f36883f9c614e87130bb79234e7fbeae483fc3fe01c50d9e6d29c4a` |
+| `sr-20260924-write-out-two-conforming-networks-published-` | not yet posted | 2026-12-08 | [`06-simulation/span-reading-cost/RESULTS.md` @ `75dccec`](https://github.com/albamuth/aequitas/blob/75dccec8f46db665b11b056f6ae507e155ab3dd2/06-simulation/span-reading-cost/RESULTS.md) | 2026-11-27 | LF | `b7a2a1ec5ddf8469b869c0c7d70df2e8ae0c798667147172cfafbfc71ff9adae` |
+| `sr-20260926-count-this-seat-s-own-correction-rate-on-1f9` | not yet posted | 2026-12-08 | [`06-simulation/own-correction-rate/RESULTS.md` @ `75dccec`](https://github.com/albamuth/aequitas/blob/75dccec8f46db665b11b056f6ae507e155ab3dd2/06-simulation/own-correction-rate/RESULTS.md) | 2026-11-27 | LF | `e2ddabe6f645e8caf978e6432adc9c02515a57e32829c7d06c517de013fb9358` |
+| `sr-20260926-over-the-five-core-documents-enumerate-every` | not yet posted | 2026-12-08 | [`06-simulation/claim-arithmetic-audit/RESULTS.md` @ `75dccec`](https://github.com/albamuth/aequitas/blob/75dccec8f46db665b11b056f6ae507e155ab3dd2/06-simulation/claim-arithmetic-audit/RESULTS.md) | 2026-11-27 | LF | `a787bc0752ea3fc43681f3e96b06126b2bf14b28840b181f51b175bdce0d44db` |
+| `sr-20261007-from-the-launcher-s-own-run-records-list-for` | not yet posted | 2026-12-08 | [`06-simulation/run-record-gaps/RESULTS.md` @ `fc9ad98`](https://github.com/albamuth/aequitas/blob/fc9ad980a5ca1f8d3c5e7e5dde48fafea432fddf/06-simulation/run-record-gaps/RESULTS.md) | 2026-12-04 | LF | `32c25d6258178b1a37de60b20893e5de408245be8d8ac37f14ccd036e4cdb07f` |
+| `sr-20261010-measure-how-far-a-defensible-change-in-bea-s` | not yet posted | 2026-12-08 | [`06-simulation/bea-redefinition/RESULTS.md` @ `fc9ad98`](https://github.com/albamuth/aequitas/blob/fc9ad980a5ca1f8d3c5e7e5dde48fafea432fddf/06-simulation/bea-redefinition/RESULTS.md) | 2026-12-04 | LF | `79249b49329da9cf3d8b5819637b87b851e5d0a1cc8a15c67981e883b758e5df` |
+| `sr-20261017-from-the-launcher-s-own-run-records-the-same` | not yet posted | 2026-12-08 | [`06-simulation/arrival-admissibility/RESULTS.md` @ `fc9ad98`](https://github.com/albamuth/aequitas/blob/fc9ad980a5ca1f8d3c5e7e5dde48fafea432fddf/06-simulation/arrival-admissibility/RESULTS.md) | 2026-12-04 | LF | `172cbaf39b9cf56dc98febbaf9cd7a176d3d814b64bb9fe902ccb7f5cc2aaca2` |
+| `sr-20261018-hours-of-labour-and-materials-energy-in-one-` | not yet posted | 2026-12-08 | [`06-simulation/hive-hours/RESULTS.md` @ `fc9ad98`](https://github.com/albamuth/aequitas/blob/fc9ad980a5ca1f8d3c5e7e5dde48fafea432fddf/06-simulation/hive-hours/RESULTS.md) | 2026-12-04 | LF | `24f3532feb24ecea8d79e30143adcda27e057e452ed6fdc94d3a67e9ad93d817` |
+| `sr-20261102-births-arm-of-stable-band-cumulative-py-kapp` | not yet posted | 2026-12-08 | [`06-simulation/stable-band/RESULTS_BIRTHS.md` @ `7612a12`](https://github.com/albamuth/aequitas/blob/7612a128c9879b35a68d89fadb87c7f1138b64c2/06-simulation/stable-band/RESULTS_BIRTHS.md) | 2026-11-09 | LF | `22317820f3138576dc84584c464005f4376b126ec0df20ce5418d06d4f67f52a` |
+| `sr-20261106-in-rho-sweep-anchor-py-and-stable-band-kappa` | not yet posted | 2026-12-08 | [`06-simulation/anchor-file/RESULTS.md` @ `7514e3d`](https://github.com/albamuth/aequitas/blob/7514e3dffd7f4d355a7fd3eefa07aef46ecc4b75/06-simulation/anchor-file/RESULTS.md) | 2026-11-18 | LF | `1bb84002826fcc44140c20956a3b501668867248df5067d9975c027f3b89cdb7` |
+| `sr-20261109-prime-rate-sweep-at-the-german-method-on-the` | not yet posted | 2026-12-08 | [`06-simulation/german-prime-sweep/RESULTS.md` @ `bd8502a`](https://github.com/albamuth/aequitas/blob/bd8502a0b177a52528da0c60b69ba82fa4cb8994/06-simulation/german-prime-sweep/RESULTS.md) | 2026-11-16 | LF | `2af89e75912bf9f7545676ed3462246e8bdcef7d4d39df0e485bb75b754ea618` |
+| `sr-20261110-second-arm-of-sr-20261109-prime-rate-sweep-a` | not yet posted | 2026-12-08 | [`06-simulation/german-prime-sweep/RESULTS_ARM2.md` @ `bd8502a`](https://github.com/albamuth/aequitas/blob/bd8502a0b177a52528da0c60b69ba82fa4cb8994/06-simulation/german-prime-sweep/RESULTS_ARM2.md) | 2026-11-16 | LF | `6d40902f71dca7cf457fd7c6eec3c76a8f4dc2410ccece0e4c0e1d0c331cc6b8` |
+| `sr-20261112-re-find-rho-in-stable-band-kappa-py-s-own-po` | not yet posted | 2026-12-08 | **no file in this repository gives this hash** |  |  | `74feadce2628228ee5148d0bc98c201c8ea8b417fbc57f7f76d2c93c7103b568` |
+| `sr-20261120-addendum-to-sr-20261112-re-find-rho-in-stabl` | not yet posted | 2026-12-08 | **no file in this repository gives this hash** |  |  | `9b31d3772baf97d16f20cbe6ae9f802fdda7cc898f8c6e7530bf30549bf59026` |
 
-**25 of 25 result hashes open in this repository.**
+**48 of 50 result hashes open in this repository.**
 
 ## `WRITTEN` lines
 
@@ -139,5 +164,34 @@ Each row is one `WRITTEN` line. The simulation launcher makes it when a run writ
 | 2026-12-01_090001 | [`06-simulation/arrival-admissibility/RESULTS.md` @ `fc9ad98`](https://github.com/albamuth/aequitas/blob/fc9ad980a5ca1f8d3c5e7e5dde48fafea432fddf/06-simulation/arrival-admissibility/RESULTS.md) | 2026-12-04 | LF | `172cbaf39b9cf56dc98febbaf9cd7a176d3d814b64bb9fe902ccb7f5cc2aaca2` |
 | 2026-12-01_090001 | [`06-simulation/hive-hours/RESULTS.md` @ `fc9ad98`](https://github.com/albamuth/aequitas/blob/fc9ad980a5ca1f8d3c5e7e5dde48fafea432fddf/06-simulation/hive-hours/RESULTS.md) | 2026-12-04 | LF | `24f3532feb24ecea8d79e30143adcda27e057e452ed6fdc94d3a67e9ad93d817` |
 | 2026-12-02_090001 | [`06-simulation/hive-hours/RESULTS.md` @ `fc9ad98`](https://github.com/albamuth/aequitas/blob/fc9ad980a5ca1f8d3c5e7e5dde48fafea432fddf/06-simulation/hive-hours/RESULTS.md) | 2026-12-04 | LF | `24f3532feb24ecea8d79e30143adcda27e057e452ed6fdc94d3a67e9ad93d817` |
+| 2026-12-05_090001 | `06-simulation/log/SIM-2026-12-05.md`: **no commit of this repository holds these bytes** | | | `c05490fb73efe65ede44fe04b9dcdc2ee86b4bba2d81b55a3b1cddac9c008fc8` |
+| 2026-12-05_090001 | `06-simulation/wants-follow-allowance/RESULTS.md`: **no commit of this repository holds these bytes** | | | `38bb21363072b3ac4bc1b2e83813716c5428b431d404818a10e0caee52bf7c9f` |
+| 2026-12-06_090001 | `06-simulation/log/SIM-2026-12-06.md`: **no commit of this repository holds these bytes** | | | `6c3ea67080f87976e6514a0991d599f667528b64b0e3770283ac4b174aae2f43` |
+| 2026-12-06_090001 | `06-simulation/wants-follow-allowance/RESULTS.md`: **no commit of this repository holds these bytes** | | | `38bb21363072b3ac4bc1b2e83813716c5428b431d404818a10e0caee52bf7c9f` |
+| 2026-12-07_090001 | `06-simulation/log/SIM-2026-12-07.md`: **no commit of this repository holds these bytes** | | | `25dc744783c2b318730b69847a8a32211a232c6234c5b83e58405e4211389325` |
+| 2026-12-08_125053 | `06-simulation/log/SIM-2026-12-08.md`: **no commit of this repository holds these bytes** | | | `6f19701d64b00854f20821f59cdf78049d7a79ecc7299c928f154ef9478e4ea0` |
 
-**87 of 88 written hashes open in this repository.**
+**87 of 94 written hashes open in this repository.**
+
+## Result files with no `WRITTEN` line
+
+Until 2026-12-08 the launcher stamped only files named exactly `RESULTS.md`. These result files have a suffix in their name, so they were never stamped. They were not stamped later either, because a stamp made now would carry today's date and not the date of the run.
+
+| File |
+|---|
+| `06-simulation/german-prime-sweep/RESULTS_ARM2.md` |
+| `06-simulation/parcel-identity/RESULTS_S7.md` |
+| `06-simulation/stable-band/RESULTS_BIRTHS.md` |
+| `06-simulation/stable-band/RESULTS_CHILDREN.md` |
+| `06-simulation/stable-band/RESULTS_CUMULATIVE.md` |
+| `06-simulation/stable-band/RESULTS_KAPPA.md` |
+| `06-simulation/stable-band/RESULTS_METHODS.md` |
+| `06-simulation/stable-band/RESULTS_PAYERS.md` |
+| `06-simulation/stable-band/RESULTS_PAYERS_F2-6-10-16.md` |
+| `06-simulation/stable-band/RESULTS_PLEDGE_KAPPA.md` |
+| `06-simulation/stable-band/RESULTS_SERVICES.md` |
+| `06-simulation/stable-band/RESULTS_gated_vs_locked.md` |
+| `06-simulation/stable-band/RESULTS_sigma.md` |
+| `06-simulation/stable-band/RESULTS_sigma_addendum.md` |
+
+**14 result files have no `WRITTEN` line.**
