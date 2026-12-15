@@ -11,7 +11,7 @@
 
 ## Why this matters to Aequitas
 
-Radio spectrum is the range of radio frequencies that transmitters use. Nobody made it, and a licence is an exclusive right to transmit in one band. That makes it a close cousin of land, which Aequitas says cannot be owned ([Foundations §3.7](../00-strategy/Aequitas_Foundations.md#37-land-is-not-owned-a-building-carries-a-remediation-debt)). Aequitas has no rule for spectrum. This paper is a mainstream economist's statement that spectrum scarcity is mostly made by rules, and it also says where real scarcity remains. It tests the author's claim of 2026-11-19 that scarcity today is largely artificial.
+Radio spectrum is the range of radio frequencies that transmitters use. Nobody made it, and a licence is an exclusive right to transmit in one band. That makes it a close cousin of land, which Aequitas says cannot be owned ([Foundations §3.7](../00-strategy/Aequitas_Foundations.md#311-land-is-not-owned-a-building-has-a-remediation-debt)). Aequitas has no rule for spectrum. This paper is a mainstream economist's statement that spectrum scarcity is mostly made by rules, and it also says where real scarcity remains. It tests the author's claim of 2026-11-19 that scarcity today is largely artificial.
 
 ## Key findings
 

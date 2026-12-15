@@ -1,0 +1,45 @@
+N=60,000 seed=7 W=66,407 ages (11, 12, 13, 14, 15) M=100
+
+######## CAP = 0.70 ########
+
+== US (control) ratio 1.000 h 1380.0 kappa 3.7808 capacity 46,485 (0.700 x wants)  edge-expected=yes
+F=2 be=1.8904 | one-day 0.626 | cum mean 0.658 sd 0.0004 [''] | sat1 4.000 (>=) satcum 3.962 sd 0.0144 [''] | lower nar 0.897 bro 1.322 | band nar: CLOSED bro: CLOSED
+F=10 be=0.3781 | one-day 0.232 | cum mean 0.232 sd 0.0000 [''] | sat1 1.023 satcum 0.952 sd 0.0041 [''] | lower nar 0.179 bro 0.264 | band nar: open bro: CLOSED
+F=14 be=0.2701 | one-day 0.179 | cum mean 0.179 sd 0.0000 [''] | sat1 0.763 satcum 0.708 sd 0.0019 [''] | lower nar 0.128 bro 0.189 | band nar: open bro: CLOSED
+
+== Germany, Japan ratio 0.836 h 1153.7 kappa 3.1608 capacity 55,604 (0.837 x wants)  edge-expected=yes
+F=2 be=1.5804 | one-day 0.810 | cum mean 0.810 sd 0.0000 [''] | sat1 3.501 satcum 3.312 sd 0.0120 [''] | lower nar 0.750 bro 1.105 | band nar: open bro: CLOSED
+F=10 be=0.3161 | one-day 0.267 | cum mean 0.267 sd 0.0000 [''] | sat1 0.855 satcum 0.796 sd 0.0034 [''] | lower nar 0.150 bro 0.221 | band nar: open bro: open
+F=14 be=0.2258 | one-day 0.204 | cum mean 0.204 sd 0.0000 [''] | sat1 0.638 satcum 0.592 sd 0.0015 [''] | lower nar 0.107 bro 0.158 | band nar: open bro: open
+
+== France ratio 0.858 h 1184.0 kappa 3.2439 capacity 54,178 (0.816 x wants)  edge-expected=yes
+F=2 be=1.6220 | one-day 0.770 | cum mean 0.770 sd 0.0000 [''] | sat1 3.593 satcum 3.399 sd 0.0123 [''] | lower nar 0.770 bro 1.134 | band nar: CLOSED bro: CLOSED
+F=10 be=0.3244 | one-day 0.259 | cum mean 0.259 sd 0.0000 [''] | sat1 0.878 satcum 0.817 sd 0.0034 [''] | lower nar 0.154 bro 0.227 | band nar: open bro: open
+F=14 be=0.2317 | one-day 0.198 | cum mean 0.198 sd 0.0000 [''] | sat1 0.655 satcum 0.608 sd 0.0016 [''] | lower nar 0.110 bro 0.162 | band nar: open bro: open
+
+== Sweden ratio 0.873 h 1204.7 kappa 3.3007 capacity 53,247 (0.802 x wants)  edge-expected=yes
+F=2 be=1.6503 | one-day 0.746 | cum mean 0.747 sd 0.0000 [''] | sat1 3.655 satcum 3.459 sd 0.0126 [''] | lower nar 0.783 bro 1.154 | band nar: CLOSED bro: CLOSED
+F=10 be=0.3301 | one-day 0.254 | cum mean 0.254 sd 0.0000 [''] | sat1 0.893 satcum 0.832 sd 0.0035 [''] | lower nar 0.157 bro 0.231 | band nar: open bro: open
+F=14 be=0.2358 | one-day 0.195 | cum mean 0.195 sd 0.0000 [''] | sat1 0.666 satcum 0.618 sd 0.0016 [''] | lower nar 0.112 bro 0.165 | band nar: open bro: open
+
+######## CAP = 1.00 ########
+
+== US (control) ratio 1.000 h 1380.0 kappa 3.7808 capacity 66,407 (1.000 x wants)  edge-expected=no
+F=2 be=1.8904 | one-day 4.000 (>=) | cum mean 4.000 sd 0.0000 ['censored'] | sat1 4.000 (>=) satcum 3.962 sd 0.0144 [''] | lower nar 0.897 bro 1.322 | band nar: open (no upper edge) bro: open (no upper edge)
+F=10 be=0.3781 | one-day 4.000 (>=) | cum mean 4.000 sd 0.0000 ['censored'] | sat1 1.023 satcum 0.952 sd 0.0041 [''] | lower nar 0.179 bro 0.264 | band nar: open (no upper edge) bro: open (no upper edge)
+F=14 be=0.2701 | one-day 4.000 (>=) | cum mean 4.000 sd 0.0000 ['censored'] | sat1 0.763 satcum 0.708 sd 0.0019 [''] | lower nar 0.128 bro 0.189 | band nar: open (no upper edge) bro: open (no upper edge)
+
+== Germany, Japan ratio 0.836 h 1153.7 kappa 3.1608 capacity 79,434 (1.196 x wants)  edge-expected=no
+F=2 be=1.5804 | one-day 4.000 (>=) | cum mean 4.000 sd 0.0000 ['censored'] | sat1 3.501 satcum 3.312 sd 0.0120 [''] | lower nar 0.750 bro 1.105 | band nar: open (no upper edge) bro: open (no upper edge)
+F=10 be=0.3161 | one-day 4.000 (>=) | cum mean 4.000 sd 0.0000 ['censored'] | sat1 0.855 satcum 0.796 sd 0.0034 [''] | lower nar 0.150 bro 0.221 | band nar: open (no upper edge) bro: open (no upper edge)
+F=14 be=0.2258 | one-day 4.000 (>=) | cum mean 4.000 sd 0.0000 ['censored'] | sat1 0.638 satcum 0.592 sd 0.0015 [''] | lower nar 0.107 bro 0.158 | band nar: open (no upper edge) bro: open (no upper edge)
+
+== France ratio 0.858 h 1184.0 kappa 3.2439 capacity 77,397 (1.166 x wants)  edge-expected=no
+F=2 be=1.6220 | one-day 4.000 (>=) | cum mean 4.000 sd 0.0000 ['censored'] | sat1 3.593 satcum 3.399 sd 0.0123 [''] | lower nar 0.770 bro 1.134 | band nar: open (no upper edge) bro: open (no upper edge)
+F=10 be=0.3244 | one-day 4.000 (>=) | cum mean 4.000 sd 0.0000 ['censored'] | sat1 0.878 satcum 0.817 sd 0.0034 [''] | lower nar 0.154 bro 0.227 | band nar: open (no upper edge) bro: open (no upper edge)
+F=14 be=0.2317 | one-day 4.000 (>=) | cum mean 4.000 sd 0.0000 ['censored'] | sat1 0.655 satcum 0.608 sd 0.0016 [''] | lower nar 0.110 bro 0.162 | band nar: open (no upper edge) bro: open (no upper edge)
+
+== Sweden ratio 0.873 h 1204.7 kappa 3.3007 capacity 76,067 (1.145 x wants)  edge-expected=no
+F=2 be=1.6503 | one-day 4.000 (>=) | cum mean 4.000 sd 0.0000 ['censored'] | sat1 3.655 satcum 3.459 sd 0.0126 [''] | lower nar 0.783 bro 1.154 | band nar: open (no upper edge) bro: open (no upper edge)
+F=10 be=0.3301 | one-day 4.000 (>=) | cum mean 4.000 sd 0.0000 ['censored'] | sat1 0.893 satcum 0.832 sd 0.0035 [''] | lower nar 0.157 bro 0.231 | band nar: open (no upper edge) bro: open (no upper edge)
+F=14 be=0.2358 | one-day 4.000 (>=) | cum mean 4.000 sd 0.0000 ['censored'] | sat1 0.666 satcum 0.618 sd 0.0016 [''] | lower nar 0.112 bro 0.165 | band nar: open (no upper edge) bro: open (no upper edge)

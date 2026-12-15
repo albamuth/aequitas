@@ -39,4 +39,6 @@ python ic_recompute_cost.py --full
 
 **Single-spelling run (2026-11-07):** `python single_spelling.py --test` then `python single_spelling.py --arms mem-fresh,mem-replay,disk-cold --chunks 49 --reps 3` (10⁸) or `--chunks 488 --reps 1` (10⁹). Memory 0.338 / disk 0.433 (nine checks), same at both lengths. Results: [`SINGLE_SPELLING_RESULTS.md`](SINGLE_SPELLING_RESULTS.md); declared first: [`SINGLE_SPELLING_DECLARED.md`](SINGLE_SPELLING_DECLARED.md).
 
+**k = 3 point, ten repeats (2026-12-15):** `python ksweep_interval.py --test` then `python ksweep_interval.py --events 1e8 --reps 10 --ks 1,3,5,10` (about 17 minutes). k = 3 ratio 0.3952, miss above the line +0.0193 (95% interval +0.0173 to +0.0213). Results: [`KSWEEP10_RESULTS.md`](KSWEEP10_RESULTS.md); declared first: [`KSWEEP10_DECLARED.md`](KSWEEP10_DECLARED.md).
+
 **Read [`RESULTS.md`](RESULTS.md) for the tables, the four things this does not show, and the defects the tests caught.**

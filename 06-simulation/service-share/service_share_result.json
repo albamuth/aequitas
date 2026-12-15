@@ -1,0 +1,516 @@
+{
+ "exio_ratio": {
+  "rows": {
+   "Healthcare services": {
+    "cats": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "dom_pc": 123.24960708290645,
+    "r_for": 0.3496785810291127,
+    "tot_pc": 166.34735480005287,
+    "hours_median_adult": 179.88007148213651,
+    "share": 0.13034787788560617,
+    "frac_mat": 0.19625296608723947,
+    "hours_mat_energy": 35.30199756835395,
+    "energy_final_MJ": 8812.245249342966,
+    "energy_gross_MJ": 8812.245249342966,
+    "material_kg": 1745.55225055828
+   },
+   "Education": {
+    "cats": [
+     67,
+     68,
+     69
+    ],
+    "dom_pc": 19.383671494711045,
+    "r_for": 0.5248463893965679,
+    "tot_pc": 29.557121491959315,
+    "hours_median_adult": 31.9616571791627,
+    "share": 0.023160621144320798,
+    "frac_mat": 0.23851343182857487,
+    "hours_mat_energy": 7.623284540730503,
+    "energy_final_MJ": 1825.9202832664225,
+    "energy_gross_MJ": 1825.9202832664225,
+    "material_kg": 236.68011915936276
+   },
+   "Childcare, social services, religious": {
+    "cats": [
+     72
+    ],
+    "dom_pc": 25.12136301360994,
+    "r_for": 0.3496785810291127,
+    "tot_pc": 33.9057655857263,
+    "hours_median_adult": 36.66407286456636,
+    "share": 0.02656816874243939,
+    "frac_mat": 0.19625296608723947,
+    "hours_mat_energy": 7.195433048509818,
+    "energy_final_MJ": 1796.156735208018,
+    "energy_gross_MJ": 1796.156735208018,
+    "material_kg": 355.7873552976221
+   },
+   "Personal care and clothing services": {
+    "cats": [
+     71
+    ],
+    "dom_pc": 12.103514150053206,
+    "r_for": 2.9969252038212217,
+    "tot_pc": 48.376840761154455,
+    "hours_median_adult": 52.3124012681543,
+    "share": 0.037907537150836446,
+    "frac_mat": 0.048706397876116414,
+    "hours_mat_energy": 2.54794863002178,
+    "energy_final_MJ": 934.9134405857252,
+    "energy_gross_MJ": 934.9134405857252,
+    "material_kg": 115.59923757636135
+   },
+   "Other professional services": {
+    "cats": [
+     70
+    ],
+    "dom_pc": 8.716287536241003,
+    "r_for": 2.9969252038212217,
+    "tot_pc": 34.838349337354444,
+    "hours_median_adult": 37.67252431910008,
+    "share": 0.027298930666014548,
+    "frac_mat": 0.048706397876116414,
+    "hours_mat_energy": 1.8348929584837599,
+    "energy_final_MJ": 673.2734203153493,
+    "energy_gross_MJ": 673.2734203153493,
+    "material_kg": 83.24823528060828
+   },
+   "Recreation, clubs, museums, other": {
+    "cats": [
+     51,
+     52,
+     54
+    ],
+    "dom_pc": 20.578735000981265,
+    "r_for": 0.46677764043926095,
+    "tot_pc": 30.18442836796413,
+    "hours_median_adult": 32.63999682473515,
+    "share": 0.023652171612126918,
+    "frac_mat": 0.19252025829273833,
+    "hours_mat_energy": 6.28386061937217,
+    "energy_final_MJ": 1808.2007258090052,
+    "energy_gross_MJ": 1808.2007258090052,
+    "material_kg": 376.4306685965821
+   },
+   "Household maintenance": {
+    "cats": [
+     73
+    ],
+    "dom_pc": 7.993287289698148,
+    "r_for": 2.9969252038212217,
+    "tot_pc": 31.94857142957835,
+    "hours_median_adult": 34.54765673558442,
+    "share": 0.02503453386636552,
+    "frac_mat": 0.048706397876116414,
+    "hours_mat_energy": 1.6826919146508679,
+    "energy_final_MJ": 617.4266108962239,
+    "energy_gross_MJ": 617.4266108962239,
+    "material_kg": 76.34294511184288
+   },
+   "Vehicle repair and services": {
+    "cats": [
+     46,
+     47
+    ],
+    "dom_pc": 12.418759276871642,
+    "r_for": 0.9012382739119599,
+    "tot_pc": 23.61102045168758,
+    "hours_median_adult": 25.53182797358434,
+    "share": 0.018501324618539376
+   },
+   "Transport": {
+    "cats": [
+     48,
+     49,
+     50
+    ],
+    "dom_pc": 6.2937292225432815,
+    "r_for": 0.9012382739119599,
+    "tot_pc": 11.965878883537451,
+    "hours_median_adult": 12.93932898124221,
+    "share": 0.00937632534872624
+   },
+   "Accommodation": {
+    "cats": [
+     57
+    ],
+    "dom_pc": 7.723497349880595,
+    "r_for": 0.9012382739119599,
+    "tot_pc": 14.68420877005058,
+    "hours_median_adult": 15.878800876576816,
+    "share": 0.011506377446794794
+   },
+   "Finance and insurance": {
+    "cats": [
+     58,
+     59,
+     60,
+     61,
+     62,
+     63
+    ],
+    "dom_pc": 27.96610054835821,
+    "r_for": 0.9012382739119599,
+    "tot_pc": 53.17022073460888,
+    "hours_median_adult": 57.49573305784471,
+    "share": 0.041663574679597616
+   },
+   "Telecom, post, internet": {
+    "cats": [
+     64,
+     65,
+     66
+    ],
+    "dom_pc": 5.410978127570149,
+    "r_for": 0.9012382739119599,
+    "tot_pc": 10.28755871543684,
+    "hours_median_adult": 11.124473841701672,
+    "share": 0.008061212928769327
+   }
+  },
+  "strict_hours": 338.49072711311993,
+  "strict_share": 0.24528313558921735,
+  "broad_extra_hours": 190.1578182912693,
+  "broad_share": 0.3830786560901371,
+  "strict_mat_energy_hours": 54.50355674609981,
+  "strict_energy_final_MJ": 14042.509128718482,
+  "strict_energy_gross_MJ": 14042.509128718482,
+  "strict_material_kg": 2536.8671978722346,
+  "groups": {
+   "P85": {
+    "r_for": 0.3496785810291127,
+    "frac_mat": 0.19625296608723947,
+    "mj_fin_per_h": 48.989558302560994,
+    "mj_gross_per_h": 48.989558302560994,
+    "kg_per_h": 9.703977968074284
+   },
+   "P80": {
+    "r_for": 0.5248463893965679,
+    "frac_mat": 0.23851343182857487,
+    "mj_fin_per_h": 57.1284609252622,
+    "mj_gross_per_h": 57.1284609252622,
+    "kg_per_h": 7.405126643860807
+   },
+   "P93": {
+    "r_for": 2.9969252038212217,
+    "frac_mat": 0.048706397876116414,
+    "mj_fin_per_h": 17.871736298116815,
+    "mj_gross_per_h": 17.871736298116815,
+    "kg_per_h": 2.2097864898955337
+   },
+   "P92": {
+    "r_for": 0.46677764043926095,
+    "frac_mat": 0.19252025829273833,
+    "mj_fin_per_h": 55.39831193974626,
+    "mj_gross_per_h": 55.39831193974626,
+    "kg_per_h": 11.532803468636262
+   }
+  },
+  "health218": {
+   "care": 179.88007148213651,
+   "goods": 32.62488990527557,
+   "insurance": 5.964802965150613,
+   "health": 218.46976435256272,
+   "share": 0.15831142344388602,
+   "r_care": 0.3496785810291127,
+   "r_goods": 0.9012382739119599,
+   "scenarios": [
+    [
+     "A: every treatment lands on the patient",
+     1380.0
+    ],
+    [
+     "B: care services covered, drugs and devices on the patient",
+     1194.155125552713
+    ],
+    [
+     "C: all healthcare covered",
+     1161.5302356474372
+    ]
+   ],
+   "peer": {
+    "ratios": {
+     "DE": 0.572476214317323,
+     "JP": 0.6762780094152332,
+     "SE": 0.5689210610286307,
+     "FR": 0.5114523261622059,
+     "ES": 0.3271826543450308
+    },
+    "median_ratio": 0.5689210610286307,
+    "anchor_median": 1296.492686678236,
+    "anchor_low": 1253.0087648040121,
+    "anchor_high": 1315.8040622281221
+   }
+  },
+  "whole_r": 0.9012382739119599,
+  "health_other": {
+   "Drugs and medical devices": 9.818496458750671,
+   "Health insurance": 5.51605960004776
+  },
+  "margin_h": 50.949720939931325
+ },
+ "pooled_ratio": {
+  "rows": {
+   "Healthcare services": {
+    "cats": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "dom_pc": 123.24960708290645,
+    "r_for": 0.3496785810291127,
+    "tot_pc": 166.34735480005287,
+    "hours_median_adult": 179.88007148213651,
+    "share": 0.13034787788560617,
+    "frac_mat": 0.19625296608723947,
+    "hours_mat_energy": 35.30199756835395,
+    "energy_final_MJ": 8812.245249342966,
+    "energy_gross_MJ": 8812.245249342966,
+    "material_kg": 1745.55225055828
+   },
+   "Education": {
+    "cats": [
+     67,
+     68,
+     69
+    ],
+    "dom_pc": 19.383671494711045,
+    "r_for": 0.5248463893965679,
+    "tot_pc": 29.557121491959315,
+    "hours_median_adult": 31.9616571791627,
+    "share": 0.023160621144320798,
+    "frac_mat": 0.23851343182857487,
+    "hours_mat_energy": 7.623284540730503,
+    "energy_final_MJ": 1825.9202832664225,
+    "energy_gross_MJ": 1825.9202832664225,
+    "material_kg": 236.68011915936276
+   },
+   "Childcare, social services, religious": {
+    "cats": [
+     72
+    ],
+    "dom_pc": 25.12136301360994,
+    "r_for": 0.3496785810291127,
+    "tot_pc": 33.9057655857263,
+    "hours_median_adult": 36.66407286456636,
+    "share": 0.02656816874243939,
+    "frac_mat": 0.19625296608723947,
+    "hours_mat_energy": 7.195433048509818,
+    "energy_final_MJ": 1796.156735208018,
+    "energy_gross_MJ": 1796.156735208018,
+    "material_kg": 355.7873552976221
+   },
+   "Personal care and clothing services": {
+    "cats": [
+     71
+    ],
+    "dom_pc": 12.103514150053206,
+    "r_for": 0.39584502411815964,
+    "tot_pc": 16.894630000695503,
+    "hours_median_adult": 18.269044649626068,
+    "share": 0.013238438151902947,
+    "frac_mat": 0.048706397876116414,
+    "hours_mat_energy": 0.889819357521223,
+    "energy_final_MJ": 326.499548396639,
+    "energy_gross_MJ": 326.499548396639,
+    "material_kg": 40.37068805004197
+   },
+   "Other professional services": {
+    "cats": [
+     70
+    ],
+    "dom_pc": 8.716287536241003,
+    "r_for": 0.39584502411815964,
+    "tot_pc": 12.166586586245138,
+    "hours_median_adult": 13.156364689164766,
+    "share": 0.009533597600844034,
+    "frac_mat": 0.048706397876116414,
+    "hours_mat_energy": 0.6407991331537477,
+    "energy_final_MJ": 235.1270803666083,
+    "energy_gross_MJ": 235.1270803666083,
+    "material_kg": 29.07275694625495
+   },
+   "Recreation, clubs, museums, other": {
+    "cats": [
+     51,
+     52,
+     54
+    ],
+    "dom_pc": 20.578735000981265,
+    "r_for": 0.46677764043926095,
+    "tot_pc": 30.18442836796413,
+    "hours_median_adult": 32.63999682473515,
+    "share": 0.023652171612126918,
+    "frac_mat": 0.19252025829273833,
+    "hours_mat_energy": 6.28386061937217,
+    "energy_final_MJ": 1808.2007258090052,
+    "energy_gross_MJ": 1808.2007258090052,
+    "material_kg": 376.4306685965821
+   },
+   "Household maintenance": {
+    "cats": [
+     73
+    ],
+    "dom_pc": 7.993287289698148,
+    "r_for": 0.39584502411815964,
+    "tot_pc": 11.15739028967209,
+    "hours_median_adult": 12.065068093644694,
+    "share": 0.008742802966409198,
+    "frac_mat": 0.048706397876116414,
+    "hours_mat_energy": 0.5876460069714958,
+    "energy_final_MJ": 215.62371538844093,
+    "energy_gross_MJ": 215.62371538844093,
+    "material_kg": 26.661224473005706
+   },
+   "Vehicle repair and services": {
+    "cats": [
+     46,
+     47
+    ],
+    "dom_pc": 12.418759276871642,
+    "r_for": 0.9012382739119599,
+    "tot_pc": 23.61102045168758,
+    "hours_median_adult": 25.53182797358434,
+    "share": 0.018501324618539376
+   },
+   "Transport": {
+    "cats": [
+     48,
+     49,
+     50
+    ],
+    "dom_pc": 6.2937292225432815,
+    "r_for": 0.9012382739119599,
+    "tot_pc": 11.965878883537451,
+    "hours_median_adult": 12.93932898124221,
+    "share": 0.00937632534872624
+   },
+   "Accommodation": {
+    "cats": [
+     57
+    ],
+    "dom_pc": 7.723497349880595,
+    "r_for": 0.9012382739119599,
+    "tot_pc": 14.68420877005058,
+    "hours_median_adult": 15.878800876576816,
+    "share": 0.011506377446794794
+   },
+   "Finance and insurance": {
+    "cats": [
+     58,
+     59,
+     60,
+     61,
+     62,
+     63
+    ],
+    "dom_pc": 27.96610054835821,
+    "r_for": 0.9012382739119599,
+    "tot_pc": 53.17022073460888,
+    "hours_median_adult": 57.49573305784471,
+    "share": 0.041663574679597616
+   },
+   "Telecom, post, internet": {
+    "cats": [
+     64,
+     65,
+     66
+    ],
+    "dom_pc": 5.410978127570149,
+    "r_for": 0.9012382739119599,
+    "tot_pc": 10.28755871543684,
+    "hours_median_adult": 11.124473841701672,
+    "share": 0.008061212928769327
+   }
+  },
+  "strict_hours": 279.9312108646564,
+  "strict_share": 0.20284870352511333,
+  "broad_extra_hours": 167.6752296493296,
+  "broad_share": 0.32435249312607684,
+  "strict_mat_energy_hours": 51.65133364826924,
+  "strict_energy_final_MJ": 12995.948896580654,
+  "strict_energy_gross_MJ": 12995.948896580654,
+  "strict_material_kg": 2407.463170011562,
+  "groups": {
+   "P85": {
+    "r_for": 0.3496785810291127,
+    "frac_mat": 0.19625296608723947,
+    "mj_fin_per_h": 48.989558302560994,
+    "mj_gross_per_h": 48.989558302560994,
+    "kg_per_h": 9.703977968074284
+   },
+   "P80": {
+    "r_for": 0.5248463893965679,
+    "frac_mat": 0.23851343182857487,
+    "mj_fin_per_h": 57.1284609252622,
+    "mj_gross_per_h": 57.1284609252622,
+    "kg_per_h": 7.405126643860807
+   },
+   "P93": {
+    "r_for": 2.9969252038212217,
+    "frac_mat": 0.048706397876116414,
+    "mj_fin_per_h": 17.871736298116815,
+    "mj_gross_per_h": 17.871736298116815,
+    "kg_per_h": 2.2097864898955337
+   },
+   "P92": {
+    "r_for": 0.46677764043926095,
+    "frac_mat": 0.19252025829273833,
+    "mj_fin_per_h": 55.39831193974626,
+    "mj_gross_per_h": 55.39831193974626,
+    "kg_per_h": 11.532803468636262
+   }
+  },
+  "health218": {
+   "care": 179.88007148213651,
+   "goods": 32.62488990527557,
+   "insurance": 5.964802965150613,
+   "health": 218.46976435256272,
+   "share": 0.15831142344388602,
+   "r_care": 0.3496785810291127,
+   "r_goods": 0.9012382739119599,
+   "scenarios": [
+    [
+     "A: every treatment lands on the patient",
+     1380.0
+    ],
+    [
+     "B: care services covered, drugs and devices on the patient",
+     1194.155125552713
+    ],
+    [
+     "C: all healthcare covered",
+     1161.5302356474372
+    ]
+   ],
+   "peer": {
+    "ratios": {
+     "DE": 0.572476214317323,
+     "JP": 0.6762780094152332,
+     "SE": 0.5689210610286307,
+     "FR": 0.5114523261622059,
+     "ES": 0.3271826543450308
+    },
+    "median_ratio": 0.5689210610286307,
+    "anchor_median": 1296.492686678236,
+    "anchor_low": 1253.0087648040121,
+    "anchor_high": 1315.8040622281221
+   }
+  },
+  "whole_r": 0.9012382739119599,
+  "health_other": {
+   "Drugs and medical devices": 9.818496458750671,
+   "Health insurance": 5.51605960004776
+  },
+  "margin_h": 50.949720939931325
+ }
+}

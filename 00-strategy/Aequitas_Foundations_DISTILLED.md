@@ -10,7 +10,7 @@
 > **Regenerate with:** `python bin/distill.py`
 
 > **Source:** [`Aequitas_Foundations.md`](Aequitas_Foundations.md) · **version 1.3**
-> **Size:** 131,419 bytes, from 271,799 — **48% of the source**
+> **Size:** 131,432 bytes, from 271,812 — **48% of the source**
 
 **What was kept:** section 1 (the axioms) word for word, every heading, every rule, every table, and
 the stated result of every worked example. **What was dropped:** the explanation prose between them.
@@ -29,7 +29,7 @@ the stated result of every worked example. **What was dropped:** the explanation
 - [1. Axioms](#1-axioms)
   - [A1 (materialism of cost)](#a1-materialism-of-cost)
   - [A2 (time as measure)](#a2-time-as-measure)
-  - [A3 (non-fungibility)](#a3-nonfungibility)
+  - [A3 (non-fungibility)](#a3-non-fungibility)
   - [A4 (no externalities)](#a4-no-externalities)
   - [A5 (cost, not price)](#a5-cost-not-price)
   - [A6 (derived, not stored)](#a6-derived-not-stored)
@@ -46,16 +46,16 @@ the stated result of every worked example. **What was dropped:** the explanation
   - [2.8 Measurement and convention](#28-measurement-and-convention)
   - [2.9 What this document answers, and what it does not](#29-what-this-document-answers-and-what-it-does-not)
 - [3. The ledger rules](#3-the-ledger-rules)
-  - [3.1 Structure — an event log, not a balance](#31-structure-an-event-log-not-a-balance)
-  - [3.2 The two kinds of debit — and the two components of property debit](#32-the-two-kinds-of-debit-and-the-two-components-of-property-debit)
+  - [3.1 Structure — an event log, not a balance](#31-structure--an-event-log-not-a-balance)
+  - [3.2 The two kinds of debit — and the two components of property debit](#32-the-two-kinds-of-debit--and-the-two-components-of-property-debit)
   - [3.3 Debit is a vector, collapsed on demand](#33-debit-is-a-vector-collapsed-on-demand)
   - [3.4 Pollution from making stays with the maker; pollution from using belongs to the user](#34-pollution-from-making-stays-with-the-maker-pollution-from-using-belongs-to-the-user)
   - [3.5 An organisation's debit is its members' debit](#35-an-organisations-debit-is-its-members-debit)
-  - [3.6 Retroactive re-weighting](#36-retroactive-reweighting)
+  - [3.6 Retroactive re-weighting](#36-retroactive-re-weighting)
   - [3.7 Cost constants, and who checks them](#37-cost-constants-and-who-checks-them)
   - [3.8 Joint production](#38-joint-production)
-  - [3.9 The books never balance — and must not](#39-the-books-never-balance-and-must-not)
-  - [3.10 End-of-life, recycling, and product-as-pollution](#310-endoflife-recycling-and-productaspollution)
+  - [3.9 The books never balance — and must not](#39-the-books-never-balance--and-must-not)
+  - [3.10 End-of-life, recycling, and product-as-pollution](#310-end-of-life-recycling-and-product-as-pollution)
   - [3.11 Land is not owned; a building has a remediation debt](#311-land-is-not-owned-a-building-has-a-remediation-debt)
 - [4. What a trust network does](#4-what-a-trust-network-does)
   - [4.0 What a trust network is, and what this section covers](#40-what-a-trust-network-is-and-what-this-section-covers)
@@ -72,16 +72,16 @@ the stated result of every worked example. **What was dropped:** the explanation
   - [5.2 The baseline credit follows from the axioms. It is not an allowance](#52-the-baseline-credit-follows-from-the-axioms-it-is-not-an-allowance)
   - [5.3 The value of the baseline credit is an economic setting, with a bound at each end](#53-the-value-of-the-baseline-credit-is-an-economic-setting-with-a-bound-at-each-end)
   - [5.4 Essentials are always affordable, by arithmetic first](#54-essentials-are-always-affordable-by-arithmetic-first)
-  - [5.5 The disparity ceiling — what it bounds, and what it does not](#55-the-disparity-ceiling-what-it-bounds-and-what-it-does-not)
+  - [5.5 The disparity ceiling — what it bounds, and what it does not](#55-the-disparity-ceiling--what-it-bounds-and-what-it-does-not)
   - [5.6 Why hoarding does not beat the bound](#56-why-hoarding-does-not-beat-the-bound)
   - [5.7 What the simulations found](#57-what-the-simulations-found)
-  - [5.8 The real-distribution comparison](#58-the-realdistribution-comparison)
+  - [5.8 The real-distribution comparison](#58-the-real-distribution-comparison)
 - [6. Consequences](#6-consequences)
   - [6.1 Capitalism cannot function](#61-capitalism-cannot-function)
-  - [6.2 Exploitation and pollution self-penalize](#62-exploitation-and-pollution-selfpenalize)
+  - [6.2 Exploitation and pollution self-penalize](#62-exploitation-and-pollution-self-penalize)
   - [6.3 Regulators invert into services](#63-regulators-invert-into-services)
   - [6.4 Taxation is unnecessary](#64-taxation-is-unnecessary)
-  - [6.5 Why the alternative-economy graveyard does not apply](#65-why-the-alternativeeconomy-graveyard-does-not-apply)
+  - [6.5 Why the alternative-economy graveyard does not apply](#65-why-the-alternative-economy-graveyard-does-not-apply)
   - [6.6 There are no patents, and attribution is by recognition](#66-there-are-no-patents-and-attribution-is-by-recognition)
 - [7. Where the rest of the project lives](#7-where-the-rest-of-the-project-lives)
 

@@ -48,6 +48,8 @@ Q1B_UPPER_H = 1202.0          # deployable h/head/yr, Q1B_DEPLOYABLE_LABOUR.md u
 METHODS = {                   # name -> (yearly median demand h, R_phys real units)
     "US": (ANCHOR_H, 0.85),   # R_phys = 0.85 x baseline wants
     "DE": (883.0, 0.85 * ANCHOR_H / 883.0),   # = 1.3279 x wants = 88,196 at N=60,000 wants 66,407
+    # every-payer German anchor, anchor-peers/RESULTS.md (0.836 x 1,380 = 1,153); added 2026-12-10
+    "DE1153": (1153.0, 0.85 * ANCHOR_H / 1153.0),
 }
 BUCKETS = ["Food", "Housing", "Apparel", "Transport", "Health", "Recreation", "Education", "Other"]
 # Domestic embodied hours per capita by bucket, track1_by_category.py run 2026-12-05 (612 h total)

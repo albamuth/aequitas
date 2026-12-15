@@ -1,0 +1,70 @@
+{
+ "parts": {
+  "ALL": {
+   "hours_dom": 671.2352437735632,
+   "hours_for": 604.9428924873597,
+   "energy_final_MJ": 131658.44842964667,
+   "energy_gross_MJ": 131658.44842964667,
+   "material_kg": 18954.14524125005,
+   "hours_materials_energy": 465.45208823298776,
+   "hours_construction": 12.461011894713623,
+   "hours_services": 798.2650361332213
+  },
+  "P85": {
+   "hours_dom": 186.3274150249964,
+   "hours_for": 65.15470609276332,
+   "energy_final_MJ": 12319.998034550195,
+   "energy_gross_MJ": 12319.998034550195,
+   "material_kg": 2440.376962691329,
+   "hours_materials_energy": 49.35411218727075,
+   "hours_construction": 1.6348337286132542,
+   "hours_services": 200.4931752018757
+  },
+  "P80": {
+   "hours_dom": 56.922284407294136,
+   "hours_for": 29.875455447372886,
+   "energy_final_MJ": 4958.621289688418,
+   "energy_gross_MJ": 4958.621289688418,
+   "material_kg": 642.7482560246938,
+   "hours_materials_energy": 20.702426807700498,
+   "hours_construction": 0.6907343822439312,
+   "hours_services": 65.40457866472259
+  },
+  "P93": {
+   "hours_dom": 7.485972794703734,
+   "hours_for": 22.43490054356761,
+   "energy_final_MJ": 534.7379581109396,
+   "energy_gross_MJ": 534.7379581109396,
+   "material_kg": 66.1187416687875,
+   "hours_materials_energy": 1.4573379616147277,
+   "hours_construction": 0.060529615925651134,
+   "hours_services": 28.403005760730967
+  },
+  "P92": {
+   "hours_dom": 17.749544055650478,
+   "hours_for": 8.28509029316924,
+   "energy_final_MJ": 1442.2747948931474,
+   "energy_gross_MJ": 1442.2747948931474,
+   "material_kg": 300.2523213227448,
+   "hours_materials_energy": 5.01219452939177,
+   "hours_construction": 0.5106313105323698,
+   "hours_services": 20.511808508895577
+  }
+ },
+ "groups": {
+  "P85": [
+   "Health and social work services (85)"
+  ],
+  "P80": [
+   "Education services (80)"
+  ],
+  "P93": [
+   "Other services (93)",
+   "Private households with employed persons (95)"
+  ],
+  "P92": [
+   "Membership organisation services n.e.c. (91)",
+   "Recreational, cultural and sporting services (92)"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+N=60,000 seed=7 R_max=56,446 wants_total=66,407 M=100 age seeds (11, 12, 13, 14, 15)
+care off receiver 186 h (180 care services + 6 insurance admin); drugs and devices 33 h stay on; anchor basis 1194 h
+basket figures used on both sides: schooling 87, land transport 59, post and telecoms 13
+S = 0 one-day edge at F = 2 on the full population: 1.0172
+
+-- list a: care+schooling  S 273  s 0.1978  F=2  gated wants 53,270  (1-s) x S=0 edge = 0.8159
+   cap (services use gated capacity)      limit    43,309 | one-day      0.712 | cum 0.7124 (sd 0.00000) 0.7124..0.7124  | ratio 1.000
+   COUNTERFACTUAL nocap_scaled            limit    45,279 | one-day      0.816 | cum 0.8160 (sd 0.00000) 0.8160..0.8160  | ratio 1.000
+   COUNTERFACTUAL nocap                   limit    56,446 | one-day 4.000 (>=) | cum 4.0000 (sd 0.00000) 4.0000..4.0000 censored | ratio 1.000
+-- list b: all four  S 345  s 0.2500  F=2  gated wants 49,805  (1-s) x S=0 edge = 0.7629
+   cap (services use gated capacity)      limit    39,844 | one-day      0.637 | cum 0.6379 (sd 0.00012) 0.6378..0.6380  | ratio 1.001
+   COUNTERFACTUAL nocap_scaled            limit    42,334 | one-day      0.763 | cum 0.7628 (sd 0.00000) 0.7628..0.7628  | ratio 1.000
+   COUNTERFACTUAL nocap                   limit    56,446 | one-day 4.000 (>=) | cum 4.0000 (sd 0.00000) 4.0000..4.0000 censored | ratio 1.000
+-- list a: care+schooling  S 273  s 0.1978  F=10  gated wants 53,270  (1-s) x S=0 edge = 0.8159
+   cap (services use gated capacity)      limit    43,309 | one-day      0.240 | cum 0.2403 (sd 0.00000) 0.2403..0.2403  | ratio 1.000
+   COUNTERFACTUAL nocap_scaled            limit    45,279 | one-day      0.265 | cum 0.2649 (sd 0.00000) 0.2649..0.2649  | ratio 1.000
+   COUNTERFACTUAL nocap                   limit    56,446 | one-day 4.000 (>=) | cum 4.0000 (sd 0.00000) 4.0000..4.0000 censored | ratio 1.000
+-- list b: all four  S 345  s 0.2500  F=10  gated wants 49,805  (1-s) x S=0 edge = 0.7629
+   cap (services use gated capacity)      limit    39,844 | one-day      0.218 | cum 0.2176 (sd 0.00000) 0.2176..0.2176  | ratio 1.000
+   COUNTERFACTUAL nocap_scaled            limit    42,334 | one-day      0.248 | cum 0.2476 (sd 0.00000) 0.2476..0.2476  | ratio 1.000
+   COUNTERFACTUAL nocap                   limit    56,446 | one-day 4.000 (>=) | cum 4.0000 (sd 0.00000) 4.0000..4.0000 censored | ratio 1.000
+
+lower edges at F = 2: list a 595/730 = 0.8151; list b 523/730 = 0.7164
+lower edges at F = 10: list a 595/3650 = 0.1630; list b 523/3650 = 0.1433

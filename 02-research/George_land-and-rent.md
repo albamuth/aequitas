@@ -12,7 +12,7 @@
 
 George is the most famous argument that **land is different from everything else you can own** — that the gains of a growing society flow to whoever holds the land, as rent, and that this is the engine of poverty amid plenty. Aequitas reaches a stronger version of the same intuition: **land can't be owned at all.** George is the citable ancestor for Aequitas's treatment of land.
 
-Bears on: [Foundations §3.7 (land is not owned; a building carries a remediation debt)](../00-strategy/Aequitas_Foundations.md#37-land-is-not-owned-a-building-carries-a-remediation-debt).
+Bears on: [Foundations §3.7 (land is not owned; a building carries a remediation debt)](../00-strategy/Aequitas_Foundations.md#311-land-is-not-owned-a-building-has-a-remediation-debt).
 
 ## Key findings
 
@@ -23,7 +23,7 @@ Bears on: [Foundations §3.7 (land is not owned; a building carries a remediatio
 
 ## What we can use
 
-- **George is the pedigree for "you don't own the land."** Aequitas takes his intuition to its conclusion: land isn't taxed, it's *un-ownable*. A building doesn't sit on property you hold a deed to; it occupies a patch of Earth, and occupying it is a debt — the cost of one day restoring that patch to its natural state. See [Foundations §3.7](../00-strategy/Aequitas_Foundations.md#37-land-is-not-owned-a-building-carries-a-remediation-debt).
+- **George is the pedigree for "you don't own the land."** Aequitas takes his intuition to its conclusion: land isn't taxed, it's *un-ownable*. A building doesn't sit on property you hold a deed to; it occupies a patch of Earth, and occupying it is a debt — the cost of one day restoring that patch to its natural state. See [Foundations §3.7](../00-strategy/Aequitas_Foundations.md#311-land-is-not-owned-a-building-has-a-remediation-debt).
 - **No rent, by construction.** Where George needed a *tax* to claw back land rent, Aequitas removes the rent at the root: there is no profit in exchange and holding property is a burden, not an income (see [Foundations §7.1](../00-strategy/Aequitas_Foundations.md)). You cannot earn by holding land, so there is nothing to tax back.
 - **"Community-created value returns to the community"** maps onto Aequitas's rule that cleaning up and restoring the commons lightens *everyone's* record — value tied to shared land isn't privately pocketed.
 

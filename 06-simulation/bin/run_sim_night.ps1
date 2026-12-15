@@ -212,7 +212,7 @@ if (Test-Path $report) {
 # Author ruling 2026-10-15 (nightcheck 5.4 A, from @coywolf c101111/c106315):
 # a Delivered date set by the party it flatters is not a date. The launcher,
 # not the agent and not the author, hashes tonight's report and every
-# RESULTS*.md written in the last 24 h into log\HASHES.txt. The commit below
+# *RESULTS*.md written in the last 24 h into log\HASHES.txt. The commit below
 # carries the line, and the outreach agent posts it on the board, whose own
 # timestamp then fixes the date. memory.py hashes reads this file.
 $HashFile = Join-Path $LogDir "HASHES.txt"
@@ -221,8 +221,10 @@ $toStamp = @()
 if (Test-Path $report) { $toStamp += Get-Item $report }
 # RESULTS*.md, not RESULTS.md: a result file with a suffix (RESULTS_sigma.md)
 # was never stamped until 2026-12-08, and 14 such files have no stamp
-# (author ruling 2026-12-08, PLAN-2026-12-06 decision 1 A).
-$toStamp += Get-ChildItem -Path $Root -Recurse -Filter "RESULTS*.md" -File |
+# (author ruling 2026-12-08, PLAN-2026-12-06 decision 1 A). The filter of that
+# day, RESULTS*.md, still missed a name with a prefix (KSWEEP10_RESULTS.md),
+# found 2026-12-15. A name that holds RESULTS anywhere is a result file.
+$toStamp += Get-ChildItem -Path $Root -Recurse -Filter "*RESULTS*.md" -File |
             Where-Object { $_.LastWriteTime -gt $since -and $_.FullName -notmatch "\\(log|archive|99-superseded)\\" }
             # The pattern above is a backslash, then one of three folder names, then a
             # backslash. On 2026-10-16 it read `"\(log|...)\\"`: a single `\(` is an

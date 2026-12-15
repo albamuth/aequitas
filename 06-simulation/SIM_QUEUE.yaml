@@ -473,7 +473,7 @@ sim_requests:
     request_hash: 8d20aa6830115c6e1aeca26de7a5e34a328436c5f126e04f8a898a6d734f2063
   sr-20261021-re-run-the-k-3-point-of-reweight-ratio-py-s-:
     date: '2026-10-21'
-    status: requested
+    status: answered
     question: Re-run the k = 3 point of reweight_ratio.py's k sweep with TEN repeats
       on the same stack, and publish the ratio as an interval (median and spread),
       not as the widest repeat range. Report whether the k = 3 point's 0.018 miss
@@ -723,7 +723,7 @@ sim_requests:
     request_hash: 5f8e9a9e8d7750d47617b84070ee043e45eff57737f3d1a7e3ea43e4012c6701
   sr-20261103-of-the-1-380-h-yr-median-adult-anchor-us-met:
     date: '2026-11-03'
-    status: requested
+    status: answered
     question: Of the 1,380 h/yr median-adult anchor (US method), what share is labour
       in services delivered to the person with no physical good handed over (healthcare,
       education, childcare, personal services, other)? Report hours and share by
@@ -1147,7 +1147,7 @@ sim_requests:
     request_hash: 52256915c739189927a6266043acb8ee1687856480b7c281b9f3cbe3f430d932
   sr-20261124-at-rho-1-0-sweep-f-2-3-78-6-10-14-at-the-us-:
     date: '2026-11-24'
-    status: requested
+    status: answered
     question: 'At rho = 1.0, sweep F = 2, 3.78, 6, 10, 14 at the US and German methods,
       on the stable_band_kappa.py population with demand tied to 1,380 h/yr. Change
       two things. (1) Wants follow allowance: a person whose allowance reaches the
@@ -1174,7 +1174,7 @@ sim_requests:
     request_hash: b024fb13986a39e38352e092d7becf949eab32b28569ba1bcd4392d7db1829d5
   sr-20261126-sweep-the-capacity-share-cap-illustrative-0-:
     date: '2026-11-26'
-    status: requested
+    status: answered
     question: 'Sweep the capacity share CAP (illustrative 0.85 in disparity-ceiling/rho_sweep.py,
       held fixed in stable_band_kappa.py and stable_band_payers.py) at 0.75, 0.80,
       0.85, 0.90 and 0.95 of wants, on the stable_band_payers.py setup (60,000 people,
@@ -1195,7 +1195,7 @@ sim_requests:
     request_hash: 3fc11ff46ade33596bb746f598bcf5e9f319bd528d9a81eed975c0884aa4041c
   sr-20261127-addendum-to-sr-20261126-sweep-the-capacity-s:
     date: '2026-11-27'
-    status: requested
+    status: answered
     question: 'Addendum to sr-20261126-sweep-the-capacity-share-cap-illustrative-0-
       (same setup: stable_band_payers.py, 60,000 people, seed 7, ratios 1.000/0.836/0.858/0.873,
       peer capacity = CAP x 66,407 / ratio). Add CAP = 0.70 and CAP = 1.00. At F
@@ -1235,7 +1235,7 @@ sim_requests:
     request_hash: 6c3dc6eb9d985a647588a47c54e4cf9eba28c11382734f2a281af2d33384442f
   sr-20261129-addendum-to-sr-20261128-us-method-stable-ban:
     date: '2026-11-29'
-    status: requested
+    status: answered
     question: 'Addendum to sr-20261128-us-method-stable-band-with-services-off-the-
       (same population, gate and settings). Run two essential lists separately:
       (a) care and schooling only, and (b) all four services. Run each with care
@@ -1255,7 +1255,7 @@ sim_requests:
     request_hash: 2718cc908b2cbfd3c42af4470b5fd8f73a3f63b3da79008f91497ddb81428834
   sr-20261130-second-addendum-to-sr-20261129-addendum-to-s:
     date: '2026-11-30'
-    status: requested
+    status: answered
     question: 'Second addendum to sr-20261129-addendum-to-sr-20261128-us-method-stable-ban
       (same population, gate, settings, F = 2, both lists). Add a care arm at the
       anchor-basis figure sealed before any arm is read: HEALTH_SHARE.md case B,
@@ -1278,7 +1278,7 @@ sim_requests:
     request_hash: 96500b34b591b480f5105aad9e0f464f986a744050fb69a4328df33d5bda1608
   sr-20261208-re-run-the-german-arm-of-wants-follow-allowa:
     date: '2026-12-08'
-    status: requested
+    status: answered
     question: 'Re-run the German arm of wants-follow-allowance at the every-payer
       anchor of 1,153 h/yr (0.836 of the US 1,380 h; anchor-peers/RESULTS.md), not
       883 h. Same population, rho = 1.0, F = 2, 3.78, 6, 10, 14, the same m and
@@ -1291,3 +1291,20 @@ sim_requests:
       2026-11-19. Its German rows, including the headline 0.872, are not usable.
       The US rows are not affected.
     request_hash: 3f73a6378e92c689b607e6d53aff8b9b9f0381b263c23d3b03c0586a616cf807
+  sr-20261210-hours-of-other-people-s-work-per-resident-pe:
+    date: '2026-12-10'
+    status: requested
+    question: Hours of other people's work per resident per year in municipal and
+      general-government services that reach residents with no hand-off and are
+      non-excludable (street cleaning, parks and verges, public lighting upkeep,
+      local administration, policing, refuse collection), at the US method (1,380
+      h anchor) and the German every-payer method (1,153 h anchor). Report each
+      service line, the total, and the total as a share of the anchor. If the input-output
+      tables on disk do not separate these lines, report Blocked and name the table
+      needed.
+    why: 'Post of 2026-12-10 (own item): under Foundations 6.4 and 4.6 a resident
+      who withholds consent to a non-excludable city service off the essential list
+      takes on 0 h and loses no service, and where the consumption gate binds (rho
+      = 0.330 at F = 10) that is the dominant move. Its size per resident depends
+      on how many hours a city''s non-essential bundle holds, and I have no figure.'
+    request_hash: 8991cf80fcf132aa393732760b267157672852961198d3eeb316fdec670f62d7

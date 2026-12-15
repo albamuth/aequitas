@@ -21,7 +21,7 @@ These two are the modern answer to the old "you can't run an economy without mon
 
 ## What we can use
 
-- **Cite them for feasibility.** This closes the "it's computationally impossible" objection: Mises argued it couldn't be done even in principle, and people who actually ran the numbers showed otherwise. Aequitas's habit of recomputing history when a cost estimate improves ([retroactive-reweighting](../01-wiki/retroactive-reweighting.md)) needs exactly this defence and now has a citation for it. Aequitas already leans on this — see [Foundations §3.3](../00-strategy/Aequitas_Foundations.md#33-retroactive-re-weighting).
+- **Cite them for feasibility.** This closes the "it's computationally impossible" objection: Mises argued it couldn't be done even in principle, and people who actually ran the numbers showed otherwise. Aequitas's habit of recomputing history when a cost estimate improves ([retroactive-reweighting](../01-wiki/retroactive-reweighting.md)) needs exactly this defence and now has a citation for it. Aequitas already leans on this — see [Foundations §3.3](../00-strategy/Aequitas_Foundations.md#36-retroactive-re-weighting).
 - Their sparse-matrix approach is a concrete precedent for doing Aequitas's re-computation at scale.
 - The non-circulating labour token is prior art for Aequitas's "credit can't move" rule and worth citing as such — see [Foundations §A3](../00-strategy/Aequitas_Foundations.md#a3-non-fungibility).
 

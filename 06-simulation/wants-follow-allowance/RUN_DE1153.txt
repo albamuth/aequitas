@@ -1,0 +1,118 @@
+seed 7 N 60000 rho 1.0
+DE 883h : R_phys 88,216  baseline wants 66,407  hours/unit by fifth [832.6 873.8 883.  907.7 907.2]
+DE 1153h: R_phys 67,559  baseline wants 66,407  hours/unit by fifth [1087.2 1141.  1153.  1185.3 1184.5]
+hours per unit at top fifth: 883h 907.2  1153h 1184.5  (request: 907 x 1153/883 = 1184.3)
+Q1B cap in units at top-fifth mix: 883h 79,501  1153h 60,884
+
+CONTROLS (wants fixed, m=0, k=0, F=10)
+  883h: wants 66,407 out 66,407 ratio 1.000 binds none
+  1153h: wants 66,407 out 66,407 ratio 1.000 binds none
+
+WANTS ONLY (m=0, k=0), follow on
+  F=2     883h wants   84,655 out   84,577 ratio 0.999 none     | 1153h wants   81,355 out   67,559 ratio 0.830 physical
+  F=3.78  883h wants   91,160 out   88,216 ratio 0.968 physical | 1153h wants   88,746 out   67,559 ratio 0.761 physical
+  F=6     883h wants   91,160 out   88,216 ratio 0.968 physical | 1153h wants   91,160 out   67,559 ratio 0.741 physical
+  F=10    883h wants   91,160 out   88,216 ratio 0.968 physical | 1153h wants   91,160 out   67,559 ratio 0.741 physical
+  F=14    883h wants   91,160 out   88,216 ratio 0.968 physical | 1153h wants   91,160 out   67,559 ratio 0.741 physical
+
+DECLARED CELL ROW (m=0.35, k=0.83) by F
+  F=2     883h out   79,702 ratio 0.941 labour   work 1,132+70 | 1153h wants   81,355 out   61,882 ratio 0.761 labour   work 1,215+0 capped True ess_fill 0.771
+  F=3.78  883h out   79,501 ratio 0.872 labour   work 956+246 | 1153h wants   88,746 out   60,879 ratio 0.686 labour   work 1,073+129 capped True ess_fill 0.695
+  F=6     883h out   79,501 ratio 0.872 labour   work 731+471 | 1153h wants   91,160 out   60,884 ratio 0.668 labour   work 836+366 capped True ess_fill 0.674
+  F=10    883h out   79,501 ratio 0.872 labour   work 434+768 | 1153h wants   91,160 out   60,884 ratio 0.668 labour   work 514+688 capped True ess_fill 0.671
+  F=14    883h out   77,973 ratio 0.855 labour   work 206+973 | 1153h wants   91,160 out   60,884 ratio 0.668 labour   work 263+939 capped True ess_fill 0.669
+
+SENSITIVITIES at F=10, m=0.35, k=0.83 (1153h)
+  declared                 wants 91,160 out 60,884 ratio 0.668 binds labour
+  no Q1B cap               wants 91,160 out 67,559 ratio 0.741 binds physical
+  allowance recomputed     wants 91,160 out 60,884 ratio 0.668 binds labour
+  wants fixed              wants 66,407 out 58,933 ratio 0.887 binds labour
+
+m x k at F=10 (1153h ratio; 883h in brackets)
+  m=0    k=0    0.741 (0.968)  k=0.5  0.741 (0.968)  k=0.83 0.741 (0.968)  k=1    0.741 (0.968)
+  m=0.2  k=0    0.493 (0.606)  k=0.5  0.668 (0.803)  k=0.83 0.668 (0.872)  k=1    0.668 (0.872)
+  m=0.35 k=0    0.285 (0.315)  k=0.5  0.643 (0.658)  k=0.83 0.668 (0.872)  k=1    0.668 (0.872)
+  m=0.5  k=0    0.106 (0.085)  k=0.5  0.553 (0.542)  k=0.83 0.668 (0.844)  k=1    0.668 (0.872)
+
+FULL GRID (100 cells x 2)
+F      m     k    | 883h: wants   out    ratio binds    | 1153h: wants   out    ratio binds    capped | d_ratio
+2      0     0    |    84,655   84,577 0.999 none     |    81,355   67,559 0.830 physical False  | -0.169
+2      0     0.5  |    84,655   84,577 0.999 none     |    81,355   67,559 0.830 physical True   | -0.169
+2      0     0.83 |    84,655   84,577 0.999 none     |    81,355   67,559 0.830 physical True   | -0.169
+2      0     1    |    84,655   84,577 0.999 none     |    81,355   67,559 0.830 physical True   | -0.169
+2      0.2   0    |    84,655   82,648 0.976 labour   |    81,355   67,559 0.830 physical False  | -0.146
+2      0.2   0.5  |    84,655   82,648 0.976 labour   |    81,355   67,559 0.830 physical True   | -0.146
+2      0.2   0.83 |    84,655   82,648 0.976 labour   |    81,355   67,559 0.830 physical True   | -0.146
+2      0.2   1    |    84,655   82,648 0.976 labour   |    81,355   67,559 0.830 physical True   | -0.146
+2      0.35  0    |    84,655   75,079 0.887 labour   |    81,355   61,882 0.761 labour   False  | -0.126
+2      0.35  0.5  |    84,655   79,702 0.941 labour   |    81,355   61,882 0.761 labour   True   | -0.181
+2      0.35  0.83 |    84,655   79,702 0.941 labour   |    81,355   61,882 0.761 labour   True   | -0.181
+2      0.35  1    |    84,655   79,702 0.941 labour   |    81,355   61,882 0.761 labour   True   | -0.181
+2      0.5   0    |    84,655   64,760 0.765 labour   |    81,355   55,773 0.686 labour   False  | -0.079
+2      0.5   0.5  |    84,655   74,707 0.882 labour   |    81,355   61,235 0.753 labour   True   | -0.130
+2      0.5   0.83 |    84,655   79,702 0.941 labour   |    81,355   61,235 0.753 labour   True   | -0.189
+2      0.5   1    |    84,655   79,702 0.941 labour   |    81,355   61,235 0.753 labour   True   | -0.189
+3.78   0     0    |    91,160   88,216 0.968 physical |    88,746   67,559 0.761 physical False  | -0.206
+3.78   0     0.5  |    91,160   88,216 0.968 physical |    88,746   67,559 0.761 physical True   | -0.206
+3.78   0     0.83 |    91,160   88,216 0.968 physical |    88,746   67,559 0.761 physical True   | -0.206
+3.78   0     1    |    91,160   88,216 0.968 physical |    88,746   67,559 0.761 physical True   | -0.206
+3.78   0.2   0    |    91,160   78,522 0.861 labour   |    88,746   63,500 0.716 labour   False  | -0.146
+3.78   0.2   0.5  |    91,160   79,501 0.872 labour   |    88,746   63,500 0.716 labour   True   | -0.157
+3.78   0.2   0.83 |    91,160   79,501 0.872 labour   |    88,746   63,500 0.716 labour   True   | -0.157
+3.78   0.2   1    |    91,160   79,501 0.872 labour   |    88,746   63,500 0.716 labour   True   | -0.157
+3.78   0.35  0    |    91,160   63,260 0.694 labour   |    88,746   54,324 0.612 labour   False  | -0.082
+3.78   0.35  0.5  |    91,160   77,210 0.847 labour   |    88,746   60,879 0.686 labour   True   | -0.161
+3.78   0.35  0.83 |    91,160   79,501 0.872 labour   |    88,746   60,879 0.686 labour   True   | -0.186
+3.78   0.35  1    |    91,160   79,501 0.872 labour   |    88,746   60,879 0.686 labour   True   | -0.186
+3.78   0.5   0    |    91,160   48,053 0.527 labour   |    88,746   45,159 0.509 labour   False  | -0.018
+3.78   0.5   0.5  |    91,160   69,606 0.764 labour   |    88,746   60,879 0.686 labour   True   | -0.078
+3.78   0.5   0.83 |    91,160   79,501 0.872 labour   |    88,746   60,879 0.686 labour   True   | -0.186
+3.78   0.5   1    |    91,160   79,501 0.872 labour   |    88,746   60,879 0.686 labour   True   | -0.186
+6      0     0    |    91,160   88,216 0.968 physical |    91,160   67,559 0.741 physical False  | -0.227
+6      0     0.5  |    91,160   88,216 0.968 physical |    91,160   67,559 0.741 physical True   | -0.227
+6      0     0.83 |    91,160   88,216 0.968 physical |    91,160   67,559 0.741 physical True   | -0.227
+6      0     1    |    91,160   88,216 0.968 physical |    91,160   67,559 0.741 physical True   | -0.227
+6      0.2   0    |    91,160   68,970 0.757 labour   |    91,160   56,393 0.619 labour   False  | -0.138
+6      0.2   0.5  |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+6      0.2   0.83 |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+6      0.2   1    |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+6      0.35  0    |    91,160   48,346 0.530 labour   |    91,160   42,348 0.465 labour   False  | -0.066
+6      0.35  0.5  |    91,160   69,753 0.765 labour   |    91,160   60,884 0.668 labour   True   | -0.097
+6      0.35  0.83 |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+6      0.35  1    |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+6      0.5   0    |    91,160   29,589 0.325 labour   |    91,160   29,121 0.319 labour   False  | -0.005
+6      0.5   0.5  |    91,160   60,374 0.662 labour   |    91,160   60,140 0.660 labour   False  | -0.003
+6      0.5   0.83 |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+6      0.5   1    |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+10     0     0    |    91,160   88,216 0.968 physical |    91,160   67,559 0.741 physical False  | -0.227
+10     0     0.5  |    91,160   88,216 0.968 physical |    91,160   67,559 0.741 physical True   | -0.227
+10     0     0.83 |    91,160   88,216 0.968 physical |    91,160   67,559 0.741 physical True   | -0.227
+10     0     1    |    91,160   88,216 0.968 physical |    91,160   67,559 0.741 physical True   | -0.227
+10     0.2   0    |    91,160   55,224 0.606 labour   |    91,160   44,943 0.493 labour   False  | -0.113
+10     0.2   0.5  |    91,160   73,192 0.803 labour   |    91,160   60,884 0.668 labour   True   | -0.135
+10     0.2   0.83 |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+10     0.2   1    |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+10     0.35  0    |    91,160   28,720 0.315 labour   |    91,160   26,013 0.285 labour   False  | -0.030
+10     0.35  0.5  |    91,160   59,940 0.658 labour   |    91,160   58,586 0.643 labour   False  | -0.015
+10     0.35  0.83 |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+10     0.35  1    |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+10     0.5   0    |    91,160    7,727 0.085 labour   |    91,160    9,681 0.106 labour   False  | +0.021
+10     0.5   0.5  |    91,160   49,444 0.542 labour   |    91,160   50,420 0.553 labour   False  | +0.011
+10     0.5   0.83 |    91,160   76,976 0.844 labour   |    91,160   60,884 0.668 labour   True   | -0.177
+10     0.5   1    |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+14     0     0    |    91,160   88,216 0.968 physical |    91,160   67,559 0.741 physical False  | -0.227
+14     0     0.5  |    91,160   88,216 0.968 physical |    91,160   67,559 0.741 physical True   | -0.227
+14     0     0.83 |    91,160   88,216 0.968 physical |    91,160   67,559 0.741 physical True   | -0.227
+14     0     1    |    91,160   88,216 0.968 physical |    91,160   67,559 0.741 physical True   | -0.227
+14     0.2   0    |    91,160   43,846 0.481 labour   |    91,160   36,003 0.395 labour   False  | -0.086
+14     0.2   0.5  |    91,160   67,503 0.740 labour   |    91,160   60,884 0.668 labour   True   | -0.073
+14     0.2   0.83 |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+14     0.2   1    |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+14     0.35  0    |    91,160   13,593 0.149 labour   |    91,160   13,333 0.146 labour   False  | -0.003
+14     0.35  0.5  |    91,160   52,376 0.575 labour   |    91,160   52,246 0.573 labour   False  | -0.001
+14     0.35  0.83 |    91,160   77,973 0.855 labour   |    91,160   60,884 0.668 labour   True   | -0.187
+14     0.35  1    |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204
+14     0.5   0    |    91,160      332 0.004 labour   |    91,160    1,018 0.011 labour   False  | +0.008
+14     0.5   0.5  |    91,160   45,746 0.502 labour   |    91,160   46,089 0.506 labour   False  | +0.004
+14     0.5   0.83 |    91,160   75,719 0.831 labour   |    91,160   60,884 0.668 labour   True   | -0.163
+14     0.5   1    |    91,160   79,501 0.872 labour   |    91,160   60,884 0.668 labour   True   | -0.204

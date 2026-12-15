@@ -1,7 +1,7 @@
 # 06-simulation — the code, and what it found
 
-> **Version:** 0.1
-> **Date:** 2026-09-16
+> **Version:** 0.2
+> **Date:** 2026-12-15
 
 > **You should be able to read this page and know where everything is without opening anything else.**
 > New here, and want the tour rather than the index? Read [`Simulations_in_Plain_Language.md`](Simulations_in_Plain_Language.md) — a sceptic's walk through every sim, asking of each one *could this have failed?*
@@ -15,9 +15,9 @@ Every command below is run **from inside that project's folder**. Every project 
 | Project | What it answers | Run it | Status |
 |---|---|---|---|
 | **[`99-superseded/statera/`](99-superseded/statera/README.md)** | The kernel. Agents, an append-only event log, the debit vector, credit accrual, the ratio gate, the conformance checks. | — | ⛔ **RETIRED 2026-09-18** (author ruling). Its `room()` encodes the pledge rule withdrawn that day: the grant was capped at the recipient's own creation-cost and never became spendable. **Do not learn the gate from it.** The current gate is `D ≤ ρ·(C + P)`, in [`stable-band/gate.py`](stable-band/gate.py). |
-| **[`disparity-ceiling/`](disparity-ceiling/README.md)** | How far apart can two people's consumption get? And where should the consumption dial ρ sit? | `python disparity_ceiling_sim.py --test`<br>`python rho_sweep.py --test` | ✅ Stated, simulated, stress-tested. A **conditional** result. |
+| **[`disparity-ceiling/`](disparity-ceiling/README.md)** | How far apart can two people's lifetime pledge budgets get? And where should the debit tolerance ρ sit? | `python disparity_ceiling_sim.py --test`<br>`python rho_sweep.py --test` | ✅ Stated, simulated, stress-tested. A **conditional** result. |
 | **[`median-lifestyle/`](median-lifestyle/README.md)** | What does a normal life cost, in hours of human labour? Four measured tracks plus a cross-country comparison. | `python track1_embodied_hours.py --test`<br>(one script per track) | ✅ Done. **The project's real-world anchor.** |
-| **[`essentials-basket/`](essentials-basket/README.md)** | How many hours of work does a year of essentials take? This is `E` in Foundations §5.5.3, the floor's lower bound. | `python essentials.py --test` | ✅ Done 2026-09-24. Narrow and broad baskets. |
+| **[`essentials-basket/`](essentials-basket/README.md)** | How many hours of work does a year of essentials take? This is `E` in Foundations §5.3, the lower bound on the baseline credit. | `python essentials.py --test` | ✅ Done 2026-09-24. Narrow and broad baskets. |
 | **[`allocation-engine/`](allocation-engine/README.md)** | Does the cost recursion converge, and is every share non-negative? Then: per-product costs from a real economy, and a refinery where physical and price allocation disagree. | `python recursion_convergence.py --test`<br>`python estimation_engine.py --test`<br>`python refinery_slice.py --test` | ✅ Done. Closed the project's sharpest technical risk. |
 | **[`audits/`](audits/README.md)** | The twelve event-log integrity constraints, made runnable — and each one shown to actually fire. | `python arithmetic_audits.py --test` | ✅ Closed. Plus `audits_inert/`, the same audits **as data**, checkable without running code. |
 | **[`scenario-suite/`](scenario-suite/README.md)** | Five societal questions: autarky, captured labour, plastic, who is locked out, wasteful-to-essential reallocation. | `python q1_autarky.py --test`<br>(one script per question) | ✅ Answers stand. **Each script carries its own gate**, so none depends on the retired kernel. |
@@ -34,6 +34,41 @@ Every command below is run **from inside that project's folder**. Every project 
 | **[`chain-resolution/`](chain-resolution/README.md)** | If a joint process's cost is not divided, what does reading the chain more finely change — and do the books inflate? | `python chain_resolution.py --test` | ✅ **Done 2026-09-03.** Answers the author ruling of the same day. Foundations **§3.4a**, **§2.5**, **A3**. |
 | **[`fractional-holdings/`](fractional-holdings/README.md)** | One account holds part of several co-products of one process. What does it carry? | `python fractional_holdings.py --test` | ✅ **Done 2026-10-13.** "Max" passes; the rivals fail row 10c. Nightcheck decision 5.3. Foundations **§3.4a**. |
 | **[`household-consolidation/`](household-consolidation/README.md)** | How much does a two-adult household save under max by putting co-products of one process on one account? | `python household_consolidation.py --test` | ✅ **Done 2026-10-16.** 8/8 self-tests; code matches the hand figures: 0.12 h/yr typical (0.004% of household debit), under 1% at every swept corner. Nothing in the documents moves. Foundations **§3.4a**. |
+
+---
+
+### Smaller runs, most of them by the nightly simulation agent
+
+Each folder's `README.md` has the command, and its `RESULTS.md` has the numbers and their limits.
+
+| Project | What it answers |
+|---|---|
+| [`absent-step-scope/`](absent-step-scope/README.md) | How large is a reader's error when a flow sheet does not say if an absent step was recorded as absent or never looked at? |
+| [`anchor-file/`](anchor-file/README.md) | One published file for the 1,380 h/yr anchor, which scripts read and do not type in. |
+| [`anchor-peers/`](anchor-peers/README.md) | What are the German and Japanese anchors when every payer is counted? It replaced 883 h with about 1,153 h. |
+| [`anchor-scaling/`](anchor-scaling/README.md) | Do the scripts that use the anchor change their answers when the anchor is scaled? |
+| [`arrival-admissibility/`](arrival-admissibility/README.md) | Do the outreach seat's arrivals on the board cluster by day? |
+| [`attested-share/`](attested-share/README.md) | What share of a person's life in the books is rebuilt from their own evidence, and how fast does it fall? |
+| [`bea-redefinition/`](bea-redefinition/README.md) | How far does one assumption in the US input-output tables move the 1,380 h/yr anchor? |
+| [`capture-labour/`](capture-labour/README.md) | How many hours of work does it take to remove 1 kg of CO₂? The inputs are not checked against their sources. |
+| [`claim-arithmetic-audit/`](claim-arithmetic-audit/README.md) | Is every sum printed in the five core documents correct? |
+| [`deletion-payoff/`](deletion-payoff/README.md) | What does a person gain for each year of their own life that they leave out when they join? |
+| [`false-passage/`](false-passage/README.md) | What does a producer gain by a false claim that a product left the chain early, and which checks catch it? |
+| [`fuel-blockade-german/`](fuel-blockade-german/README.md) | A fuel blockade at the German production method, with each product line cut by its own fossil share. |
+| [`german-lost-crop/`](german-lost-crop/README.md) | Half of the fresh fruit and vegetables is lost at the German method. Who is short? |
+| [`german-prime-sweep/`](german-prime-sweep/README.md) | Which debit tolerance clears the economy at the German method after a gain or a loss of capacity? |
+| [`hive-hours/`](hive-hours/README.md) | How many hours a year do two honeybee colonies take? |
+| [`own-correction-rate/`](own-correction-rate/README.md) | How often did the outreach seat correct its own earlier posts? |
+| [`resolution-tax/`](resolution-tax/README.md) | How much heavier does a small producer's product read, because the producer cannot afford instruments? |
+| [`rho-detection-dose/`](rho-detection-dose/README.md) | How many invented accounts does it take before the clearing rate ρ\* moves enough to see? |
+| [`rho-rubric/`](rho-rubric/README.md) | Does the clearing rate ρ\* detect an omission, or is it blind? |
+| [`run-record-gaps/`](run-record-gaps/README.md) | Did the outreach agent miss a night? Read from its own run records. |
+| [`service-share/`](service-share/README.md) | How much of the 1,380 h/yr anchor is services with no thing handed over? |
+| [`span-generosity/`](span-generosity/README.md) | Do sellers stop a network that recruits people by adding years to their rebuilt lives? |
+| [`span-reading-cost/`](span-reading-cost/README.md) | How many published objects must a seller read to refuse a network for its rule on life spans? |
+| [`stock-gate-clearing/`](stock-gate-clearing/README.md) | Which debit tolerance clears the economy after a 30% loss, on the consumption gate that counts a whole life? |
+| [`wants-follow-allowance/`](wants-follow-allowance/README.md) | What happens when people want more as their debit limit rises? At the German method output is 0.668 of wants at `F` = 10. Read the warning in its README first. |
+| [`whole-animal-consolidation/`](whole-animal-consolidation/README.md) | What does a two-adult household save when it buys one whole animal? |
 
 ---
 
@@ -98,10 +133,10 @@ python 06-simulation/bin/pick_sim.py --export   # refresh SIM_QUEUE.yaml, the pu
 
 | Number | What it is | Project |
 |---|---|---|
-| **`24 / F`** | The most anyone can consume against bare subsistence, where `F` is the network's self-care floor in hours a day. **`F` is a network's own choice, so there is no single number here** — at a 10-hour floor the form gives 2.4, at a 2-hour floor it gives 12. **Quote the form, never the example.** Under money the same ratio runs to ~10⁶×. | disparity-ceiling |
+| **`24 / F`** | The most that two people's lifetime pledge budgets can differ for each day lived, inside one network's books. `F` is the network's baseline credit in hours a day. **It does not bound consumption.** **`F` is a network's own choice, so there is no single number here** — at 10 hours the form gives 2.4, and at 2 hours it gives 12. **Quote the form, never the example.** Under money the same ratio runs to ~10⁶×. | disparity-ceiling |
 | **≈ 1,380 h/yr** | What a median US adult's yearly consumption costs in human labour — about **one third** of the 3,650 h/yr everyone earns just by being alive. | median-lifestyle |
-| **ρ\* = 1.20** | The consumption gate that clears the market. The median then gets 0.92× a full lifestyle; 35% are held below their wants. | disparity-ceiling |
-| **709 vs 1,283 h** | Spain against the US, for a comparable material life — and Spaniards live nearly six years longer. | median-lifestyle |
+| **ρ\* = 0.33** | The highest debit tolerance at which the consumption gate still rations, at the US production method and `F` = 10. 35% of people are then held below what they want. The run assumes that capacity is 85% of wants. An earlier figure, 1.20, used a wrong yearly demand and is replaced. | stable-band · disparity-ceiling |
+| **0.84 – 0.87** | The hours that Germany, Japan, France and Sweden take for a comparable standard of living, as a share of the US hours, with every payer counted. Spain and Poland are left out, because their data is missing most shop and wholesale work. | anchor-peers · median-lifestyle |
 | **the band closes at `F` = 2** | With demand tied to the 1,380 h/yr anchor, at the US method: the band is open at 10 and 14 h/day, and at 2 h/day it is open on the narrow essentials basket and **closed on the broad one**. The tightest floor carries **0.54×** a median lifestyle. Capacity binds the upper edge. | stable-band |
 | **a two-way split is worth exactly 2.00×** | Credit duplicates across networks; debit divides. **No estimate closes it at any ratio**, and the splitter's signature is not low consumption but **a record pinned at the cap on every network** — which is the shape every cohort rule is aimed away from. | cross-network-splitting |
 | **10.2 million events/s** | A 10⁹-event log re-checks against IC-1…IC-9 in **1.6 minutes on one core**, holding 11.4 MB. **A stranger can afford to re-compute a network's arithmetic.** And **IC-5 is the one check that does not stream** — it compares one event to another, so it needs the log ordered by parcel. | ic-recompute-cost |

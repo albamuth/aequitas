@@ -178,7 +178,7 @@ class Reweight:
 
 # ------------------------------------------------------------ the paired run
 def paired_pass(n_events, reps, n_accounts=N_ACCOUNTS, chunk=CHUNK, seed=SEED,
-                verbose=False, stream_only=False, k=K_DIMENSIONS):
+                verbose=False, stream_only=False, k=K_DIMENSIONS, r0=0):
     """Run both passes over the SAME events, flipping which goes first.
 
     Returns one row per repetition. The order flips per repetition AND per
@@ -186,7 +186,7 @@ def paired_pass(n_events, reps, n_accounts=N_ACCOUNTS, chunk=CHUNK, seed=SEED,
     """
     weights = make_weights(seed, k)
     rows = []
-    for r in range(reps):
+    for r in range(r0, r0 + reps):                 # r0: lets a caller alternate order across calls
         rng = np.random.default_rng(seed)          # identical log every rep
         xrng = np.random.default_rng(seed + 5003)  # extra dims, own stream
         ch = Checks(n_accounts)
