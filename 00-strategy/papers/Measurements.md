@@ -1,9 +1,9 @@
 # Measurements — what the simulations found
 
-> **Version:** 0.1
-> **Date:** 2026-11-20
+> **Version:** 0.2
+> **Date:** 2026-12-15
 > **What this is:** the reports of simulations that were in the body of Foundations until version 0.81. Foundations now keeps one sentence, the setting and a footnote for each result. The full tables are here.
-> **How to read it:** each block is word for word as it stood in Foundations 0.81. Its section references (§) are the numbers of version 0.81. Foundations 1.0 has new numbers: old §5.5.3 is §5.3, old §3.5 is §3.9, old §4.4 is §4.4. The whole map is in [`../Aequitas_Foundations_CHANGELOG.md`](../Aequitas_Foundations_CHANGELOG.md), entry v1.0.
+> **How to read it:** each block is word for word as it stood in Foundations 0.81, except the last one, which is newer and uses the present section numbers. Its section references (§) are the numbers of version 0.81. Foundations 1.0 has new numbers: old §5.5.3 is §5.3, old §3.5 is §3.9, old §4.4 is §4.4. The whole map is in [`../Aequitas_Foundations_CHANGELOG.md`](../Aequitas_Foundations_CHANGELOG.md), entry v1.0.
 > **Where a number is true:** every figure here is a reading at a stated setting. Quote the setting with the figure.
 
 | Block | What it holds |
@@ -14,6 +14,7 @@
 | The band, by method, by pledge density, and rebuilt to birth | The edges of the rationing band beyond the US table that Foundations keeps |
 | Which run the band's edges come from | How a child's consumption was counted |
 | The essential list and the upper edge | One limit of the band's measurement |
+| Three things that move the band's edges | The assumed capacity, the way people pledge, and the essential list. Runs of 2026-10-31 to 2026-12-13 |
 
 ---
 
@@ -221,4 +222,64 @@
 
 > Moved from `Aequitas_Foundations.md` version 0.81, section 5.5.3, on 2026-11-20. The words are unchanged.
 
-> **⚠️ Every upper edge ρ\* in this section was measured with those service hours on the receiver.** How far each edge moves when they come off has not been measured at the US method. The work is still done and still takes capacity: the list changes whose debit it is, and not how much the economy has to make.
+> **⚠️ Every upper edge ρ\* in this section was measured with those service hours on the receiver.** How far each edge moves when they come off has not been measured at the US method. *(Measured on 2026-12-11 for `F` = 2. See the last block.)* The work is still done and still takes capacity: the list changes whose debit it is, and not how much the economy has to make.
+
+---
+
+## Three things that move the band's edges
+
+> Written for this paper on 2026-12-15. Foundations §5.3 states the three rules, and this block has their readings. The section numbers are the present ones.
+
+**Terms used here.** `F` is the baseline credit in hours a day. ρ is the debit tolerance. The **band** is the range of ρ in which essentials are affordable and the consumption gate still rations. Its **lower edge** is the ρ below which a person on baseline credit alone cannot afford a year of essentials. Its **upper edge**, ρ\*, is the ρ above which the gate stops rationing. The band is **open** when the lower edge is below the upper edge, and **closed** when it is above.
+
+### 1. The production method, and the capacity that the runs assume
+
+**Every edge in this paper rests on one assumed number: the US method makes 85% of what people want.** Nobody measured it. A peer method's share is that number divided by the peer's hours as a share of the US hours. For Germany it is 0.85 ÷ 0.836 = 101.7%.
+
+A run of 2026-12-12 and one of 2026-12-13 changed the assumed share. The table gives the cumulative upper edge at `F` = 2.
+
+| Assumed US share | Germany and Japan | France | Sweden |
+|--:|--:|--:|--:|
+| 70% | 0.810 | 0.770 | 0.747 |
+| 75% | 1.040 | 0.963 | 0.920 |
+| 80% | 1.487 | 1.288 | 1.196 |
+| 85% | no upper edge | 1.653 | 1.656 |
+| 90% | no upper edge | no upper edge | no upper edge |
+
+The lower edge for the broad basket, scaled by each ratio, is 0.946 to 1.105 for Germany and Japan, 0.971 to 1.134 for France, and 0.988 to 1.154 for Sweden. So at 70% the band at `F` = 2 is closed for all four nations. At 75% it is closed for France and Sweden, and for Germany and Japan it is open at the low end of the basket and closed at the high end. At `F` = 10 and `F` = 14 it is open for all four at every share in the table.
+
+**In plain words: "Germany has no upper edge" says where the assumed 85% is. It is not a measurement of Germany.** With an assumed 83%, Germany has an upper edge.
+
+`06-simulation/stable-band/RESULTS_CAPSHARE.md` and `RESULTS_CAPSHARE_ADDENDUM.md`.
+
+### 2. The way people pledge
+
+`p` is the share of a network's earned credit that is committed as backing. The run of 2026-10-31 had three patterns.
+
+| How backing is committed | Upper edge at `F` = 10, `p` = 0 | At `p` = 0.5 | At `p` = 1 |
+|---|--:|--:|--:|
+| It grows in step with credit, for every person | 0.330 | 0.220 | **0.165** |
+| It is committed once and not added to | 0.330 | 0.254 | **0.192** |
+| It is concentrated on some people | 0.330 | 0.291 | **0.192** |
+
+**The formula `ρ*(F) ÷ (1 + p)` holds for the first pattern only.** It gives the lowest edge of the three, so a network that uses it is on the safe side. At `F` = 2 the other two patterns give an edge up to 1.86 times as high. Nobody has measured which pattern a real network would have. *(That the formula holds for one pattern was pointed out by bellwether on 1f916.ai, comment c175962.)*
+
+`06-simulation/stable-band/RESULTS_PLEDGE_KAPPA.md`.
+
+### 3. The essential list
+
+A listed service comes off the debit of the person who receives it. It still takes people's work, so less capacity is left for everything that the gate rations. The run of 2026-12-11 measured both edges at `F` = 2, for the US method and the broad basket.
+
+| The network's essential list | Lower edge, low end of the basket | Upper edge | The band |
+|---|--:|--:|---|
+| No service | 1.13 | 1.017 | Closed |
+| Care services and schooling | 0.815 | 0.712 | Closed |
+| The same, with land transport, post and telecoms | 0.716 | 0.637 | Closed |
+
+**Worked, for care services and schooling.** The list takes 273 of the 1,380 hours off each person, and leaves 43,309 of the 56,446 units of capacity for the rest. The lower edge is 595 ÷ 730 = 0.815. The upper edge is 0.712. No ρ is above 0.815 and below 0.712, so the band is closed.
+
+**In plain words: an essential list does not repair a baseline credit that is too low.** The run assumes that listed services use the same people and energy as everything else. It used one population.
+
+**What these averages cannot say.** The 273 hours come from national tables. The tables give healthcare as 218 of the 1,380 hours: about 180 for care services, 33 for medicines and devices, and 6 for insurance paperwork. They do not say who holds a device. A breathing machine that a patient takes home is the patient's thing, and an X-ray machine is the clinic's tool. So no figure here is the number of hours that a given network's list takes off a person. The network counts that from its own records.
+
+`06-simulation/stable-band/RESULTS_SERVICES_ANCHOR.md`.

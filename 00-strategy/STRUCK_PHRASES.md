@@ -1,7 +1,7 @@
 # Struck phrases — wordings that must not appear in a live document
 
-> **Version:** 0.19
-> **Date:** 2026-12-08
+> **Version:** 0.20
+> **Date:** 2026-12-15
 
 > **Read by [`bin/consistency.py`](../bin/consistency.py). The table below is the machine-readable part; everything else on this page is for people.**
 
@@ -41,6 +41,9 @@ That is not a hypothetical. **It happened three times in a single day, 2026-08-2
 
 | Struck phrase | Struck on | Why | What is true instead |
 |---|---|---|---|
+| `states a highest share is the organiser's contract` | 2026-12-15 | **Author's ruling 2026-12-15.** The terms of a ticket are not a rule for Foundations. The sentence was drafted by Claude and not marked as such | **The terms of a ticket are for the trust network and for contract law** — Foundations §4.5 |
+| `may publish a rule that reads consent from a status` | 2026-12-15 | **Author's ruling 2026-12-15.** Such a rule is the municipality's, and a network does not replace local law | **Each network decides whether it follows that rule** — Foundations §2.7 |
+| `the US method delivers 85% of what people want` | 2026-12-15 | **Author's ruling 2026-12-15.** The result left Foundations. The 85% is an assumed input and was printed as a finding | **Every edge rests on one assumed number** — `papers/Measurements.md` |
 | `the pledges themselves are permanent and the work they summoned` | 2026-12-08 | **Author's ruling 2026-12-08.** A pledge is drawn in proportion from the credit not yet pledged. Where a network supersedes part of that credit as false, the pledge and the backing it gave fall by that part. A pledge to oneself summons no work, so the old reason did not cover it | **Backing that was drawn from the false credit falls with it** — Foundations §4.7 rule 5, §2.4 |
 | `work that is credited has a structure that warrants it` | 2026-11-19 | **Author's ruling 2026-11-19.** Accreditation is an example of how a network ratifies a kind of enrichment work. It is not a rule of Aequitas, and Aequitas does not prescribe how a network decides | **A network ratifies the kinds of enrichment that it credits, with one published evidence rule for each kind** — Foundations §2.3 |
 | `Accreditation does that job for education` | 2026-11-19 | Same ruling. The sentence stated one network's possible rule as the rule | **A network can write its rule for study on accreditation. That is one example** — Foundations §2.3 |

@@ -9,8 +9,8 @@
 >
 > **Regenerate with:** `python bin/distill.py`
 
-> **Source:** [`Aequitas_Foundations.md`](Aequitas_Foundations.md) · **version 1.3**
-> **Size:** 131,432 bytes, from 271,812 — **48% of the source**
+> **Source:** [`Aequitas_Foundations.md`](Aequitas_Foundations.md) · **version 1.4**
+> **Size:** 131,999 bytes, from 271,356 — **49% of the source**
 
 **What was kept:** section 1 (the axioms) word for word, every heading, every rule, every table, and
 the stated result of every worked example. **What was dropped:** the explanation prose between them.
@@ -423,7 +423,6 @@ These are the immutable core. Nothing in Aequitas may contradict them, and nothi
 | **Consent to the figure** | A person consents to an act: a purchase, a service. The weight of that debit is a dated reading, and §3.6 re-weighs it when the science improves. Nobody is asked again |
 | **A right to stay unrecorded** | Consent governs debit. It does not govern recording. A7 puts every human in the books whether they take part or not (§4.1) |
 | **A measure of harm** | Autonomy is the reason a pollutant stays with whoever released it. It does not set the size. The size is the work of cleaning it up (§2.2) |
-| **Consent read from a status** | A network may publish a rule that reads consent from a status, such as living in a town for a year. **That is the network's published rule. It is not consent in the sense of this section** |
 #### What Aequitas leaves to each network
 ### 2.8 Measurement and convention
 > **Did the thing being divided leave a physical trace?**
@@ -647,9 +646,9 @@ These are the immutable core. Nothing in Aequitas may contradict them, and nothi
 > **Cost may not follow demand or desirability.**
 #### Four things that follow
 ### 3.9 The books never balance — and must not
-> **What the 1,380 h/yr figure is, and what it is not.** It is today's median US consumption: the hours of other people's work that a median American adult's yearly consumption takes, whoever takes them on. It is one reading, in the same way `F` = 10 h/day is one reading. It is not a fact about any one person's ledger.
+> **What the 1,380 h/yr figure is, and what it is not.** It is today's median US consumption: the hours of other people's work that a median American adult's yearly consumption takes, whoever takes them on.[^median-lifestyle] It is one reading, in the same way `F` = 10 h/day is one reading. It is not a fact about any one person's ledger.
 >
-> **How much of it lands on a ledger depends on the network's essential list.** Care on that list adds no debit to the person who receives it (§4.2, §4.5). Healthcare is 218 of the 1,380 hours. A network whose list has no care reads 1,380. A network whose list has all care reads 1,380 − 218 = 1,162.[^median-lifestyle] Schooling and other services on a list come off in the same way.
+> **How much of it lands on a ledger depends on the network's essential list.** Care on that list adds no debit to the person who receives it (§4.2, §4.5). Schooling and other services on a list come off in the same way. How many hours come off is each network's own count, because it depends on the case. A breathing machine that a patient takes home is a thing with a hand-off of its own (§2.6). An X-ray machine is a tool, and it stays with the people who hold it (§4.5).
 >
 > **It is not the essentials basket `E`** (§5.3). It describes what Americans consume now, including care that is excessive and care that is missing. What an adequately provided person needs belongs in `E`.
 ### 3.10 End-of-life, recycling, and product-as-pollution
@@ -927,7 +926,7 @@ These are the immutable core. Nothing in Aequitas may contradict them, and nothi
 | A low turnout | 120 h | 100 | 120 ÷ 100 = **1.2 h** |
 | Cancelled after 10 h of ticketing and advertising | 10 h | 200 | 10 ÷ 200 = **0.05 h** |
 **In plain words: the tickets always add up to the cost of the event, and never to more.** A 1-hour lecture to 500 people who asked for it puts 1 ÷ 500 = 0.002 hours on each, and 1 hour in all. One receiver is enough. With one ticket, the whole cost is that person's.
-**The size of a share is not known when the ticket is bought.** A low turnout makes each ticket heavier: 1.2 hours against 0.12 hours above. Consent is to the act and not to the figure (§2.7), so the debit lands on the night, including on a holder who is over the consumption gate by then. Whether a ticket states a highest share is the organiser's contract. Whether the consumption gate is also read when the ticket is bought, against an estimate, is the network's rule.
+**The size of a share is not known when the ticket is bought.** A low turnout makes each ticket heavier: 1.2 hours against 0.12 hours above. Consent is to the act and not to the figure (§2.7), so the debit lands on the night, including on a holder who is over the consumption gate by then. The terms of a ticket are for the trust network and for contract law. Whether the consumption gate is also read when the ticket is bought, against an estimate, is the network's rule.
 > **An organiser can record practice, cleaning or upkeep as hours of the event.** Its members then move their own operating debit onto the audience. The check is a record made on another path: the dated work records, read against the date of the event (§3.8).
 #### Training is paid when it happens, and never charged to anyone later
 > **Nothing is charged downstream.** A person who asks for care that their network does not count as essential takes on the doctor's time and the materials the treatment used up (above). The doctor's education is not in that figure. It was underwritten up front, by the people who wanted doctors to exist.
@@ -991,7 +990,7 @@ These are the immutable core. Nothing in Aequitas may contradict them, and nothi
 > **Work that a pledge named, and that nobody asked to receive, earns the pledge as backing. The same work done for people who consented to it counts as credit, and they share its hours.**
 ###### An example, with the numbers
 **In plain words: both mowers may consume about the same, because the consumption gate reads `C + P`. Only the city's mower gains pledge budget, which is the say over what gets made** (§5.5).
-**What counts as consent to a city's services is the rule of the network and the municipality** (§2.9, §6.4). *"Living in the area for more than a year"* is one such rule, and §2.7 says what kind of rule that is. A person who benefits without consenting takes on nothing. A visitor walks on the clean street and shares none of its hours.
+**What counts as consent to a city's services is a matter of local law** (§2.7, §6.4). A municipality may make a rule such as *"living in the area for more than a year"*, and each network decides whether it follows it. A person who benefits without consenting takes on nothing. A visitor walks on the clean street and shares none of its hours.
 **A service on a network's essential list needs no receiver's consent.** A network whose list has the fire service credits the firefighters and adds no debit to anybody (§4.5).
 **A free performance has no receiver.** Its performers and crew may still receive backing from a fund that people pledged to for free public performances, on the conditions that the fund published.
 > **Two costs of this rule.**
@@ -1122,6 +1121,12 @@ These are the immutable core. Nothing in Aequitas may contradict them, and nothi
 | 10 h/day | 0.330 | 1,205 h/yr | 0.87× | 0.14 – 0.18 | 0.23 – 0.26 | Open |
 | 14 h/day | 0.253 | 1,293 h/yr | 0.94× | 0.10 – 0.13 | 0.16 – 0.19 | Open |
 | 16 h/day | 0.228 | 1,332 h/yr | 0.97× | 0.09 – 0.11 | 0.14 – 0.17 | Open |
+#### What moves the edges
+| What changes | What it does to the band |
+|---|---|
+| **The production method** | A method that makes more from the same energy and materials has a higher upper edge. A method that makes all that people want has no upper edge |
+| **Pledges** | Backing raises debit limits (§4.6), so pledging lowers the highest ρ at which the consumption gate still rations. The lower edge does not move, because it must hold for a person to whom nobody pledged |
+| **The essential list** | An essential service adds no debit to the person who receives it, and it still takes people's work. So a list lowers the lower edge and the upper edge |
 ### 5.4 Essentials are always affordable, by arithmetic first
 > **1. The baseline credit's own arithmetic. A person's credit for staying alive is sized to cover what staying alive costs.** This is the ordinary case and it covers everybody, however little else they do. Nobody is assessed, nobody applies, and nobody decides they qualify.
 > **2. A backstop for the abnormal case. A restriction arising from a person's standing reaches non-essentials only.**
@@ -1168,7 +1173,7 @@ These are the immutable core. Nothing in Aequitas may contradict them, and nothi
 **Three things are left to the network and the municipality.**
 | | Whose decision |
 |---|---|
-| What counts as consent to a city's bundle of services | The network's and the municipality's published rule (§2.7, §2.9) |
+| What counts as consent to a city's bundle of services | The municipality makes the rule, and each network decides whether it follows it (§2.7) |
 | Which services are essential, and so add no debit to anybody | The network's published list (§4.2). A fire service is a likely entry |
 | How many services a city runs, and how much of each | Government and local law (§2.9) |
 **A person who benefits without consenting takes on nothing.** That is accepted, and it follows from §2.7.

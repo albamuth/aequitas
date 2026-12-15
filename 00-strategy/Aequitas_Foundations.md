@@ -1,8 +1,8 @@
 <!-- tag: fnd-aequitas-foundations-and-long-term -->
 # Aequitas — Foundations & Long-Term Strategy
 
-> **Version:** 1.3
-> **Date:** 2026-12-08
+> **Version:** 1.4
+> **Date:** 2026-12-15
 > **Audience:** the people who implement Aequitas, and readers who want its exact rules.
 > **What it is for:** it states the operating rules of Aequitas, so that a person can implement them. The simulations, the arguments and the history are in the other documents (§7).
 > **Companion:** [`Aequitas_Conformance.md`](Aequitas_Conformance.md) — what must be true for an implementation to *be* Aequitas.
@@ -758,13 +758,14 @@ A shop holds a bicycle. Its record holds **18 kg** of steel and aluminium, 40 ho
 | **Consent to the figure** | A person consents to an act: a purchase, a service. The weight of that debit is a dated reading, and §3.6 re-weighs it when the science improves. Nobody is asked again |
 | **A right to stay unrecorded** | Consent governs debit. It does not govern recording. A7 puts every human in the books whether they take part or not (§4.1) |
 | **A measure of harm** | Autonomy is the reason a pollutant stays with whoever released it. It does not set the size. The size is the work of cleaning it up (§2.2) |
-| **Consent read from a status** | A network may publish a rule that reads consent from a status, such as living in a town for a year. **That is the network's published rule. It is not consent in the sense of this section** |
 
 #### What Aequitas leaves to each network
 
 **Aequitas says only that consent must be given. What counts as consent, and what evidence shows it, is each network's published rule** (§2.9, §4.2). Who can consent, and to what, is the network's decision too (§4.6). A purchase made for other people needs evidence that they authorised it beforehand, and a child may be the buyer or the person bought for.
 
 **The reason is that these are legal questions, and Aequitas is not a legal system** (§2.9).
+
+**A network does not replace local law.** A municipality that uses Aequitas may make a rule of its own, such as that a person who lives in the town for more than a year has agreed to its services. Each network decides whether it follows that rule, and it publishes its decision.
 
 <!-- tag: fnd-s2-5 -->
 ### 2.8 Measurement and convention
@@ -1361,9 +1362,9 @@ Two consequences:
 
 **What is scarce is material, energy, and the hours that people can work.** A network credits more hours than people can work on products and services, because the hours that keep a person alive are credited to every person on every day (§2.3). So credited hours do not measure what an economy can make. Deployable hours do: the share of people who are of working age, times the share of them who work, times the hours each one works. One test set deployable hours against the 1,380 h a year that a median US lifestyle takes. The ratio was 0.43 to 0.87 by the US production method, and 0.50 to 1.04 by the methods of Germany, Japan, France and Sweden, which take 0.84 to 0.87 of the US hours.[^deployable-hours] A method that wastes more reads dearer in the ledger (A4, A5), so the accounting favours the method that takes fewer hours.
 
-> **What the 1,380 h/yr figure is, and what it is not.** It is today's median US consumption: the hours of other people's work that a median American adult's yearly consumption takes, whoever takes them on. It is one reading, in the same way `F` = 10 h/day is one reading. It is not a fact about any one person's ledger.
+> **What the 1,380 h/yr figure is, and what it is not.** It is today's median US consumption: the hours of other people's work that a median American adult's yearly consumption takes, whoever takes them on.[^median-lifestyle] It is one reading, in the same way `F` = 10 h/day is one reading. It is not a fact about any one person's ledger.
 >
-> **How much of it lands on a ledger depends on the network's essential list.** Care on that list adds no debit to the person who receives it (§4.2, §4.5). Healthcare is 218 of the 1,380 hours. A network whose list has no care reads 1,380. A network whose list has all care reads 1,380 − 218 = 1,162.[^median-lifestyle] Schooling and other services on a list come off in the same way.
+> **How much of it lands on a ledger depends on the network's essential list.** Care on that list adds no debit to the person who receives it (§4.2, §4.5). Schooling and other services on a list come off in the same way. How many hours come off is each network's own count, because it depends on the case. A breathing machine that a patient takes home is a thing with a hand-off of its own (§2.6). An X-ray machine is a tool, and it stays with the people who hold it (§4.5).
 >
 > **It is not the essentials basket `E`** (§5.3). It describes what Americans consume now, including care that is excessive and care that is missing. What an adequately provided person needs belongs in `E`.
 
@@ -2068,7 +2069,7 @@ A crew of 20 works 5 hours each on the night, and the concert uses up materials 
 
 **In plain words: the tickets always add up to the cost of the event, and never to more.** A 1-hour lecture to 500 people who asked for it puts 1 ÷ 500 = 0.002 hours on each, and 1 hour in all. One receiver is enough. With one ticket, the whole cost is that person's.
 
-**The size of a share is not known when the ticket is bought.** A low turnout makes each ticket heavier: 1.2 hours against 0.12 hours above. Consent is to the act and not to the figure (§2.7), so the debit lands on the night, including on a holder who is over the consumption gate by then. Whether a ticket states a highest share is the organiser's contract. Whether the consumption gate is also read when the ticket is bought, against an estimate, is the network's rule.
+**The size of a share is not known when the ticket is bought.** A low turnout makes each ticket heavier: 1.2 hours against 0.12 hours above. Consent is to the act and not to the figure (§2.7), so the debit lands on the night, including on a holder who is over the consumption gate by then. The terms of a ticket are for the trust network and for contract law. Whether the consumption gate is also read when the ticket is bought, against an estimate, is the network's rule.
 
 > **An organiser can record practice, cleaning or upkeep as hours of the event.** Its members then move their own operating debit onto the audience. The check is a record made on another path: the dated work records, read against the date of the event (§3.8).
 
@@ -2291,7 +2292,7 @@ One person mows public verges for **1,000 hours** in a year, in a network with `
 
 **In plain words: both mowers may consume about the same, because the consumption gate reads `C + P`. Only the city's mower gains pledge budget, which is the say over what gets made** (§5.5).
 
-**What counts as consent to a city's services is the rule of the network and the municipality** (§2.9, §6.4). *"Living in the area for more than a year"* is one such rule, and §2.7 says what kind of rule that is. A person who benefits without consenting takes on nothing. A visitor walks on the clean street and shares none of its hours.
+**What counts as consent to a city's services is a matter of local law** (§2.7, §6.4). A municipality may make a rule such as *"living in the area for more than a year"*, and each network decides whether it follows it. A person who benefits without consenting takes on nothing. A visitor walks on the clean street and shares none of its hours.
 
 **A service on a network's essential list needs no receiver's consent.** A network whose list has the fire service credits the firefighters and adds no debit to anybody (§4.5).
 
@@ -2667,9 +2668,15 @@ Those activities are **sleeping, eating, defecating, and keeping oneself clean.*
 
 **In plain words: at the US method a 2-hour baseline credit cannot cover the broad essentials basket, and baseline credits of 6, 10, 14 and 16 hours can cover either basket.** At `F` = 16 a person who works more than 8 hours is credited 24 and no more (IC-7).
 
-**The upper edge follows the production method.** With the same energy and materials, the US method delivers 85% of what people want, so the consumption gate must ration at every `F`. The French method delivers 99.1%, the Swedish 97.4%, and the German or Japanese 101.7%, where there is no upper edge.[^band-by-method]
+#### What moves the edges
 
-**Pledges lower the upper edge.** Committed backing can double a network's consumption gate (§4.6). Where a share `p` of the network's earned credit is committed as backing, the highest published ρ at which the consumption gate still rations is `ρ*(F) ÷ (1 + p)`. At `F` = 10 that is 0.330 with no pledging, and 0.165 where every earned hour is committed.[^band-pledges] The lower edge does not move with `p`, because it must hold for a person to whom nobody pledged.
+| What changes | What it does to the band |
+|---|---|
+| **The production method** | A method that makes more from the same energy and materials has a higher upper edge. A method that makes all that people want has no upper edge |
+| **Pledges** | Backing raises debit limits (§4.6), so pledging lowers the highest ρ at which the consumption gate still rations. The lower edge does not move, because it must hold for a person to whom nobody pledged |
+| **The essential list** | An essential service adds no debit to the person who receives it, and it still takes people's work. So a list lowers the lower edge and the upper edge |
+
+The readings for each one are in [Measurements](papers/Measurements.md).
 
 ---
 
@@ -2845,7 +2852,7 @@ A city worker mows verges for **1,000 hours** in a year. 10,000 residents consen
 
 | | Whose decision |
 |---|---|
-| What counts as consent to a city's bundle of services | The network's and the municipality's published rule (§2.7, §2.9) |
+| What counts as consent to a city's bundle of services | The municipality makes the rule, and each network decides whether it follows it (§2.7) |
 | Which services are essential, and so add no debit to anybody | The network's published list (§4.2). A fire service is a likely entry |
 | How many services a city runs, and how much of each | Government and local law (§2.9) |
 
@@ -2926,10 +2933,6 @@ A3 therefore does three separate defensive jobs: it forbids accumulation (§6.1)
 [^essentials-basket]: [The essentials basket, results](../06-simulation/essentials-basket/RESULTS.md). Each range runs from care at the level of countries that cover everyone to care at the US level.
 
 [^stable-band]: [The stable band, with demand tied to the anchor](../06-simulation/stable-band/RESULTS_KAPPA.md) and [the same at `F` = 2, 6, 10 and 16](../06-simulation/stable-band/RESULTS_PAYERS_F2-6-10-16.md). Settings: the US production method; capacity at 85% of what people want; a child's consumption counted on the child at the adult rate; no pledges. The edges are dated readings. [Measurements](papers/Measurements.md) has the other runs.
-
-[^band-by-method]: [The band by production method](../06-simulation/stable-band/RESULTS_PAYERS.md), runs of 2026-10-30 and 2026-11-07. The peers' shares are the same physical envelope divided by each nation's debit-hours for one unit: 0.836 of the US figure for Germany and Japan, 0.858 for France, 0.873 for Sweden. The essentials baskets of the peers were scaled and not measured.
-
-[^band-pledges]: [The band with pledges](../06-simulation/stable-band/RESULTS_PLEDGE_KAPPA.md), run of 2026-10-31. Setting: the US method, demand tied to 1,380 h a year. `p` is swept and not measured.
 
 [^ceiling-sim]: [The disparity ceiling, stated and simulated](../06-simulation/disparity-ceiling/DISPARITY_CEILING.md). Setting: 200,000 simulated people, credit between `F` and 24 hours a day.
 
