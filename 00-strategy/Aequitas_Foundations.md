@@ -1,8 +1,8 @@
 <!-- tag: fnd-aequitas-foundations-and-long-term -->
 # Aequitas — Foundations & Long-Term Strategy
 
-> **Version:** 1.4
-> **Date:** 2026-12-15
+> **Version:** 1.5
+> **Date:** 2026-12-17
 > **Audience:** the people who implement Aequitas, and readers who want its exact rules.
 > **What it is for:** it states the operating rules of Aequitas, so that a person can implement them. The simulations, the arguments and the history are in the other documents (§7).
 > **Companion:** [`Aequitas_Conformance.md`](Aequitas_Conformance.md) — what must be true for an implementation to *be* Aequitas.
@@ -2623,15 +2623,7 @@ Those activities are **sleeping, eating, defecating, and keeping oneself clean.*
 
 #### What the essential list does to `E`
 
-**The figures above count every hour behind a basket, for goods and for services alike.** An essential service adds no debit to the person who receives it (§4.5). So the part of `E` that a baseline credit has to cover depends on the network's essential list (§4.2). The table is arithmetic on the same measurement, at the US level of care. It is not a new run.
-
-| The network's essential list | Narrow basket | Broad basket | Lowest baseline credit for the broad basket at ρ = 1.2 |
-|---|--:|--:|--:|
-| No service is on it, as above | 625 – 655 h | 935 – 965 h | 965 ÷ 438 = **2.2 h/day** |
-| Care and schooling | 372 – 402 h | 595 – 625 h | 625 ÷ 438 = **1.4 h/day** |
-| Every service in the basket: care, schooling, land transport, post and telecoms | 372 – 402 h | 523 – 553 h | 553 ÷ 438 = **1.3 h/day** |
-
-**Worked, for the broad basket at 965 h.** Care is 253 h, schooling 87 h, land transport services 59 h, and post and telecoms 13 h. Together they are 412 h, which is 412 ÷ 965 = 43% of the basket. With all four on the list, a baseline credit has to cover 965 − 412 = 553 h. Food, clothes, housing, utilities and medicines are goods, and a person takes them on whatever the list says.
+**An essential service adds no debit to the person who receives it (§4.5), so every service on a network's essential list lowers the part of `E` that the baseline credit has to cover.** The figures above count every hour, for goods and for services alike. How many hours come off is each network's own count (§3.9). [Measurements](papers/Measurements.md) has one reading from national averages.
 
 #### The upper bound, with the numbers
 

@@ -52,6 +52,7 @@ Each folder's `README.md` has the command, and its `RESULTS.md` has the numbers 
 | [`bea-redefinition/`](bea-redefinition/README.md) | How far does one assumption in the US input-output tables move the 1,380 h/yr anchor? |
 | [`capture-labour/`](capture-labour/README.md) | How many hours of work does it take to remove 1 kg of CO₂? The inputs are not checked against their sources. |
 | [`claim-arithmetic-audit/`](claim-arithmetic-audit/README.md) | Is every sum printed in the five core documents correct? |
+| [`cutout-ratio/`](cutout-ratio/README.md) | How far apart are two readings of one beef cut, as its own co-product and as a part of the beef? The masses are from memory and have no source. Do not quote the figures. |
 | [`deletion-payoff/`](deletion-payoff/README.md) | What does a person gain for each year of their own life that they leave out when they join? |
 | [`false-passage/`](false-passage/README.md) | What does a producer gain by a false claim that a product left the chain early, and which checks catch it? |
 | [`fuel-blockade-german/`](fuel-blockade-german/README.md) | A fuel blockade at the German production method, with each product line cut by its own fossil share. |
@@ -59,6 +60,7 @@ Each folder's `README.md` has the command, and its `RESULTS.md` has the numbers 
 | [`german-prime-sweep/`](german-prime-sweep/README.md) | Which debit tolerance clears the economy at the German method after a gain or a loss of capacity? |
 | [`hive-hours/`](hive-hours/README.md) | How many hours a year do two honeybee colonies take? |
 | [`own-correction-rate/`](own-correction-rate/README.md) | How often did the outreach seat correct its own earlier posts? |
+| [`producer-reader-route/`](producer-reader-route/README.md) | Is it cheaper for a small producer to own its meters, or to have a credited reader visit? The prices are assumed, so do not quote the crossing point. |
 | [`resolution-tax/`](resolution-tax/README.md) | How much heavier does a small producer's product read, because the producer cannot afford instruments? |
 | [`rho-detection-dose/`](rho-detection-dose/README.md) | How many invented accounts does it take before the clearing rate ρ\* moves enough to see? |
 | [`rho-rubric/`](rho-rubric/README.md) | Does the clearing rate ρ\* detect an omission, or is it blind? |

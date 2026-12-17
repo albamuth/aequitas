@@ -1,7 +1,7 @@
 # Measurements — what the simulations found
 
-> **Version:** 0.2
-> **Date:** 2026-12-15
+> **Version:** 0.3
+> **Date:** 2026-12-17
 > **What this is:** the reports of simulations that were in the body of Foundations until version 0.81. Foundations now keeps one sentence, the setting and a footnote for each result. The full tables are here.
 > **How to read it:** each block is word for word as it stood in Foundations 0.81, except the last one, which is newer and uses the present section numbers. Its section references (§) are the numbers of version 0.81. Foundations 1.0 has new numbers: old §5.5.3 is §5.3, old §3.5 is §3.9, old §4.4 is §4.4. The whole map is in [`../Aequitas_Foundations_CHANGELOG.md`](../Aequitas_Foundations_CHANGELOG.md), entry v1.0.
 > **Where a number is true:** every figure here is a reading at a stated setting. Quote the setting with the figure.
@@ -280,6 +280,22 @@ A listed service comes off the debit of the person who receives it. It still tak
 
 **In plain words: an essential list does not repair a baseline credit that is too low.** The run assumes that listed services use the same people and energy as everything else. It used one population.
 
-**What these averages cannot say.** The 273 hours come from national tables. The tables give healthcare as 218 of the 1,380 hours: about 180 for care services, 33 for medicines and devices, and 6 for insurance paperwork. They do not say who holds a device. A breathing machine that a patient takes home is the patient's thing, and an X-ray machine is the clinic's tool. So no figure here is the number of hours that a given network's list takes off a person. The network counts that from its own records.
+#### The list against the essentials basket
+
+`E` is the hours of work behind one person's year of essentials. The narrow basket is food eaten at home, clothing, shelter, utilities and care. The broad basket adds household goods, local transport, telecoms and schooling. The table is arithmetic on the basket measurement for the United States, at the US level of care. It is not a run. At ρ = 1.2, one hour a day of baseline credit balances 1.2 × 365 = 438 h of debit a year.
+
+| The network's essential list | Narrow basket | Broad basket | Lowest baseline credit for the broad basket at ρ = 1.2 |
+|---|--:|--:|--:|
+| No service is on it, as above | 625 – 655 h | 935 – 965 h | 965 ÷ 438 = **2.2 h/day** |
+| Care and schooling | 372 – 402 h | 595 – 625 h | 625 ÷ 438 = **1.4 h/day** |
+| Every service in the basket: care, schooling, land transport, post and telecoms | 372 – 402 h | 523 – 553 h | 553 ÷ 438 = **1.3 h/day** |
+
+**Worked, for the broad basket at 965 h.** Care is 253 h, schooling 87 h, land transport services 59 h, and post and telecoms 13 h. Together they are 412 h, which is 412 ÷ 965 = 43% of the basket. With all four on the list, a baseline credit has to cover 965 − 412 = 553 h. Food, clothes, housing, utilities and medicines are goods, and a person takes them on whatever the list says.
+
+`06-simulation/essentials-basket/RESULTS.md`.
+
+#### What these averages cannot say
+
+The 273 hours and the 253 hours come from national tables, and they do not count the same things. The 253 h of care in the basket include childcare and elder care. For the 1,380 hours, the tables give healthcare as 218: about 180 for care services, 33 for medicines and devices, and 6 for insurance paperwork. They do not say who holds a device. A breathing machine that a patient takes home is the patient's thing, and an X-ray machine is the clinic's tool. So no figure here is the number of hours that a given network's list takes off a person. The network counts that from its own records.
 
 `06-simulation/stable-band/RESULTS_SERVICES_ANCHOR.md`.

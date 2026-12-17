@@ -9,8 +9,8 @@
 >
 > **Regenerate with:** `python bin/distill.py`
 
-> **Source:** [`Aequitas_Foundations.md`](Aequitas_Foundations.md) · **version 1.4**
-> **Size:** 131,999 bytes, from 271,356 — **49% of the source**
+> **Source:** [`Aequitas_Foundations.md`](Aequitas_Foundations.md) · **version 1.5**
+> **Size:** 131,535 bytes, from 270,537 — **49% of the source**
 
 **What was kept:** section 1 (the axioms) word for word, every heading, every rule, every table, and
 the stated result of every worked example. **What was dropped:** the explanation prose between them.
@@ -1099,11 +1099,6 @@ These are the immutable core. Nothing in Aequitas may contradict them, and nothi
 > **Set it too low and people cannot afford what they need. Set it too high and the books stop rationing anything. Finding the value that balances the economy is the network's job.**
 #### The lower bound, with the numbers
 #### What the essential list does to `E`
-| The network's essential list | Narrow basket | Broad basket | Lowest baseline credit for the broad basket at ρ = 1.2 |
-|---|--:|--:|--:|
-| No service is on it, as above | 625 – 655 h | 935 – 965 h | 965 ÷ 438 = **2.2 h/day** |
-| Care and schooling | 372 – 402 h | 595 – 625 h | 625 ÷ 438 = **1.4 h/day** |
-| Every service in the basket: care, schooling, land transport, post and telecoms | 372 – 402 h | 523 – 553 h | 553 ÷ 438 = **1.3 h/day** |
 #### The upper bound, with the numbers
 | Baseline credit | Debit the baseline credit alone balances, `ρ·F·365` at ρ = 1.2 | As a multiple of a median lifestyle |
 |---|---|---|
