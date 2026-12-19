@@ -16,8 +16,10 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-O = json.load(open(os.path.join(HERE, "world_hours_result.json")))
-OUT = os.path.join(HERE, "unpaid_work_result.json")
+PWT = "--pwt" in sys.argv          # use the hours with paid leave taken out (hours_per_worker.py)
+SUF = "_pwt" if PWT else ""
+O = json.load(open(os.path.join(HERE, f"world_hours{SUF}_result.json")))
+OUT = os.path.join(HERE, f"unpaid_work{SUF}_result.json")
 
 # country: (table region, women h/day, men h/day, people 65+, people 15-64)
 DATA = {

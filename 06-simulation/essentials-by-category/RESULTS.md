@@ -231,6 +231,113 @@ The table by category is in `BUYER_PWT_RUN.txt`.
 
 **What it does not show.** Mexico's factor rests on a Penn World Table figure (1,640 hours) that is far below Mexico's figure in other sources; it was used as it is, because the rule is the same for every named country. The category shares of world hours (`categories.py`) were not run again with these hours.
 
+## Mexico repaired, and every hours figure with paid leave taken out (2026-12-19)
+
+**The figures in this section were made with the first paid-leave step, which a test later the same day withdrew. The next section has the repaired figures.** The checks of this section were passed as written.
+
+**Every declared check passed.** The declaration is the last section of `DECLARED.md`.
+
+| Id | Check | Result |
+|---|---|---|
+| L0 to L3 | As in the run above | pass: 6 hours rows; bought = worked (7,346.2 billion); 3,430 million people employed; Germany 57.3 billion |
+| M1 | Mexico's factor between 0.98 and 1.00 | **pass:** 0.993 |
+| M2 | World hours between 7,340 and 7,352 billion | **pass:** 7,346 |
+| M3 | World hours for each person a year between 928 and 931 | **pass:** 930 |
+| M4 | United States, gets ÷ works, between 1.78 and 1.83 | **pass:** 1.81 |
+| M5 | Germany 57.3 billion; ratio between 1.95 and 1.98 | **pass:** 57.3 and 1.96 |
+| F1 | Crop hours with suppliers between 1,130 and 1,203 billion | **pass:** 1,161 |
+| F2 | Share of crop hours on "food for people" between 66% and 70% | **pass:** 67.4% |
+| F3 | Hours behind food above the need between 290 and 332 billion | **pass:** 323 |
+| F4 | Hours to grow one person's food energy: Canada 2.5 to 3.5; Africa outside South Africa 184 to 188 | **pass:** 3.1 and 186 |
+| C1 | No category's share of hours worked moves by more than 1.0 point | **pass:** the largest move is 0.2 points (health and social work) |
+| C2 | The ten essentials between 77.5% and 79.5% of the hours behind final purchases | **pass:** 78.4% |
+
+**Inputs.** Measured or published: the Penn World Table hours a worker (all 44 values compared again with the source on 2026-12-19; all match) and the OECD hours a worker for 37 of the 44 countries. A rule of this run: where the two differ by more than 10%, the OECD figure is used. Assumed, as before: one factor for a whole country; the five "rest of" regions keep the table's hours.
+
+**What the second source showed.** For 36 countries the two sources are within 3%. The furthest are Japan (1,652 against 1,607), Australia (1,588 against 1,626) and Canada (1,724 against 1,693). **Mexico: 1,640 in the Penn World Table, 2,246 in the OECD series, 2,262 in the table itself.** Mexico was repaired with the OECD figure. Turkey's Penn World Table figure (1,759 for 2022) agrees with the OECD's (1,732 for 2021).
+
+| Result | With paid leave out and Mexico repaired | Earlier run (Mexico at 1,640) | The table as it is |
+|---|--:|--:|--:|
+| World hours, billion | 7,346 | 7,312 | 7,625 |
+| The 44 named countries, billion | 4,804 | 4,769 | 5,082 |
+| Hours for each person a year | 930 | 925 | 965 |
+| United States: gets, works, ratio | 1,585; 875; 1.81 | 1,565; 875; 1.79 | 1,695; 972; 1.74 |
+| Germany: gets, works, ratio | 1,336; 681; 1.96 | 1,335; 681; 1.96 | 1,538; 900; 1.71 |
+| Crop hours with suppliers, billion | 1,161 | not run | 1,203 |
+| Food for people; feed and by-products; lost; fuel and industry; seed and other, billion | 783; 201; 76; 65; 37 | not run | 815; 206; 78; 67; 38 |
+| All food bought; of it above the need, billion | 1,778; 323 (18.2%) | not run | 1,850; 332 (18%) |
+| Ten countries: unpaid, paid, unpaid ÷ paid | 3,306; 4,087; 0.81 | 3,306; 4,053; 0.82 | 3,306; 4,296; 0.77 |
+
+**In plain words: the repair of Mexico adds 34 billion hours, 0.5% of the world total. Taking paid leave out lowers every hours figure by about 4% and moves no category's share by more than 0.2 points.**
+
+**The scripts.** `categories.py`, `food_hours_per_kcal.py`, `food_chain_rates.py`, `food_hours_by_line.py` and `unpaid_work.py` take `--pwt`, which reads `world_hours_pwt_result.json` and writes `*_pwt_result.json`. The outputs are `CATEGORIES_PWT_RUN.txt`, `FOOD_PWT_RUN.txt`, `FOOD_CHAIN_PWT_RUN.txt`, `FOOD_LINES_PWT_RUN.txt`, `UNPAID_PWT_RUN.txt`, `BUYER_PWT_RUN.txt` and `HOURS_PER_WORKER_RUN.txt`. The script's own checks pass under `--pwt` (K1 to K5, H1 to H4, U1, U2, P1, L5, L6).
+
+**The report's sums.** `check_report_sums.py` re-adds 56 sums that the report states. All 56 hold (`REPORT_SUMS_CHECK.txt`).
+
+**What it does not show.** Whether the OECD figure for Mexico is right. Any second source for China, India, Brazil, Russia, Indonesia, South Africa and Taiwan, which the OECD series does not have. The faults of single rows (US farms, fishing, water supply) stay.
+
+## The test against the national accounts' total hours, and the repaired step (2026-12-19)
+
+**The author asked for a test of the hours against a second kind of source.** The test and its pass rule were written in `DECLARED.md` before the data were read.
+
+**The second source.** Total hours worked and persons employed in the national accounts for 2022: [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10_e/default/table?lang=en) (`nama_10_a10_e`, total economy, domestic concept) for 29 European countries; the OECD productivity database (measures HRSTO and EMP) for 18 countries. Also read: an article of the [UK Office for National Statistics](https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/articles/internationalcomparisonsofproductivityicpmethodologyupdates/labourinputmeasurementsfebruary2021) on the OECD's same-method count, and the [OECD's own caution](https://www.oecd.org/en/data/indicators/hours-worked.html) that its hours levels are unsuitable for comparing countries.
+
+| # | Check | Result |
+|---|---|---|
+| T1 | Germany's total-hours factor between 0.79 and 0.83 | **HELD:** 0.813 (61.5 billion hours against 75.7) |
+| T2 | A factor is supported if it is within 0.03 of the total-hours factor | **NOT SUPPORTED in 18 of 29 European countries** (248 of 402 billion table hours). The step left 84% of the table's hours for the 29; the national accounts' totals are 89%. United States: 0.900 in use, 0.864 by the totals |
+| T3 | The national accounts count more workers than the table in Germany | **HELD:** 45.6 million against 42.7 million |
+
+**The cause.** The first step multiplied the table's hours by (hours a worker of the national accounts ÷ the table's hours a worker). The national accounts' hours a worker belong to the national accounts' own count of workers, which is larger than the table's count in most European countries and smaller in the United States.
+
+**The repaired step.** Corrected hours = hours a worker × the national accounts' count of workers, where that count is within 10% of the table's count (33 countries). Elsewhere the table's count is used (Greece, Luxembourg, Cyprus, Mexico; and China, India, Brazil, Russia, Indonesia, South Africa, Taiwan, whose count was not read). The 10% limit is a rule of the run.
+
+| # | Declared before the run | Result |
+|---|---|---|
+| H1 | Germany's factor between 0.80 and 0.82 | **HELD:** 0.808 |
+| H2 | The United States' factor between 0.855 and 0.875 | **HELD:** 0.865 |
+| H3 | World hours between 7,330 and 7,380 billion | **HELD:** 7,344 |
+| H4 | Peer ratio Germany ÷ United States between 0.80 and 0.85 | **HELD:** 0.815 |
+| H5 | Germany's middle fifth between 930 and 990; the Netherlands' between 1,380 and 1,440 | **HELD:** 935 and 1,388 |
+| H6 | Open: do the French and Swedish methods have an upper edge | France no (capacity 100.1% of wants); Sweden yes (98.8%) |
+| L0 to L3, M1 and every script's own checks | | pass |
+
+| Result | The table as it is | First step (now withdrawn) | **Repaired step** |
+|---|--:|--:|--:|
+| World hours, billion | 7,625 | 7,346 | **7,344** |
+| Germany, billion hours; factor | 75.7 | 57.3; 0.757 | **61.1; 0.808** |
+| United States, billion hours; factor | 331.9 | 298.9; 0.900 | **287.1; 0.865** |
+| Japan, billion hours; factor | 137.2 | 110.8; 0.808 | **113.2; 0.825** |
+| Germany: gets, works, ratio (hours a person a year) | 1,538; 900; 1.71 | 1,336; 681; 1.96 | **1,370; 727; 1.88** |
+| United States: gets, works, ratio | 1,695; 972; 1.74 | 1,585; 875; 1.81 | **1,554; 841; 1.85** |
+| Ten countries: paid hours, billion; unpaid ÷ paid | 4,296; 0.77 | 4,087; 0.81 | **4,078; 0.81** |
+| Germany: unpaid ÷ paid | 1.11 | 1.46 | **1.37** |
+| Crop hours; food above the need, billion | 1,203; 332 | 1,161; 323 | **1,161; 323** |
+
+**In plain words: the world figures do not move. The country figures do. The first step took 5 points too much out of Germany and 4 points too little out of the United States.**
+
+**What it does not show.** Whether the national accounts' count of workers is right for each country. Whether hours a worker can be compared between countries: the OECD says its levels are not made for that, and two official sources differ by 7% to 12% for Sweden, Poland, Austria and Portugal.
+
+## Figures for one person and one day
+
+`per_person_per_day.py` measures nothing new. It reads the saved results above and divides them by people and by the 365 days of a year. It also converts a few published totals (water, energy, materials) to one person and one day; each total is a named constant in the script. No outcome was declared before it, because it is a change of unit. Its three arithmetic checks (D1 to D3) pass: the categories add to each region's total, the world gets what it works, and hours a person × people = 7,344 billion.
+
+| Figure | Result |
+|---|---|
+| World paid work, for each person each day | 2 h 33 min (929 hours a year) |
+| Of it, the ten essentials | 2 h 00 min, 78.5% |
+| For each person in work | 2,141 hours a year, 41 a week |
+| Germany: gets and works, each person each day | 3 h 45 min and 2 h 00 min |
+| India: gets and works | 2 h 11 min and 2 h 32 min |
+| Ten countries, each adult each day: unpaid and paid work | 2 h 48 min and 3 h 27 min |
+| The ten countries' paid hours with paid leave taken out | 4,078 billion (4,296 in the table as it is) |
+| Germany, each adult each day: unpaid and paid | 3 h 09 min and 2 h 18 min |
+| Missing teachers and health workers (55 million) | 1 worker in 62 |
+
+The full output is `PER_DAY_RUN.txt`. The paper that uses it is `02-research/Report_essentials-for-readers.md`.
+
+**A limit.** The paid hours for each adult use the paid-leave factors. Mexico's factor uses the OECD figure.
+
 ## What it does not show
 
 1. **Hours needed, as one figure.** The run gives hours for each kilocalorie by region. The hours that the needed food takes depend on which method is used.
@@ -257,6 +364,9 @@ python unpaid_work.py                  # unpaid work by country; --test for U1, 
 python -I hours_by_buyer.py            # paid hours by buying region; --test for P1 to P4
 python hours_per_worker.py             # about 4 minutes; writes world_hours_pwt_result.json; --test for L0 to L4
 python -I hours_by_buyer.py --pwt      # the same table with leave taken out; --test for P1, L5, L6
+python per_person_per_day.py           # figures for one person and one day, from the saved results; --test for D1 to D3
+python food_hours_per_kcal.py --pwt    # the food scripts, categories.py and unpaid_work.py take --pwt: hours with paid leave taken out
+python check_report_sums.py            # re-adds 56 sums that the report states
 ```
 
 No random numbers are used, so there is no seed. Outputs: `WORLD_HOURS_RUN.txt`, `CATEGORIES_RUN.txt`, `FOOD_RUN.txt`, `FOOD_CHAIN_RUN.txt`.

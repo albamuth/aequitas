@@ -1,8 +1,9 @@
 # Report: the essentials of life. What is needed, what is made, what is lost
 
-**Version:** 0.8
-**Date:** 2026-12-18
+**Version:** 0.13
+**Date:** 2026-12-19
 **Type:** synthesis report
+**For general readers:** [The work behind the essentials of life](Report_essentials-for-readers.md) gives the main results as a paper, in figures for one person and one day.
 **Evidence:** [Data: the work behind essentials](Data_essentials-labour-by-category.md) (hours and food, measured here) · [Data: evidence tables](Data_essentials-evidence-tables.md) (the other categories: collected by search helpers, then checked source by source) · the runs in [`06-simulation/essentials-by-category/`](../06-simulation/essentials-by-category/RESULTS.md)
 
 ## Contents
@@ -40,46 +41,46 @@ The report takes each essential of life in turn. For each one it sets five thing
 
 **A figure marked S must be checked before it is used anywhere else.**
 
-**How far the checking has gone (2026-12-18).**
+**How far the checking has gone (2026-12-19).**
 
 | Essential | State of the evidence | Figures still marked S |
 |---|---|---|
-| Food | Measured here | The average need of 2,353 kilocalories |
+| Food | Measured here; loss and waste read | The average need of 2,353 kilocalories. The publisher's website refused. A second study, which was read, uses 2,342 |
 | Clothing | EU and US figures read; world figures weak | Fewer wears (36%); recycled share |
-| Housing and buildings | Checked | The share of floor that is homes (77%); "96,000 homes a day" |
+| Housing and buildings | Checked | The share of floor that is homes (77%, now seen in two search summaries); "96,000 homes a day"; construction workers in the world |
 | Water | Checked | None |
 | Sanitation | Checked | None |
 | Medical care | Checked | None |
-| Education | Checked | None |
-| Transport | Use rates checked; world totals not found | Vehicles in use; world travel distance; people far from a road (a 2006 figure) |
-| Energy | Checked | World final energy (over 450); 15 gigajoules a person. Two rounds of search did not find them on a readable page |
+| Education | Checked | The number of teachers in the world (93.7 million) |
+| Transport | Use rates checked; vehicles in use read on a secondary page | World travel distance (44 trillion passenger-kilometres in 2015); people far from a road (a 2006 figure) |
+| Energy | Checked; world final energy read on a secondary page | 15 gigajoules a person; the split of final energy by use |
 | Materials and mining | Checked or measured | None |
 
 ## 2. The short version
 
-**The world, 2022 to 2024.** 8.0 billion people. 7,625 billion hours of paid work a year in the hours table (M). With paid leave and holidays taken out for the 44 countries that the table names, the figure is 7,312 billion (M, section 16). The shares in the table below use the hours table as it is.
+**The world, 2022 to 2024.** 8.0 billion people. 7,344 billion hours of paid work a year (M). That is 929 hours for each person, or 2 hours 33 minutes a day. The figure is the hours table with paid leave and holidays taken out for the 44 countries that the table names (section 16). The table as it is gives 7,625 billion. **Every hours figure in this report uses the hours with paid leave taken out.**
 
 | Essential | Made, against the need | Who goes without | Largest leak found | Paid hours behind it, share of world hours (M) |
 |---|---|---|---|---|
-| **Food** | Crops hold 2.3 times the energy people need (M) | Not counted here | 27% of crop energy is fed to animals and 13% goes to fuel and industry (M). 650 of 3,003 kilocalories at the shop are above the need (M) | 28% with restaurants |
+| **Food** | Crops hold 2.3 times the energy people need (M) | 673 million people went hungry in 2024 (R) | 27% of crop energy is fed to animals and 13% goes to fuel and industry (M). 650 of 3,003 kilocalories at the shop are above the need (M). 19% of the food available to consumers is thrown away (R) | 28% with restaurants |
 | **Clothing** | 132 million tonnes of fibre, 16.5 kg for each person (R). No need in kilograms was found | Not counted | The EU buys 19 kg a person a year and throws away 16 (R). 4% to 9% of EU textiles are destroyed unused (R) | 4.1% |
 | **Housing and buildings** | 34 square metres of floor for each person in all buildings (R); about 26 of it is homes (S). One study sets 15 of home floor for a decent life (R) | 3.4 billion people with inadequate housing (R) | Empty homes: 13.8% in Japan, 9.7% in the United States, 4.3% in Germany (R) | 17% (all construction and real estate) |
-| **Water** | More than 4,000 cubic kilometres withdrawn (R). Home needs at 50 to 100 litres a day are 146 to 292 (R) | 2.1 to 2.2 billion without safe drinking water (R) | Towns lose 30% of piped water (R). Farms take about 70% of withdrawals (R) | 0.03% (looks too low) |
+| **Water** | More than 4,000 cubic kilometres withdrawn (R). Home needs at 50 to 100 litres a day are 146 to 292 (R) | 2.1 to 2.2 billion without safe drinking water (R) | Towns lose 30% of piped water (R). Farms take about 70% of withdrawals (R) | 0.02% (looks too low) |
 | **Sanitation** | 56% of household wastewater safely treated (R) | 3.4 billion without safe sanitation (R) | | 0.1% |
-| **Medical care** | 44 million doctors, nurses and midwives (R). One WHO-linked study counts a need of almost 53 million by 2030 (R) | 4.6 billion without essential services (R) | 78% of nurses work where 49% of people live (R). Rich countries have 6.5 times the health workers a person of poor ones (R) | 5.3% |
+| **Medical care** | 44 million doctors, nurses and midwives (R). One WHO-linked study counts a need of almost 53 million by 2030 (R) | 4.6 billion without essential services (R) | 78% of nurses work where 49% of people live (R). Rich countries have 6.5 times the health workers a person of poor ones (R) | 5.1% |
 | **Education** | 44 million teachers missing (R) | 272 million children and youth out of school; 754 million adults who cannot read (R) | 9% of primary teachers leave each year (R) | 5.4% |
 | **Transport** | Not counted against a need | About 1 billion rural people far from an all-season road (S, old) | A US car carries 1.5 people (R). EU lorries drive 20% of their kilometres empty (R). A car in England is driven 4% of the time (R) | 12.7% |
 | **Energy** | 600 exajoules of energy supply (R). One study sets 156 of final energy for a decent life for all (R) | 666 million without electricity; 2.1 billion without clean cooking (R) | The United States rejects 66% of its energy as waste heat (R) | 2.0% (energy industries) |
-| **Materials** | 100 billion tonnes extracted (M); the UN says 106 (R). One study sets 6 tonnes a person, 48 billion in all, for a decent life (R) | | 6.9% of materials are recycled (R) | 5.8% (mining and materials industries) |
+| **Materials** | 100 billion tonnes extracted (M); the UN says 106 (R). One study sets 6 tonnes a person, 48 billion in all, for a decent life (R) | | 6.9% of materials are recycled (R) | 5.7% (mining and materials industries) |
 
 **Six things the report shows.**
 
 1. **In food, energy and materials the world makes about twice the amount that the published "decent life" studies ask for.** Food: 2.3 times (measured). Materials: 100 against 48 billion tonnes. Home floor: about 26 against 15 square metres a person. The last two rest on one study, read in its university's press release.
 2. **Billions of people are below the need all the same.** 3.4 billion with inadequate housing, 3.4 billion without safe sanitation, 4.6 billion without essential health services.
-3. **Where the gap is workers, the gap is small in hours.** The world lacks 44 million teachers and 11 million health workers. At a full-time year of 2,000 hours that is 110 billion hours, or 1.4% of the world's paid hours. The food that reaches a shop above the need has 332 billion hours behind it.
-4. **The listed essentials have 79% of the world's paid hours behind them.** The other 21% is in section 15.
-5. **Rich countries get far more work than they do.** A person in the United States gets goods and services with 1,565 hours of paid work in them each year. The country works 875 hours for each person. For Germany the figures are 1,335 and 681. For India they are 798 and 923 (M, section 13).
-6. **Unpaid care and housework is almost as large as paid work.** In ten large countries it is 3,306 billion hours a year beside 4,296 billion paid hours. Women do 57% to 88% of it (M and R, section 14).
+3. **Where the gap is workers, the gap is small in hours.** The world lacks 44 million teachers and 11 million health workers. At a full-time year of 2,000 hours that is 110 billion hours, or 1.5% of the world's paid hours. Counted in workers it is 1 worker in 62. The food that reaches a shop above the need has 323 billion hours behind it.
+4. **The listed essentials have 78% of the world's paid hours behind them.** The other 22% is in section 15.
+5. **Rich countries get far more work than they do.** A person in the United States gets goods and services with 1,554 hours of paid work in them each year. The country works 841 hours for each person. For Germany the figures are 1,370 and 727. For India they are 798 and 923 (M, section 13).
+6. **Unpaid care and housework is almost as large as paid work.** In ten large countries it is 3,306 billion hours a year beside 4,078 billion paid hours. Women do 57% to 88% of it (M and R, section 14).
 
 **What the report cannot say yet:** one total for "the hours the essentials need". Section 16 says why, and what is missing.
 
@@ -104,21 +105,30 @@ The report takes each essential of life in turn. For each one it sets five thing
 | Food that reaches the shop | 3,003 | |
 | Above the need of 2,353 | 650 | |
 
-**Work.** Crop hours with suppliers: 1,203 billion (M). The share on each line uses three conventions that are not measurements; the data note lists them.
+**Work.** Crop hours with suppliers: 1,161 billion (M). The share on each line uses three conventions that are not measurements; the data note lists them.
 
 | Line | Billion hours | Share of crop hours | Share of crop energy |
 |---|--:|--:|--:|
-| Food for people | 815 | 68% | 44% |
-| Animal feed and by-products | 206 | 17% | 34% |
-| Lost between field and shop | 78 | 6.5% | 5% |
-| Fuel and industry | 67 | 5.5% | 14% |
-| Seed and other | 38 | 3% | 3% |
+| Food for people | 783 | 67% | 44% |
+| Animal feed and by-products | 201 | 17% | 34% |
+| Lost between field and shop | 76 | 6.5% | 5% |
+| Fuel and industry | 65 | 5.6% | 14% |
+| Seed and other | 37 | 3% | 3% |
 
-- Animal farms: 463 billion hours more. Fishing: 277 billion (this row looks too high).
-- All food bought, from farm to shop: 1,850 billion hours. Food above the need: 332 billion of them, 18%.
-- Growing one person's food energy for a year takes 3 hours of work in Canada and 187 in Africa outside South Africa. The method decides the hours.
+- Animal farms: 451 billion hours more. Fishing: 268 billion (this row looks too high).
+- All food bought, from farm to shop: 1,778 billion hours. Food above the need: 323 billion of them, 18%.
+- Growing one person's food energy for a year takes 3 hours of work in Canada and 186 in Africa outside South Africa. The method decides the hours.
 
-**Limits.** "Above the need" is food thrown away plus food eaten beyond the need. Pet food is not a line in any source read.
+**Who goes without.** About 673 million people, 8.2% of the world, experienced hunger in 2024; the range is 638 to 720 million. About 2.3 billion, 28.0%, had moderate or severe food insecurity. In Africa more than 20% of people faced hunger, 307 million (R: [WHO and four other United Nations agencies, July 2025](https://www.who.int/news/item/28-07-2025-global-hunger-declines-but-rises-in-africa-and-western-asia-un-report), on The State of Food Security and Nutrition in the World 2025).
+
+**Lost and thrown away.**
+
+- **Between the farm and the shop:** 13.3% of the food produced is lost, 1.31 billion tonnes a year. The share is 23% in sub-Saharan Africa and 10% in North America and Europe (R: [FAO, September 2025](https://www.fao.org/statistics/highlights-archive/highlights-detail/on-the-international-day-of-awareness-of-food-loss-and-waste--learn-how-fao-is-leveraging-data-to-save-food-and-advance-the-2030-agenda/en)).
+- **At shops, restaurants and homes:** 1.05 billion tonnes of food were thrown away in 2022, which is 19% of the food available to consumers. Homes threw away 631 million tonnes, food service 290 and shops 131. A person throws away 79 kilograms a year at home. Inedible parts such as bones and peel are in the count (R: [UN News, March 2024](https://news.un.org/en/story/2024/03/1148036), on the UNEP Food Waste Index Report 2024). The whole 1.05 billion tonnes is 360 grams for each person each day.
+- **Thrown away, against eaten beyond the need.** One study splits the food energy that reaches consumers, for 2011. Consumers got 30.6 exajoules, ate 28.0 and needed 25.1. So consumers threw away 2.6 exajoules, 8.6% of what reached them, and ate 2.9 beyond the need, 10.3% of what they ate. Of the 5.5 exajoules above the need, 47% was thrown away and 53% was eaten (R: [Alexander and others 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5437836), Table 1). The study uses a need of 2,342 kilocalories a person a day, which is within 0.5% of the 2,353 used here.
+- **Pet food:** about 49 million hectares of farmland grow the dry food of the world's cats and dogs (R, read by a search helper: [University of Edinburgh](https://www.ed.ac.uk/news/2020/area-twice-size-of-uk-needed-to-feed-worlds-pets), on Alexander and others 2020). No share of crops or of food energy was found.
+
+**Limits.** This report's own count of food "above the need" is food thrown away plus food eaten beyond the need. Only the 2011 study above separates the two. Pet food is not a line in the food balance sheets.
 
 ## 4. Clothing
 
@@ -141,27 +151,27 @@ The report takes each essential of life in turn. For each one it sets five thing
 
 - **Destroyed before anybody used it:** 4% to 9% of textile products put on the EU market, 264,000 to 594,000 tonnes a year (R).
 - **Online returns:** 22% to 44% of returned clothing in the EU never reaches a new buyer (R).
-- **Recycling:** 7.6% of fibre is recycled, mostly from plastic bottles. Under 1% of fibre comes from old textiles (S).
-- **Use:** clothing production doubled in 15 years (R: [Ellen MacArthur Foundation](https://www.ellenmacarthurfoundation.org/a-new-textiles-economy)). A garment is worn 36% fewer times than 15 years before (S, the same report).
+- **Recycling:** 7.6% of fibre is recycled, mostly from plastic bottles. Under 1% of fibre comes from old textiles (S). Recycled polyester was 9.3 million tonnes in 2024, and recycled cotton 0.3 million tonnes, 1% of cotton (R, read by a search helper in the trade report above).
+- **Use:** clothing production doubled in 15 years (R: [Ellen MacArthur Foundation](https://www.ellenmacarthurfoundation.org/a-new-textiles-economy)). A garment is worn 36% fewer times than 15 years before (S: the foundation's web page has the doubling of production and does not have this figure).
 
 **A worked example.** A person in the EU buys 19 kg of textiles a year and throws away 16 kg. So for each 6 kg that come in, 5 kg go out in the same year. The stock of clothing in the home hardly grows. Almost all of what is made replaces something that was thrown away.
 
 **Three famous figures that this report does not use.** "100 billion garments a year", "92 million tonnes of textile waste" and "30% of clothing is never sold" each go back to one estimate with no method that can be checked. The evidence tables say where each one comes from.
 
-**Work (M).** Fibres, textiles, apparel and leather: 278 billion hours worked, 313 billion behind what final buyers bought, 4.1% of world hours, 39 hours for each person each year. Fibre crops (cotton and others): 69 billion hours with suppliers. The ILO counts over 90 million workers in textiles and clothing, mostly women (R: [ILO brief, 2025](https://www.ilo.org/publications/decent-work-challenges-and-opportunities-textiles-and-clothing-sector)).
+**Work (M).** Fibres, textiles, apparel and leather: 269 billion hours worked, 302 billion behind what final buyers bought, 4.1% of world hours, 38 hours for each person each year. Fibre crops (cotton and others): 64 billion hours with suppliers. The ILO counts over 90 million workers in textiles and clothing, mostly women (R: [ILO brief, 2025](https://www.ilo.org/publications/decent-work-challenges-and-opportunities-textiles-and-clothing-sector)).
 
-**Who gets the clothing work (M).** Hours of paid work behind the clothing, shoes and textiles that one person gets in a year: Germany 122, United States 111, European Union 83, Japan 56, Brazil 44, India 41, China 39, Indonesia 14, Africa outside South Africa 12. The world average is 40.
+**Who gets the clothing work (M).** Hours of paid work behind the clothing, shoes and textiles that one person gets in a year: Germany 117, United States 106, European Union 79, Japan 53, Brazil 43, China 40, India 36, Indonesia 14, Africa outside South Africa 12. The world average is 38.
 
 **Work on each line, European Union.** One convention: the hours go with the kilograms.
 
 | Line | Kilograms a person a year (R) | Hours of work a person a year |
 |---|--:|--:|
-| Bought | 19 | 83 (M) |
-| For each kilogram | 1 | 4.4 |
-| Thrown away | 16 | 70 |
+| Bought | 19 | 79 (M) |
+| For each kilogram | 1 | 4.2 |
+| Thrown away | 16 | 67 |
 | Destroyed before anybody used it (4% to 9% of products) | 0.8 to 1.7 | 3 to 7 |
 
-**In plain words.** Each person in the EU gets textiles with 83 hours of work in them every year. 70 of those hours replace textiles that were thrown away the same year. For all 449 million people that is 31 billion hours a year.
+**In plain words.** Each person in the EU gets textiles with 79 hours of work in them every year. 67 of those hours replace textiles that were thrown away the same year. For all 449 million people that is 30 billion hours a year.
 
 **Water (M).** Textile and clothing factories withdraw 26 cubic kilometres of water a year.
 
@@ -176,7 +186,7 @@ The report takes each essential of life in turn. For each one it sets five thing
 **Made.**
 
 - **World building floor area: 273 billion square metres in 2024** (R: [UNEP press release](https://www.eco-business.com/press-releases/climate-action-key-to-affordable-housing-but-buildings-decarbonisation-stalls/) on the Global Status Report for Buildings and Construction 2025-2026). **This is every kind of building: homes, offices, shops, schools and the rest.** It is 34 square metres for each person.
-- **Homes alone: about 210 billion square metres, 26 for each person.** This uses a share of 77% for homes, which was seen in a search summary only (S).
+- **Homes alone: about 210 billion square metres, 26 for each person.** This uses a share of 77% for homes, which was seen only in search summaries of the report's key messages (S). The report's own website refused.
 - **Built each day: 12.7 million square metres** (R, the same release). That is 4.6 billion square metres a year.
 - **Living space a person:** Germany 49.2 square metres (R: [Destatis](https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/09/PD25_336_31231.html)), China 41.7 (R, secondary: [Yicai](https://www.yicaiglobal.com/news/chinese-have-more-elbow-room-at-home-than-a-decade-ago-nbs-data-show), from the 2020 census). A new US single-family home has 199 square metres (R: [US Census](https://www.census.gov/construction/chars/highlights.html)).
 - **Cement: 4.0 billion tonnes in 2024**, of which China 1.9 billion (R: [US Geological Survey](https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-cement.pdf)). Sand, gravel and stone extracted: 47 billion tonnes (M).
@@ -198,24 +208,25 @@ The report takes each essential of life in turn. For each one it sets five thing
 | United States, 2020 | More than 4.3 million are holiday or seasonal homes | 9.7% | R: [US Census](https://www.census.gov/library/stories/2023/05/vacant-seasonal-housing.html) |
 | Germany, 2022 | 1.9 million | 4.3% | R: [Destatis](https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html) |
 
+- China, all homes: experts put the empty homes at 65 to 80 million in 2023 (R, read by a search helper: [Fortune](https://fortune.com/2023/09/25/china-housing-crisis-how-many-vacant-homes-evergrande-country-garden/), citing the New York Times).
 - US offices: 18.2% empty in late 2026 (R: [CBRE](https://www.cbre.com/insights/figures/q3-2026-us-office-market-report)).
 - EU: 33% of people live in homes with spare rooms, and 17% in overcrowded homes (R: [Eurostat](https://ec.europa.eu/eurostat/web/interactive-publications/housing-2025)).
 
-**Work (M).** Construction of every kind: 692 billion hours worked, 1,177 billion behind what was bought, 15.4% of world hours. Real estate services: 130 billion, 1.7%. The table does not separate homes from offices, roads and factories.
+**Work (M).** Construction of every kind: 661 billion hours worked, 1,133 billion behind what was bought, 15.4% of world hours. Real estate services: 126 billion, 1.7%. The table does not separate homes from offices, roads and factories.
 
 **Who gets the building work (M).** Hours of paid work behind the construction and real estate services that one person gets in a year, beside the share of homes that are empty (R, the table above):
 
 | Place | Hours a person a year | Empty homes |
 |---|--:|--:|
-| China | 288 | 22.0% in cities |
-| Japan | 248 | 13.8% |
-| United States | 220 | 9.7% |
-| India | 214 | not found |
-| Germany | 166 | 4.3% |
-| European Union | 143 | |
-| Brazil | 95 | |
+| China | 296 | 22.0% in cities |
+| Japan | 219 | 13.8% |
+| United States | 201 | 9.7% |
+| India | 191 | not found |
+| Germany | 145 | 4.3% |
+| European Union | 129 | |
+| Brazil | 93 | |
 | Africa outside South Africa | 71 | |
-| World | 165 | |
+| World | 159 | |
 
 The two places that put the most work into building for each person, China and Japan, also have the largest shares of empty homes. The hours behind the empty homes cannot be counted, because the table does not separate homes from other building.
 
@@ -229,7 +240,7 @@ The two places that put the most work into building for each person, China and J
 
 **Not confirmed.** UN-Habitat's "96,000 homes a day" (its website refused). The split of new floor area between homes and other buildings (3.4 and 1.3 billion square metres, S).
 
-**Not found.** A world count of empty homes. The share of construction hours that goes to homes.
+**Not found.** A world count of empty homes. The share of construction hours that goes to homes. A published minimum floor area: the European Union's crowding standard counts rooms and not square metres (R, read by a search helper: [Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Overcrowding_rate)). Construction has about 220 million workers, 7% of world employment (S: an OECD report that cites the ILO).
 
 ## 6. Water
 
@@ -261,7 +272,7 @@ The two places that put the most work into building for each person, China and J
 - **Irrigation:** the crop needs about 56% of the water withdrawn for it. The FAO says the rest can return to rivers, so it is not all lost (R: [FAO AQUASTAT](https://www.fao.org/aquastat/en/data-analysis/irrig-water-use/irrig-water-withdrawal/)).
 - **Wells:** irrigation takes 820 cubic kilometres of groundwater a year, and aquifers lose 250 cubic kilometres of stored water a year (R, the FAO page above).
 
-**Work (M).** Water collection and supply: 0.7 billion hours in the table. This looks far too low. Water work is probably filed under construction and public administration, and the unpaid hours of fetching water are outside the table.
+**Work (M).** Water collection and supply: 0.6 billion hours in the table. This looks far too low. Water work is probably filed under construction and public administration, and the unpaid hours of fetching water are outside the table.
 
 **Not found.** The world's hours of fetching water. The workers in water supply.
 
@@ -283,7 +294,7 @@ The two places that put the most work into building for each person, China and J
 
 **Cost of reaching everyone.** About 114 billion dollars a year for safely managed water and sanitation together, in a range of 74 to 116 billion. Basic service for all would take 28 billion (R: [World Bank, on Hutton and Varughese 2016](https://blogs.worldbank.org/en/water/can-we-really-put-price-meeting-global-targets-drinking-water-and-sanitation)). This is the only figure found, and it is in money.
 
-**Work (M).** Waste and sewage treatment: 13 billion hours, 0.2% of world hours.
+**Work (M).** Waste and sewage treatment: 11 billion hours, 0.2% of world hours.
 
 **Not found.** The workers or the hours needed to reach everybody.
 
@@ -310,7 +321,7 @@ The two places that put the most work into building for each person, China and J
 
 **Where they are.** High-income countries have 6.5 times the health workers for each person that low-income countries have (R, Boniol). 78% of nurses work in countries that hold 49% of the world's people (R, WHO).
 
-| Place, 2022 | Doctors for each 1,000 people | Nurses and midwives for each 1,000 people | Together |
+| Place, latest year from 2020 to 2023 | Doctors for each 1,000 people | Nurses and midwives for each 1,000 people | Together |
 |---|--:|--:|--:|
 | Germany | 4.53 | 12.25 | 16.8 |
 | United States | 3.68 | 13.38 | 17.1 |
@@ -320,7 +331,7 @@ The two places that put the most work into building for each person, China and J
 | Ethiopia | 0.14 | 1.22 | 1.4 |
 | The threshold | | | 4.45 |
 
-(R, read by a search helper in the [World Bank data service](https://api.worldbank.org/v2/country/USA;DEU;IND;NGA;ETH;WLD/indicator/SH.MED.PHYS.ZS?format=json&date=2015:2024&per_page=200).) The world average is above the threshold. India, Nigeria and Ethiopia are at half of it or less. Germany and the United States have almost four times the threshold.
+(R, read by a search helper in the [World Bank data service](https://api.worldbank.org/v2/country/USA;DEU;IND;NGA;ETH;WLD/indicator/SH.MED.PHYS.ZS?format=json&date=2015:2024&per_page=200).) **Read again on 2026-12-19** on [Our World in Data](https://ourworldindata.org/grapher/physicians-per-1000-people), which shows the same World Bank series: every figure in the table matches. The doctors figures for Nigeria and Ethiopia are for 2023. The world average is above the threshold. India, Nigeria and Ethiopia are at half of it or less. Germany and the United States have almost four times the threshold.
 
 **Who goes without.**
 
@@ -333,7 +344,7 @@ The two places that put the most work into building for each person, China and J
 - About 25% of US health spending was wasteful: 760 to 935 billion dollars a year, of which administration about 266 billion (R, read by a search helper in the abstract of [Shrank and others 2019](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31589283&resultType=core&format=json)).
 - See also [Data: health care](Data_waste-health-care.md).
 
-**Work (M).** Health and social work: 279 billion hours worked, 401 billion with suppliers, 5.3% of world hours. At 2,000 hours a year, 279 billion hours are about 140 million full-time workers. That is more than twice the 65 million health workers, because the row also holds social work and care homes.
+**Work (M).** Health and social work: 257 billion hours worked, 374 billion with suppliers, 5.1% of world hours. At 2,000 hours a year, 257 billion hours are about 129 million full-time workers. That is more than twice the 65 million health workers, because the row also holds social work and care homes.
 
 **A worked example.** 15 million missing health workers at 2,000 hours a year is 30 billion hours. That is 0.4% of the world's paid hours.
 
@@ -346,7 +357,7 @@ The two places that put the most work into building for each person, China and J
 **Made (R: [UN, Sustainable Development Goals Report 2025, Goal 4](https://unstats.un.org/sdgs/report/2025/Goal-04/)).**
 
 - Children who finish school, 2024: 88% finish primary, 78% lower secondary, 60% upper secondary. In 2015 it was 85%, 74% and 53%.
-- Pupils for each primary teacher, 2024: world 23.0; sub-Saharan Africa 39.2; low-income countries 39.8; high-income countries 13.7; European Union 12.2; Ethiopia 47.0; India 27.6; United States 13.2 (R, read by a search helper in the [World Bank data service](https://api.worldbank.org/v2/country/SSF;ECS;EUU;LIC;LMC;UMC;HIC/indicator/SE.PRM.ENRL.TC.ZS?format=json&date=2019:2024&per_page=200)). The number of teachers in the world was not found.
+- Pupils for each primary teacher, 2024: world 23.0; sub-Saharan Africa 39.2; low-income countries 39.8; high-income countries 13.7; European Union 12.2; Ethiopia 47.0; India 27.6; United States 13.2 (R, read by a search helper in the [World Bank data service](https://api.worldbank.org/v2/country/SSF;ECS;EUU;LIC;LMC;UMC;HIC/indicator/SE.PRM.ENRL.TC.ZS?format=json&date=2019:2024&per_page=200)). The number of teachers in the world: 93.7 million in 2019, of them 32.6 million in primary and 36.4 million in secondary schools (S: a search summary of the Teacher Task Force data page; the page refused). **A second series was read on 2026-12-19,** pupils for each qualified primary teacher: world 25.8, sub-Saharan Africa 51.6, low-income countries 50.3, high-income countries 14.3 (R: [Our World in Data](https://ourworldindata.org/grapher/pupil-teacher-ratio-for-primary-education-by-country), 2024). The World Bank data service did not answer on that day, so the plain ratios above were not read a second time.
 
 **Who goes without.**
 
@@ -358,7 +369,7 @@ The two places that put the most work into building for each person, China and J
 - The share of primary teachers who leave each year rose from 4.6% in 2015 to 9.1% in 2022 (R, UN News).
 - 58% of primary pupils reach the minimum level in reading, and 44% in mathematics (R, the UN report, for 2019). So a large part of the schooling that is given does not teach a child to read.
 
-**Work (M).** Education: 347 billion hours worked, 408 billion with suppliers, 5.4% of world hours.
+**Work (M).** Education: 333 billion hours worked, 394 billion with suppliers, 5.4% of world hours.
 
 **A worked example.** 44 million teachers at 2,000 hours a year is 88 billion hours, 1.2% of the world's paid hours.
 
@@ -371,7 +382,7 @@ The two places that put the most work into building for each person, China and J
 **Made.**
 
 - Vehicles made: 92.7 million in the world in 2024 and 96.4 million in 2025 (R, read by a search helper: [OICA](https://oica.net/?p=17386)). By country in 2024: China 31.3 million, the United States 10.6 million, Japan 8.2 million, India 6.0 million (R: [OICA](https://www.oica.net/production-statistics/)).
-- Vehicles in use: about 1.5 billion (S, weak source).
+- Vehicles in use: 1.4 billion in 2019, an estimate of the publisher Ward's (R, secondary: [Wikipedia](https://en.wikipedia.org/wiki/Motor_vehicle)). That is one vehicle for each 6 people. The same page gives 1.55 billion for 2023 and credits the makers' body OICA, with no citation.
 
 **Unused capacity.**
 
@@ -386,11 +397,11 @@ The two places that put the most work into building for each person, China and J
 
 **Who goes without.** About 6 in 10 city people have public transport within walking distance, and about 4 in 10 in the least developed countries (R, read by a search helper: [UN, Goal 11](https://sdgs.un.org/goals/goal11)). About 1 billion rural people lived more than 2 kilometres from an all-season road in 2006; no newer world figure was found (S).
 
-**Work (M).** Transport services 334 billion hours, vehicles made 315, vehicle sale, repair and fuel retail 318. Together 967 billion, 12.7% of world hours. Making vehicles alone takes as many hours as all clothing.
+**Work (M).** Transport services 317 billion hours, vehicles made 305, vehicle sale, repair and fuel retail 309. Together 931 billion, 12.7% of world hours. Making vehicles alone takes as many hours as all clothing.
 
 **A worked example.** A car with five seats that carries 1.5 people uses 30% of its seats. It is driven 4% of the time. So a seat is in use for about 1% of the car's life. The five seats are an assumption about the car; 1.5 is a US figure and 4% is a figure for England.
 
-**Not found.** World travel in passenger-kilometres and freight in tonne-kilometres. A count of vehicles in use from the makers' own body. The hours of transport workers by mode.
+**Not found.** World travel in passenger-kilometres and freight in tonne-kilometres: a search summary of the ITF Transport Outlook 2019 gives 44 trillion passenger-kilometres for 2015 (S); the report is a file that was not read. Land transport has more than 60 million direct jobs (R, read by a search helper: [ILO, 2020](https://www.ilo.org/resource/news/greening-transport-sector-post-covid-19-recovery-could-create-15-million)). A count of vehicles in use from the makers' own body. The hours of transport workers by mode.
 
 ## 11. Energy
 
@@ -401,13 +412,14 @@ The two places that put the most work into building for each person, China and J
 **Need.**
 
 - **156 exajoules of final energy a year gives a decent life to everybody** (R: [Kikstra and others 2021](https://iopscience.iop.org/article/10.1088/1748-9326/ac1c27), the abstract). The need for one person differs by up to a factor of four between countries, with climate, cities, diet and transport. Transport is the largest part.
+- **What the study counts as decent living** (R, the body of the same paper): enough calories by the FAO's minimum requirement, a clean cook stove and a refrigerator; a durable home with enough space, heating and cooling equipment, and clothing; water and sanitation; health care and schooling; a mobile telephone and a television in each household; 23.4 kilometres of motorised travel a person a day, the average for daily life in Japan. Earlier studies with similar lists found 13 to 40 gigajoules a person a year.
 - Building what is missing would take 290 exajoules once, which the paper says is less than three quarters of one year of the world's final energy (R, the same abstract).
 - A second study finds that final energy in 2050 could be at the level of the 1960s with a population three times larger, if the best technology is used everywhere and consumption comes down to sufficiency for everybody (R: [Millward-Hopkins and others 2020](https://eprints.whiterose.ac.uk/165448/), the abstract). The university's own news page says this is less than 40% of today's global energy, for 10 billion people (R, read by a search helper: [University of Leeds](https://climate.leeds.ac.uk/news/decent-living-for-all-does-not-have-to-cost-the-earth/)). Its figure of about 15 gigajoules a person a year was seen in a summary only (S).
 
 **Made.**
 
 - **World energy supply: 166,754 terawatt-hours in 2025, which is 600 exajoules** (R: [Our World in Data](https://ourworldindata.org/grapher/energy-mix?tab=table&time=latest&country=~OWID_WRL&tableFilter=selection&source=total&metric=total), from the Energy Institute Statistical Review 2026). Wood and dung burned at home are not in it.
-- World final energy: over 450 exajoules in 2024 (S: the International Energy Agency; its website refused).
+- **World final energy: 418 exajoules in 2019, which is 69% of the supply of 606** (R, secondary: [Wikipedia](https://en.wikipedia.org/wiki/World_energy_supply_and_consumption), citing the International Energy Agency's Key World Energy Statistics 2021; the agency's own website refused). So 31% of the supply is used up by power plants and the energy industry before it reaches a user.
 
 | Place | Energy supply a person a year, gigajoules (R, the same source, 2025) |
 |---|--:|
@@ -417,7 +429,7 @@ The two places that put the most work into building for each person, China and J
 | World | 73 |
 | India | 27 |
 
-**So the decent-life need is about a third of the final energy the world uses now** (156 of over 450). The 450 is an S figure. The paper's own sentence, which was read, says the same thing in another way.
+**So the decent-life need is 37% of the final energy the world used in 2019** (156 of 418). The study's own sentence says the same thing in another way: 290 exajoules are less than three quarters of a year's final energy, so a year's final energy is more than 387.
 
 **Lost.**
 
@@ -429,11 +441,11 @@ The two places that put the most work into building for each person, China and J
 
 **Who goes without (R: [WHO, joint news release, June 2025](https://www.who.int/news/item/25-06-2025-energy-access-has-improved--yet-international-financial-support-still-needed-to-boost-progress-and-address-disparities)).** 666 million people have no electricity; 85% of them live in sub-Saharan Africa. About 2.1 billion cook with polluting fuels.
 
-**Work (M).** Coal, oil and gas extraction 53 billion hours; refining 26; electricity, gas and heat 71. Together 150 billion, 2.0% of world hours. Energy is small in hours and large in material: 16 billion tonnes of fossil fuels a year (M).
+**Work (M).** Coal, oil and gas extraction 52 billion hours; refining 26; electricity, gas and heat 69. Together 147 billion, 2.0% of world hours. Energy is small in hours and large in material: 16 billion tonnes of fossil fuels a year (M).
 
 **A worked example.** An American has 270 gigajoules of energy supply a year. Two thirds are rejected, so about 90 do useful work. A person in India has 27 in all. The decent-life studies ask for 15 to 20 of final energy.
 
-**Not found.** The world's final energy from a page that could be read. The split of world final energy between homes, transport and industry. The world's share of rejected energy.
+**Not found.** The split of world final energy between homes, transport and industry on a page that could be read. A search summary of the UN Energy Statistics Yearbook 2022 gives industry 131, transport 97, other uses 140 and non-energy use 43 exajoules, 412 in all (S). The world's share of energy rejected at the end use.
 
 ## 12. Materials and mining
 
@@ -456,7 +468,7 @@ The two places that put the most work into building for each person, China and J
 - **Electronic waste:** 62 million tonnes in 2022, 22.3% collected and recycled. The metals in it are worth 91 billion dollars, and 62 billion of that is not recovered (R: [UNITAR, Global E-waste Monitor 2024](https://www.unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling)).
 - Product lifetimes: see [Data: product lifetimes](Data_waste-product-lifetimes.md).
 
-**Work (M).** Mining of ores, stone and minerals: 3.4 billion hours. Materials industries (paper, chemicals, plastics, glass, cement, metals, wood): 436 billion. Together 5.8% of world hours. Mining is tiny in hours: 47 billion tonnes of sand and stone come from 0.05% of the world's work.
+**Work (M).** Mining of ores, stone and minerals: 3.1 billion hours. Materials industries (paper, chemicals, plastics, glass, cement, metals, wood): 418 billion. Together 5.7% of world hours. Mining is tiny in hours: 47 billion tonnes of sand and stone come from 0.04% of the world's work.
 
 **A worked example.** The world extracts 12.5 to 13 tonnes for each person. The decent-life study asks for 6. An American uses 85. So one American's material is the decent-life material of 14 people.
 
@@ -466,50 +478,51 @@ The two places that put the most work into building for each person, China and J
 
 **What is counted.** The hours of paid work, anywhere in the world, behind everything that the people of a region get in a year: what households buy, what their government provides, and what is built and installed for them. The figure is for one person. An hour of work counts as one hour, wherever it was worked.
 
-**Paid leave and holidays are taken out.** The hours table counts a worker's usual week for 52 weeks. For each of the 44 countries that the table names, this section multiplies the country's hours by one factor. The factor is the hours a worker a year of the national accounts (R: [Penn World Table, on Our World in Data](https://ourworldindata.org/grapher/annual-working-hours-per-worker?tab=table&time=2022)) divided by the table's own hours a worker. Germany: the table has 75.7 billion hours for 42.7 million workers, which is 1,771 hours each. The national accounts give 1,340. The factor is 1,340 ÷ 1,771 = 0.76, so Germany has 57.3 billion hours. The factors of the large countries: Japan 0.81, United States 0.90, India 0.89, Brazil 0.99, China 1.03.
+**Paid leave and holidays are taken out.** The hours table counts a worker's usual week for 52 weeks. For each of the 44 countries that the table names, this report sets the country's hours to the hours of the national accounts: the hours a worker a year (R: [Penn World Table, on Our World in Data](https://ourworldindata.org/grapher/annual-working-hours-per-worker?tab=table&time=2022)) × the number of workers that the national accounts count (R: [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10_e/default/table?lang=en) for Europe; the OECD productivity database for the United States, Japan, the United Kingdom, Canada, Australia, Korea and Turkey). Germany: the table has 75.7 billion hours. The national accounts give 1,340 hours a worker and 45.6 million workers, which is 61.1 billion hours. So Germany's hours are multiplied by 0.81. The factors of the large countries: Japan 0.83, United States 0.87, India 0.89, Brazil 0.99, China 1.03. **Where the count of workers was not read, or is more than 10% away from the table's count, the table's count is used** (China, India, Brazil, Russia, Indonesia, South Africa, Taiwan; Greece, Luxembourg, Cyprus, Mexico). The 10% limit is a rule of the run. **Mexico is repaired.** The Penn World Table gives Mexico 1,640 hours a worker, and the [OECD](https://www.oecd.org/en/data/indicators/hours-worked.html) gives 2,246. For 36 other countries the two sources are within 3% of each other. So Mexico uses the OECD figure, and its factor is 0.99.
 
 | Category | United States | European Union | Japan | China | India | Africa outside South Africa | World |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| Food | 107 | 168 | 172 | 235 | 339 | 272 | 224 |
-| Hotels and restaurants | 70 | 65 | 106 | 35 | 0 | 30 | 38 |
+| Food | 109 | 170 | 173 | 235 | 339 | 272 | 225 |
+| Hotels and restaurants | 69 | 66 | 107 | 35 | 0 | 30 | 38 |
 | Clothing | 106 | 79 | 53 | 40 | 36 | 12 | 38 |
-| Buildings and construction | 203 | 127 | 217 | 295 | 191 | 71 | 159 |
-| Health and social work | 225 | 92 | 141 | 34 | 15 | 18 | 47 |
-| Education | 78 | 66 | 65 | 72 | 28 | 30 | 50 |
-| Transport | 169 | 186 | 206 | 138 | 78 | 153 | 117 |
+| Buildings and construction | 201 | 129 | 219 | 296 | 191 | 71 | 159 |
+| Health and social work | 220 | 95 | 144 | 34 | 15 | 18 | 47 |
+| Education | 76 | 67 | 66 | 72 | 28 | 30 | 50 |
+| Transport | 168 | 190 | 209 | 138 | 78 | 153 | 118 |
 | Energy | 23 | 53 | 26 | 19 | 14 | 12 | 19 |
-| Materials | 108 | 76 | 17 | 23 | 26 | 8 | 33 |
-| Household goods, machines, electronics | 228 | 74 | 113 | 49 | 24 | 11 | 54 |
-| Communication | 42 | 49 | 27 | 20 | 10 | 16 | 20 |
-| Public administration and defence | 104 | 78 | 89 | 112 | 16 | 31 | 64 |
-| Finance and business services | 48 | 44 | 31 | 41 | 10 | 13 | 26 |
-| Recreation and other services | 51 | 72 | 119 | 25 | 10 | 33 | 35 |
+| Materials | 108 | 77 | 17 | 23 | 26 | 8 | 34 |
+| Household goods, machines, electronics | 229 | 74 | 114 | 49 | 24 | 11 | 54 |
+| Communication | 41 | 51 | 28 | 20 | 10 | 16 | 20 |
+| Public administration and defence | 103 | 80 | 90 | 112 | 16 | 31 | 64 |
+| Finance and business services | 47 | 44 | 31 | 41 | 10 | 13 | 26 |
+| Recreation and other services | 52 | 73 | 121 | 25 | 10 | 33 | 35 |
 | Water and sanitation | 3 | 13 | 0 | 0 | 0 | 0 | 1 |
-| **All paid hours one person gets** | **1,565** | **1,242** | **1,380** | **1,138** | **798** | **711** | **925** |
-| **Paid hours worked in the region, for each person** | **875** | **727** | **886** | **1,212** | **923** | **804** | **925** |
-| **Gets ÷ works** | **1.79** | **1.71** | **1.56** | **0.94** | **0.86** | **0.88** | **1.00** |
-| Share of what a person gets that is worked outside the region | 49% | 51% | 43% | 12% | 5% | 5% | |
+| **All paid hours one person gets** | **1,554** | **1,261** | **1,399** | **1,138** | **798** | **711** | **929** |
+| **Paid hours worked in the region, for each person** | **841** | **749** | **905** | **1,212** | **923** | **804** | **929** |
+| **Gets ÷ works** | **1.85** | **1.68** | **1.55** | **0.94** | **0.86** | **0.88** | **1.00** |
+| Share of what a person gets that is worked outside the region | 51% | 51% | 43% | 12% | 5% | 5% | |
 | Gets ÷ works with the hours table as it is, leave not taken out | 1.74 | 1.59 | 1.44 | 0.95 | 0.86 | 0.89 | 1.00 |
 
 **What the table shows.**
 
-- **The United States, the European Union and Japan get 1.6 to 1.8 hours of work for each hour they do.** India, Indonesia (0.79) and Africa get 0.8 to 0.9. The difference is work that crosses borders inside goods.
+- **The United States, the European Union and Japan get 1.5 to 1.9 hours of work for each hour they do.** India, Indonesia (0.79) and Africa get 0.8 to 0.9. The difference is work that crosses borders inside goods.
 - **About half of the work behind what a person in a rich region gets is done outside the region.** For India and Africa the share is 5%.
-- **Food is the largest line for the poor and one of the smaller lines for the rich.** A person in India has 339 hours of food work behind them, and a person in the United States 107. That is not more food. It is farming with few machines (section 3).
-- **Health care shows the widest gap:** 225 hours in the United States, 15 in India.
-- **Household goods and electronics:** 228 hours in the United States, 11 in Africa.
+- **Food is the largest line for the poor and one of the smaller lines for the rich.** A person in India has 339 hours of food work behind them, and a person in the United States 109. That is not more food. It is farming with few machines (section 3).
+- **Health care shows the widest gap:** 220 hours in the United States, 15 in India.
+- **Household goods and electronics:** 229 hours in the United States, 11 in Africa.
 
-**A worked example.** Germany works 681 hours for each person and gets 1,335, which is 1.96 hours for each hour worked. Of the 1,335 hours, 64% are worked outside Germany, in the rest of the European Union and in the rest of the world.
+**A worked example.** Germany works 727 hours for each person and gets 1,370, which is 1.88 hours for each hour worked. Of the 1,370 hours, 62% are worked outside Germany, in the rest of the European Union and in the rest of the world.
 
 **Limits.**
 
 - **An hour is not the same amount of product everywhere.** One hour on a farm with a tractor grows far more than one hour without. This table counts hours and not product.
 - **One declared check failed.** The populations add to 7,903 million and the world has 7,993 million. The FAO has no row for some countries (90 million people, 1.1% of the world). So the figures for the "rest of" regions, such as Africa outside South Africa, are a few percent too high. The named countries are not affected.
 - The table's faults carry over: India's restaurants and most water work are filed in other rows, and US farm hours are too low.
+- **The national-accounts hours are not made for comparing countries.** The OECD says that its hours figures are for comparing years, and that they are unsuitable for comparing the level between countries in one year, because the sources and methods differ ([OECD](https://www.oecd.org/en/data/indicators/hours-worked.html)). The paid-leave step compares levels between countries.
+- **A first version of this step took too much out.** It multiplied the table's hours by the hours a worker of the national accounts ÷ the table's hours a worker. The national accounts count more workers than the table in most European countries (Germany: 45.6 million against 42.7 million), so their hours a worker are lower for that reason too. A check against the national accounts' total hours showed the fault in 18 of 29 European countries (section 16). The step now uses the national accounts' count of workers.
 - **The leave factor is one figure for a whole country.** Every industry of the country gets the same factor. This is an assumption.
-- **The five "rest of" regions keep the table's hours.** No single national-accounts figure exists for a group of countries. They have 2,542 of the world's 7,312 billion hours.
-- **Two factors are doubtful.** Mexico's is 0.73, because the Penn World Table gives Mexico 1,640 hours a worker, far below Mexico's figure in other sources. Turkey's is 0.77. The rule is the same for every named country, so both are used as they are. Mexico has 1.3% of the world's hours.
-- **The other sections of this report use the hours table as it is.** The clothing and building hours for each person in sections 4 and 5 are about 5% to 15% higher than the figures in this table.
+- **The five "rest of" regions keep the table's hours.** No single national-accounts figure exists for a group of countries. They have 2,542 of the world's 7,344 billion hours.
+- **One country is repaired, and one doubt is settled.** Mexico's factor is 0.99 with the OECD figure. With the Penn World Table figure it was 0.73. Turkey's factor is 0.77, and the OECD figure for Turkey (1,732 for 2021) agrees with the Penn World Table (1,759 for 2022). Seven named countries have no OECD figure: China, India, Brazil, Russia, Indonesia, South Africa and Taiwan.
 
 ## 14. Unpaid care and housework
 
@@ -521,28 +534,28 @@ The two places that put the most work into building for each person, China and J
 
 | Country | Women, hours a day | Men, hours a day | Share done by women | Unpaid hours a year, billion | Paid hours a year, billion (M) | Unpaid ÷ paid |
 |---|--:|--:|--:|--:|--:|--:|
-| India | 5.37 | 0.70 | 88% | 1,194 | 1,477 | 0.81 |
-| China | 3.68 | 1.42 | 72% | 1,104 | 1,670 | 0.66 |
-| United States | 3.70 | 2.42 | 60% | 316 | 332 | 0.95 |
-| Mexico | 5.14 | 2.04 | 72% | 128 | 128 | 1.00 |
-| Brazil | 2.83 | 1.37 | 67% | 130 | 196 | 0.66 |
-| Russia | 3.91 | 1.73 | 69% | 124 | 145 | 0.85 |
-| Japan | 3.53 | 0.90 | 80% | 89 | 137 | 0.65 |
-| Germany | 3.77 | 2.53 | 60% | 84 | 76 | 1.11 |
-| United Kingdom | 3.84 | 2.94 | 57% | 70 | 61 | 1.15 |
-| Turkey | 4.60 | 0.89 | 84% | 68 | 74 | 0.93 |
+| India | 5.37 | 0.70 | 88% | 1,194 | 1,316 | 0.91 |
+| China | 3.68 | 1.42 | 72% | 1,104 | 1,727 | 0.64 |
+| United States | 3.70 | 2.42 | 60% | 316 | 287 | 1.10 |
+| Mexico | 5.14 | 2.04 | 72% | 128 | 127 | 1.00 |
+| Brazil | 2.83 | 1.37 | 67% | 130 | 194 | 0.67 |
+| Russia | 3.91 | 1.73 | 69% | 124 | 148 | 0.83 |
+| Japan | 3.53 | 0.90 | 80% | 89 | 113 | 0.78 |
+| Germany | 3.77 | 2.53 | 60% | 84 | 61 | 1.37 |
+| United Kingdom | 3.84 | 2.94 | 57% | 70 | 50 | 1.39 |
+| Turkey | 4.60 | 0.89 | 84% | 68 | 54 | 1.26 |
 | Kenya | 4.49 | 0.87 | 84% | 34 | not in the table | |
-| **The ten with paid hours** | | | | **3,306** | **4,296** | **0.77** |
+| **The ten with paid hours** | | | | **3,306** | **4,078** | **0.81** |
 
-**How to read one row.** Germany: women do 3.77 hours a day and men 2.53. The average is 3.15 hours. 72.8 million adults × 3.15 hours × 365 days = 84 billion hours a year. All paid work in Germany is 76 billion hours.
+**How to read one row.** Germany: women do 3.77 hours a day and men 2.53. The average is 3.15 hours. 72.8 million adults × 3.15 hours × 365 days = 84 billion hours a year. All paid work in Germany is 61 billion hours.
 
 **What the table shows.**
 
-- **Unpaid work is two thirds to more than the whole of paid work.** In Germany and the United Kingdom people do more unpaid hours than paid hours.
+- **Unpaid work is two thirds to 1.4 times paid work.** In Germany, the United Kingdom, Turkey and the United States people do more unpaid hours than paid hours.
 - **An adult does 770 to 1,310 unpaid hours a year,** in every country here, rich or poor.
 - **Women do most of it everywhere:** 57% in the United Kingdom, 88% in India.
 
-**The world.** The ten countries have 53% of the world's adults. If the other adults do unpaid work at the same rate, the world total is about 6,200 billion hours a year. The International Labour Organization gives 16.4 billion hours a day, which is 5,986 billion a year, for 64 countries with two thirds of the world's working-age people (R: [ILO 2018](https://www.ilo.org/resource/news/ilo-calls-urgent-action-prevent-looming-global-care-crisis)). All paid work is 7,625 billion (M).
+**The world.** The ten countries have 53% of the world's adults. If the other adults do unpaid work at the same rate, the world total is about 6,200 billion hours a year. The International Labour Organization gives 16.4 billion hours a day, which is 5,986 billion a year, for 64 countries with two thirds of the world's working-age people (R: [ILO 2018](https://www.ilo.org/resource/news/ilo-calls-urgent-action-prevent-looming-global-care-crisis)). All paid work is 7,344 billion (M).
 
 **Unpaid work by task.** Only three countries have a split on a page that could be read.
 
@@ -566,10 +579,10 @@ The two places that put the most work into building for each person, China and J
 
 | Unpaid task | Billion hours a year | Paid category (M, section 13) | Billion hours a year |
 |---|--:|---|--:|
-| Cooking and cleaning up | 73 | All paid work behind food | 40 |
-| | | Hotels and restaurants | 26 |
-| Care of children at home | 37 | Education | 29 |
-| All care, at home and in other households | 66 | Health and social work | 84 |
+| Cooking and cleaning up | 73 | All paid work behind food | 37 |
+| | | Hotels and restaurants | 24 |
+| Care of children at home | 37 | Education | 26 |
+| All care, at home and in other households | 66 | Health and social work | 75 |
 
 **In plain words.** Americans spend more hours cooking at home than all the paid hours behind their food and their restaurants together. They spend more hours caring for their children at home than all the paid hours of their schools.
 
@@ -582,27 +595,27 @@ The two places that put the most work into building for each person, China and J
 **Limits.**
 
 - The surveys are from different years and do not all count the same tasks.
-- **No split by task was found for Germany, Japan, the United Kingdom, Brazil, Mexico, Turkey, Russia or any African country.** The OECD and Eurostat data services did not answer the search helper.
+- **No split by task was found for Germany, Japan, the United Kingdom, Brazil, Mexico, Turkey, Russia or any African country.** The OECD and Eurostat data services did not answer the search helper. A second search on 2026-12-19 found none either: the statistics offices gave files that the helper could not read.
 - Care given while doing something else is often not counted.
 - The split between care and housework is not in this source.
 - The two world figures do not agree in method: the ILO's total for two thirds of the people is close to this note's figure for all of them. The cause was not found.
 
 ## 15. Categories we overlooked
 
-The author's list has food, clothing, housing, water, sanitation, medical care, education, transport, energy and materials. These essentials have 79% of the world's paid hours behind them. The table of hours shows what the list leaves out.
+The author's list has food, clothing, housing, water, sanitation, medical care, education, transport, energy and materials. These essentials have 78% of the world's paid hours behind them. The table of hours shows what the list leaves out.
 
 | Category | Hours a year (M unless marked) | Why it matters |
 |---|--:|---|
-| **Unpaid care and housework** | **about 6,000 billion** (section 14) | It is almost as large as all paid work (7,625 billion). It is outside every paid-hours figure in this report. Cooking, cleaning, fetching water and caring for children and the old are essentials. Section 14 counts it for 11 countries |
-| **Public administration, courts, police, defence** | 517 billion behind what is bought, 6.8% | Some of it is essential (civil service, fire, courts). Armed forces are 0.79% of the world's labour force (R, see [Data: armed forces](Data_waste-armed-forces-and-top-consumption.md)) |
-| **Getting goods to people: wholesale and retail** | 697 billion worked, 9.1% | The hours are inside each goods category above. They are the second largest block of work after farming |
-| **Household goods, tools, machines, electronics** | 377 billion, 4.9% | A stove, a bed, a phone, a washing machine. A decent life needs them, and product lifetimes decide how many are made |
-| **Communication: post, telephone, internet, computer services** | 167 billion, 2.2% | Needed for school, work and care |
-| **Recreation, culture, religion, clubs, personal services, household staff** | 288 billion, 3.8% | Aequitas counts enrichment as work (axiom A1). It is not a luxury line |
-| **Finance, insurance, renting; research and business services** | 111 and 102 billion, 1.5% and 1.3% (worked: 126 and 246) | The author holds that lending, insurance, advertising, marketing and sales are non-productive. Most of these hours are bought by other industries, so they are also inside the categories above |
+| **Unpaid care and housework** | **about 6,000 billion** (section 14) | It is almost as large as all paid work (7,344 billion). It is outside every paid-hours figure in this report. Cooking, cleaning, fetching water and caring for children and the old are essentials. Section 14 counts it for 11 countries |
+| **Public administration, courts, police, defence** | 506 billion behind what is bought, 6.9% | Some of it is essential (civil service, fire, courts). Armed forces are 0.79% of the world's labour force (R, see [Data: armed forces](Data_waste-armed-forces-and-top-consumption.md)) |
+| **Getting goods to people: wholesale and retail** | 674 billion worked, 9.2% | The hours are inside each goods category above. They are the second largest block of work after farming |
+| **Household goods, tools, machines, electronics** | 368 billion, 5.0% | A stove, a bed, a phone, a washing machine. A decent life needs them, and product lifetimes decide how many are made |
+| **Communication: post, telephone, internet, computer services** | 159 billion, 2.2% | Needed for school, work and care |
+| **Recreation, culture, religion, clubs, personal services, household staff** | 279 billion, 3.8% | Aequitas counts enrichment as work (axiom A1). It is not a luxury line |
+| **Finance, insurance, renting; research and business services** | 106 and 100 billion, 1.4% and 1.4% (worked: 118 and 234) | The author holds that lending, insurance, advertising, marketing and sales are non-productive. Most of these hours are bought by other industries, so they are also inside the categories above |
 | **Care for children and old people, as paid work** | inside "health and social work" | The table does not separate it from medicine |
-| **Repair and maintenance** | spread over several rows; vehicle repair is inside 406 billion | Repair is what makes a product last |
-| **Fibre crops, tobacco, printed matter** | 69, and 67 billion | Small |
+| **Repair and maintenance** | spread over several rows; vehicle repair is inside 394 billion | Repair is what makes a product last |
+| **Fibre crops, tobacco, printed matter** | 64, and 65 billion | Small |
 
 **The largest gap is the first row.** A count of the work behind essentials that leaves out unpaid care leaves out almost half of the work. Section 14 makes a first count.
 
@@ -623,17 +636,17 @@ The author's list has food, clothing, housing, water, sanitation, medical care, 
 |---|---|
 | **No single "hours needed" figure.** The hours for the same output differ by a factor of 60 between regions | A total needs a choice of method, and the low-hour methods need machines, fuel and land |
 | **Different years.** Hours are 2022; other figures are 2015 to 2025 | Small for shares, larger for levels |
-| **The world hours total (7,625 billion) is above the figure older project runs used (about 6,500).** A second source now supports the higher figure: see below | The total is the right size. With paid leave taken out for the 44 named countries it is 7,312 billion, 4% lower |
-| **Two sets of hours are in this report.** Section 13 takes paid leave out. Sections 2 to 12 and 14 use the hours table as it is | The category shares in section 2 were not run again with the lower hours. The hours for each person in rich countries are 8% to 24% lower in section 13 |
+| **The world hours total (7,625 billion) is above the figure older project runs used (about 6,500).** A second source now supports the higher figure: see below | The total is the right size. With paid leave taken out for the 44 named countries it is 7,344 billion, 4% lower. This report uses the 7,344 |
+| **One set of hours.** Every section uses the hours with paid leave taken out | The shares of the categories hardly differ from the table as it is: the largest change is 0.2 percentage points, for health and social work. The hours of rich countries are 10% to 24% lower |
 | **Faults in the hours table:** US farm hours too low; fishing too high; water supply too low; one row for all construction | Named in each section |
 | **"Need" comes from different kinds of source:** a physiological average for food, a staffing threshold for health, model studies for energy, materials and floor area | The "made against need" column is not one kind of comparison |
 | **Some S marks remain.** Section 1 lists them by category. Transport has no world totals yet, and the famous world figures for clothing are weak | Those sections are a map of sources, and not yet results |
 | **Unpaid work is counted for 11 countries only** | See section 14 |
-| **"Above the need" is not "wasted"** | Food thrown away and food eaten beyond the need are not separated |
+| **"Above the need" is not "wasted"** | This report's own count does not separate food thrown away from food eaten beyond the need. One study for 2011 does: 47% thrown away, 53% eaten (section 3) |
 
 **The world's paid hours: what the second sources say.**
 
-- **People employed in the world, 2022: 3,448 million** (R, read by a search helper in the ILO data service). A check: the World Bank gives 57.6% of people aged 15 and over in employment (R), and the UN counts 6,067 million such people in 2023 (R). 57.6% of 6,067 is 3,492 million.
+- **People employed in the world, 2022: 3,448 million** (R, read by a search helper in the ILO data service). A check: the World Bank gives 57.6% of people aged 15 and over in employment (R), and the UN counts 6,067 million such people in 2023 (R). 57.6% of 6,067 is 3,495 million.
 - **So 7,625 billion hours is 2,211 hours a worker a year,** or 42.5 hours a week. The older 6,500 billion would be 1,885 hours, which is below the figure of every large poor country.
 - **Hours a worker a year from national accounts** (R: [Penn World Table, on Our World in Data](https://ourworldindata.org/grapher/annual-working-hours-per-worker?tab=table&time=2022)): India 2,430; China 2,339; Nigeria 2,056; Brazil 2,000; United States 1,790; Japan 1,652; Germany 1,340.
 
@@ -649,7 +662,10 @@ The author's list has food, clothing, housing, water, sanitation, medical care, 
 
 - **Why our table is higher for rich countries.** It matches the workers × the usual weekly hours × 52 weeks. Germany: 42.8 million × 33.9 hours × 52 = 75 billion, and the table has 76. Paid leave and public holidays are not taken out. The national accounts take them out.
 - **The table's own count of workers agrees with the ILO.** The table has 3,430 million people employed (M), and the ILO counts 3,448 million. So the difference is in the hours for each worker, and not in the number of workers.
-- **With the national-accounts hours a worker for all 44 named countries** (M, `hours_per_worker.py`): the 44 countries go from 5,082 to 4,769 billion hours, 6% lower. The world goes from 7,625 to 7,312 billion, 4% lower. The European Union goes from 863 to 727 hours worked for each person, Japan from 1,098 to 886, the United States from 972 to 875, India from 1,036 to 923. China rises from 1,172 to 1,212. Section 13 uses these hours.
+- **With the national-accounts hours a worker for all 44 named countries** (M, `hours_per_worker.py`): the 44 countries go from 5,082 to 4,801 billion hours, 5.5% lower. The world goes from 7,625 to 7,344 billion, 3.7% lower. The European Union goes from 863 to 749 hours worked for each person, Japan from 1,098 to 905, the United States from 972 to 841, India from 1,036 to 923. China rises from 1,172 to 1,212. Every section uses these hours.
+- **A second source for the hours a worker (R, read on 2026-12-19).** The OECD series "Average annual hours actually worked per worker" has 37 of the 44 named countries. For 36 of them it is within 3% of the Penn World Table. Japan is the furthest of these: 1,652 against 1,607. For Mexico the Penn World Table has 1,640 and the [OECD](https://www.oecd.org/en/data/indicators/hours-worked.html) has 2,246; the table's own figure is 2,262. Mexico was repaired with the OECD figure, by the author's rule for a doubtful input. All 44 Penn World Table figures in the script were compared again with the source, and all 44 match.
+- **The count of workers (R, read on 2026-12-19).** The hours a worker of the national accounts belong to the national accounts' own count of workers. [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10_e/default/table?lang=en) gives both for 29 European countries, and the OECD productivity database for 8 more. Germany: 61.5 billion hours and 45.6 million workers in the national accounts; 75.7 billion hours and 42.7 million workers in the table. A first version of the paid-leave step used the table's count, and took too much out: for the 29 European countries it left 84% of the table's hours, and the national accounts' totals are 89%. The step now uses the national accounts' count. For the United States the totals give 286.8 billion hours, and the step gives 287.1.
+- **Two official sources differ for some countries.** Hours a worker in 2022: Sweden 1,436 (OECD) and 1,584 (Eurostat); Poland 1,818 and 2,037; Austria 1,437 and 1,537; Portugal 1,720 and 1,856. The OECD uses its own same-method estimate for countries whose own figure comes straight from a survey. This report uses the OECD and Penn World Table figures. With Eurostat's figures those countries would have 7% to 12% more hours.
 - **A third source for the United States.** The time-use survey gives 3.03 hours of paid work a day for 283 million adults, which is 313 billion hours a year (R, section 14). That lies between 299 and 332.
 - **The other 1,794 million workers** have 3,737 billion hours in our table, which is 2,083 hours each. That is a normal figure for countries with long weeks and little leave.
 - **Three rows of the table, checked against counts of workers.**
@@ -662,10 +678,11 @@ The author's list has food, clothing, housing, water, sanitation, medical care, 
 1. **Find the figures still marked S** (the list is in section 1). Every category has now been checked once. Several websites refuse automated readers, so some of these need a person to open the page.
 2. **Finish clothing and buildings.** Clothing has hours on each line for the EU only (section 4). Buildings need a split of construction hours between homes and other building.
 3. **Split unpaid work by task** (cooking, cleaning, care, fetching water), so that each task can sit beside its paid category. Section 14 has the totals for 11 countries. The project's notes on time-use surveys are a start: [time-use sources](Data_cross-country-time-use-and-expenditure-sources.md).
-4. **Use the hours with paid leave taken out in every section,** and not only in section 13. Check Mexico's and Turkey's hours a worker against a second source.
-5. **Split "above the need" for food** into thrown away and eaten beyond the need.
+4. **Find a second source for the hours a worker of the seven named countries that the OECD does not have:** China, India, Brazil, Russia, Indonesia, South Africa and Taiwan. They hold a large part of the world's hours.
+5. **Split "above the need" for food with this report's own data.** One study gives the split for 2011 (section 3).
 
 ## Related
 
+- [The work behind the essentials of life](Report_essentials-for-readers.md), the paper for general readers
 - [Data: the work behind essentials](Data_essentials-labour-by-category.md) · [Data: evidence tables](Data_essentials-evidence-tables.md) · [Data: food waste](Data_waste-food.md) · [Data: waste by sector](Data_sector-waste.md) · [Problem: artificial scarcity](Problem_artificial-scarcity.md)
 - [debit-tolerance](../01-wiki/debit-tolerance.md)

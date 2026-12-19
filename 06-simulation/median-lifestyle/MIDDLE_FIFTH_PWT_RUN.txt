@@ -1,0 +1,40 @@
+<home>\AppData\Roaming\Python\Python314\site-packages\openpyxl\styles\stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+parsing EXIOBASE 3 (~2 min)...
+factorising (I - A) ...
+  US: average 1175 h, middle fifth 2023 1011 h
+  DE: average 957 h, middle fifth 2015 932 h, 2020 935 h
+  FR: average 998 h, middle fifth 2015 938 h, 2020 938 h
+  SE: average 1011 h, middle fifth 2015 965 h
+  NL: average 1430 h, middle fifth 2015 1397 h, 2020 1388 h
+  DK: average 1326 h, middle fifth 2015 1303 h, 2020 1184 h
+  NO: average 1123 h, middle fifth 2015 1134 h, 2020 1112 h
+  BE: average 1385 h, middle fifth 2015 1357 h, 2020 1349 h
+  GB: average 1193 h, middle fifth 2015 1148 h
+  AT: average 971 h, middle fifth 2015 996 h, 2020 956 h
+  FI: average 1048 h, middle fifth 2015 1008 h, 2020 1029 h
+================================================================================================
+MIDDLE FIFTH AGAINST THE AVERAGE -- hours per person per year, every payer, EXIOBASE 2022
+================================================================================================
+        average   middle  mid/avg  survey  spend mid/avg  abroad share  h per kEUR
+  NL       1430     1388     0.97    2020          1.011           79%        44.2
+  BE       1385     1349     0.97    2020          1.017           82%        43.0
+  DK       1326     1184     0.89    2020          0.949           74%        32.7
+  GB       1193     1148     0.96    2015          0.964           64%        32.6
+  US       1175     1011     0.86    2023          0.847           50%        23.5
+  NO       1123     1112     0.99    2020          1.013           65%        25.2
+  FI       1048     1029     0.98    2020          1.003           62%        31.7
+  SE       1011      965     0.95    2015          0.989           65%        31.8
+  FR        998      938     0.94    2020          0.954           62%        36.7
+  AT        971      956     0.98    2020          1.009           67%        31.6
+  DE        957      935     0.98    2020          1.004           65%        31.0
+------------------------------------------------------------------------------------------------
+  DK survey wave check: 2015 1303 h, 2020 1184 h
+  NO survey wave check: 2015 1134 h, 2020 1112 h
+  AT survey wave check: 2015 996 h, 2020 956 h
+  FI survey wave check: 2015 1008 h, 2020 1029 h
+  DE survey wave check: 2015 932 h, 2020 935 h
+  NL survey wave check: 2015 1397 h, 2020 1388 h
+  BE survey wave check: 2015 1357 h, 2020 1349 h
+  FR survey wave check: 2015 938 h, 2020 938 h
+================================================================================================

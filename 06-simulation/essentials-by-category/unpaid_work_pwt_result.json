@@ -1,0 +1,122 @@
+{
+ "rows": {
+  "India": {
+   "adults": 1077702859,
+   "women_h_day": 5.37,
+   "men_h_day": 0.7,
+   "unpaid": 1193852284628.725,
+   "paid": 1315776629000.0,
+   "unpaid_per_adult": 1107.775,
+   "paid_per_adult": 1220.9085445137528,
+   "women_share": 0.8846787479406919
+  },
+  "China": {
+   "adults": 1186544305,
+   "women_h_day": 3.68,
+   "men_h_day": 1.42,
+   "unpaid": 1104376111878.75,
+   "paid": 1727352773000.0,
+   "unpaid_per_adult": 930.7499999999999,
+   "paid_per_adult": 1455.7844706860735,
+   "women_share": 0.7215686274509805
+  },
+  "United States": {
+   "adults": 282977105,
+   "women_h_day": 3.7,
+   "men_h_day": 2.42,
+   "unpaid": 316057128574.5,
+   "paid": 287142848000.0,
+   "unpaid_per_adult": 1116.9,
+   "paid_per_adult": 1014.7211308844226,
+   "women_share": 0.6045751633986929
+  },
+  "Japan": {
+   "adults": 109762591,
+   "women_h_day": 3.53,
+   "men_h_day": 0.9,
+   "unpaid": 88740310758.725,
+   "paid": 113165304000.0,
+   "unpaid_per_adult": 808.4749999999999,
+   "paid_per_adult": 1031.0006621472703,
+   "women_share": 0.7968397291196389
+  },
+  "Russia": {
+   "adults": 119954106,
+   "women_h_day": 3.91,
+   "men_h_day": 1.73,
+   "unpaid": 123468761305.8,
+   "paid": 148401861000.0,
+   "unpaid_per_adult": 1029.3000000000002,
+   "paid_per_adult": 1237.155325054067,
+   "women_share": 0.6932624113475176
+  },
+  "Brazil": {
+   "adults": 169040825,
+   "women_h_day": 2.83,
+   "men_h_day": 1.37,
+   "unpaid": 129569792362.5,
+   "paid": 193539358000.0,
+   "unpaid_per_adult": 766.5,
+   "paid_per_adult": 1144.926724062072,
+   "women_share": 0.6738095238095237
+  },
+  "Germany": {
+   "adults": 72764707,
+   "women_h_day": 3.77,
+   "men_h_day": 2.53,
+   "unpaid": 83661221873.25,
+   "paid": 61133481000.0,
+   "unpaid_per_adult": 1149.75,
+   "paid_per_adult": 840.1529191892438,
+   "women_share": 0.5984126984126984
+  },
+  "United Kingdom": {
+   "adults": 56708261,
+   "women_h_day": 3.84,
+   "men_h_day": 2.94,
+   "unpaid": 70167966748.34999,
+   "paid": 50389265999.99999,
+   "unpaid_per_adult": 1237.35,
+   "paid_per_adult": 888.5701150313884,
+   "women_share": 0.5663716814159292
+  },
+  "Mexico": {
+   "adults": 97406565,
+   "women_h_day": 5.14,
+   "men_h_day": 2.04,
+   "unpaid": 127636692447.74998,
+   "paid": 127208750000.0,
+   "unpaid_per_adult": 1310.35,
+   "paid_per_adult": 1305.9566364957022,
+   "women_share": 0.7158774373259053
+  },
+  "Turkey": {
+   "adults": 68208482,
+   "women_h_day": 4.6,
+   "men_h_day": 0.89,
+   "unpaid": 68339783327.84999,
+   "paid": 54029096000.0,
+   "unpaid_per_adult": 1001.9249999999998,
+   "paid_per_adult": 792.1169686784702,
+   "women_share": 0.8378870673952642
+  },
+  "Kenya": {
+   "adults": 34613164,
+   "women_h_day": 4.49,
+   "men_h_day": 0.87,
+   "unpaid": 33858597024.800003,
+   "paid": null,
+   "unpaid_per_adult": 978.2,
+   "paid_per_adult": null,
+   "women_share": 0.8376865671641791
+  }
+ },
+ "ten": {
+  "unpaid": 3305870053906.2,
+  "paid": 4078139366000.0,
+  "adults": 3241069806
+ },
+ "world_adults": 6066602409,
+ "ilo_year": 5986000000000.0,
+ "world_paid": 7343733405542.791
+}

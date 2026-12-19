@@ -17,9 +17,11 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-O = json.load(open(os.path.join(HERE, "world_hours_result.json")))
-R = json.load(open(os.path.join(HERE, "food_hours_per_kcal_result.json")))
-OUT = os.path.join(HERE, "food_chain_rates_result.json")
+PWT = "--pwt" in sys.argv          # use the hours with paid leave taken out (hours_per_worker.py)
+SUF = "_pwt" if PWT else ""
+O = json.load(open(os.path.join(HERE, f"world_hours{SUF}_result.json")))
+R = json.load(open(os.path.join(HERE, f"food_hours_per_kcal{SUF}_result.json")))
+OUT = os.path.join(HERE, f"food_chain_rates{SUF}_result.json")
 FOOD_CROPS = ["Paddy rice", "Wheat", "Cereal grains nec", "Vegetables, fruit, nuts",
               "Oil seeds", "Sugar cane, sugar beet"]
 IDX = [O["products"].index(p) for p in FOOD_CROPS]

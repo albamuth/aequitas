@@ -70,10 +70,14 @@ def main():
     ap.add_argument("--test", action="store_true")
     ap.add_argument("--caps", type=float, nargs="+", default=None,
                     help="CAP values to run (default 0.75-0.95; addendum sr-20261127: 0.70 1.00)")
+    ap.add_argument("--peers", nargs="+", default=None,
+                    help='peer ratios as name=ratio, for example "Germany=0.815"; default is the set of 2026-10-30')
     a = ap.parse_args()
     if a.test:
         run_tests(); return
-    global CAPS
+    global CAPS, ROWS
+    if a.peers:
+        ROWS = (("US (control)", 1.000),) + tuple((q.split("=")[0], float(q.split("=")[1])) for q in a.peers)
     if a.caps:
         CAPS = tuple(a.caps)
     w, x = sb.build_people()

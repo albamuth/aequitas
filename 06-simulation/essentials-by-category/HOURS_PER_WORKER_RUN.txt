@@ -17,61 +17,57 @@ EMPLOYMENT ROWS OF THE TABLE (world sums)
 hours rows added: ['Employment hours: Low-skilled male', 'Employment hours: Low-skilled female', 'Employment hours: Medium-skilled male', 'Employment hours: Medium-skilled female', 'Employment hours: High-skilled male', 'Employment hours: High-skilled female']
 people rows added: ['Employment people: Low-skilled male', 'Employment people: Low-skilled female', 'Employment people: Medium-skilled male', 'Employment people: Medium-skilled female', 'Employment people: High-skilled male', 'Employment people: High-skilled female']
 
-region    people M  hours bn  h/worker     PWT  factor  corrected bn
-AT             4.5       8.0      1792    1437    0.80           6.5
-BE             5.0       9.2      1830    1590    0.87           8.0
-BG             3.2       6.5      2039    1619    0.79           5.1
-CY             0.7       1.4      1958    1836    0.94           1.3
-CZ             5.3      10.3      1956    1779    0.91           9.3
-DE            42.7      75.7      1771    1340    0.76          57.3
-DK             3.0       5.2      1717    1385    0.81           4.2
-EE             0.7       1.3      1889    1602    0.85           1.1
-ES            20.8      39.3      1892    1653    0.87          34.3
-FI             2.7       4.7      1763    1513    0.86           4.0
-FR            29.2      54.6      1867    1492    0.80          43.6
-GR             4.1       8.4      2058    1882    0.91           7.7
-HR             1.6       3.2      1958    1963    1.00           3.2
-HU             4.8       9.5      1990    1698    0.85           8.1
-IE             2.5       4.7      1838    1683    0.92           4.3
-IT            23.5      44.3      1882    1691    0.90          39.8
-LT             1.4       2.8      1973    1625    0.82           2.3
-LU             0.3       0.6      1798    1459    0.81           0.5
-LV             0.9       1.8      1990    1630    0.82           1.5
-MT             0.3       0.5      1906    1847    0.97           0.5
-NL             9.8      15.5      1580    1443    0.91          14.2
-PL            18.5      37.7      2036    1818    0.89          33.6
-PT             5.0       9.8      1981    1720    0.87           8.5
-RO             8.0      16.4      2051    1802    0.88          14.4
-SE             5.2       9.4      1806    1436    0.80           7.5
-SI             1.0       2.0      1985    1610    0.81           1.6
-SK             2.6       5.2      1961    1610    0.82           4.3
-GB            33.5      61.1      1827    1529    0.84          51.2
-US           167.0     331.9      1988    1790    0.90         298.9
-JP            67.1     137.2      2046    1652    0.81         110.8
-CN           738.5    1669.7      2261    2339    1.03        1727.4
-CA            20.3      33.9      1672    1724    1.03          34.9
-KR            28.4      57.1      2008    1881    0.94          53.5
-BR            96.8     196.3      2028    2000    0.99         193.5
-IN           541.5    1476.8      2727    2430    0.89        1315.8
-MX            56.6     128.1      2262    1640    0.73          92.9
-RU            71.3     145.4      2038    2080    1.02         148.4
-AU            13.8      23.8      1728    1588    0.92          21.8
-CH             4.8       8.8      1846    1536    0.83           7.3
-TR            32.2      73.6      2286    1759    0.77          56.6
-TW            11.7      27.4      2335    2034    0.87          23.9
-NO             2.9       5.0      1725    1422    0.82           4.1
-ID           134.8     279.2      2071    1956    0.94         263.7
-ZA            17.5      39.3      2252    2184    0.97          38.1
-WA           438.8     970.8      2212       -    1.00         970.8
-WL           141.0     299.0      2121       -    1.00         299.0
-WE            15.3      31.4      2053       -    1.00          31.4
-WF           474.9     978.2      2060       -    1.00         978.2
-WM           114.5     263.0      2297       -    1.00         263.0
-WORLD       3430.3    7624.8      2223            0.96        7311.8
-44 named countries: 5082.4 -> 4769.4 billion hours (-6.2%)
+region    people M  hours bn  h/worker     PWT    OECD    used  factor  corrected bn
+AT             4.5       8.0      1792    1437    1437    1437   0.837           6.7  workers: 4.7 M in the national accounts, used
+BE             5.0       9.2      1830    1590    1590    1590   0.877           8.0  workers: 5.1 M in the national accounts, used
+BG             3.2       6.5      2039    1619    1619    1619   0.864           5.6  workers: 3.4 M in the national accounts, used
+CY             0.7       1.4      1958    1836    1836    1836   0.938           1.3  workers: 0.5 M in the national accounts, NOT used
+CZ             5.3      10.3      1956    1779    1779    1779   0.924           9.5  workers: 5.3 M in the national accounts, used
+DE            42.7      75.7      1771    1340    1343    1340   0.808          61.1  workers: 45.6 M in the national accounts, used
+DK             3.0       5.2      1717    1385    1386    1385   0.847           4.4  workers: 3.2 M in the national accounts, used
+EE             0.7       1.3      1889    1602    1602    1602   0.815           1.1  workers: 0.7 M in the national accounts, used
+ES            20.8      39.3      1892    1653    1654    1653   0.876          34.4  workers: 20.8 M in the national accounts, used
+FI             2.7       4.7      1763    1513    1513    1513   0.884           4.2  workers: 2.7 M in the national accounts, used
+FR            29.2      54.6      1867    1492    1498    1492   0.822          44.9  workers: 30.1 M in the national accounts, used
+GR             4.1       8.4      2058    1882    1892    1882   0.915           7.7  workers: 5.0 M in the national accounts, NOT used
+HR             1.6       3.2      1958    1963    1962    1963   0.986           3.2  workers: 1.6 M in the national accounts, used
+HU             4.8       9.5      1990    1698    1698    1698   0.849           8.1  workers: 4.8 M in the national accounts, used
+IE             2.5       4.7      1838    1683    1683    1683   0.938           4.4  workers: 2.6 M in the national accounts, used
+IT            23.5      44.3      1882    1691    1691    1691   0.975          43.2  workers: 25.6 M in the national accounts, used
+LT             1.4       2.8      1973    1625    1625    1625   0.848           2.4  workers: 1.5 M in the national accounts, used
+LU             0.3       0.6      1798    1459    1472    1459   0.812           0.5  workers: 0.5 M in the national accounts, NOT used
+LV             0.9       1.8      1990    1630    1630    1630   0.827           1.5  workers: 0.9 M in the national accounts, used
+MT             0.3       0.5      1906    1847    1846    1847   0.991           0.5  workers: 0.3 M in the national accounts, used
+NL             9.8      15.5      1580    1443    1451    1443   0.931          14.4  workers: 10.0 M in the national accounts, used
+PL            18.5      37.7      2036    1818    1818    1818   0.845          31.8  workers: 17.5 M in the national accounts, used
+PT             5.0       9.8      1981    1720    1720    1720   0.901           8.8  workers: 5.1 M in the national accounts, used
+RO             8.0      16.4      2051    1802    1802    1802   0.945          15.5  workers: 8.6 M in the national accounts, used
+SE             5.2       9.4      1806    1436    1436    1436   0.828           7.8  workers: 5.4 M in the national accounts, used
+SI             1.0       2.0      1985    1610    1610    1610   0.862           1.7  workers: 1.1 M in the national accounts, used
+SK             2.6       5.2      1961    1610    1610    1610   0.755           3.9  workers: 2.4 M in the national accounts, used
+GB            33.5      61.1      1827    1529    1532    1529   0.824          50.4  workers: 33.0 M in the national accounts, used
+US           167.0     331.9      1988    1790    1810    1790   0.865         287.1  workers: 160.4 M in the national accounts, used
+JP            67.1     137.2      2046    1652    1607    1652   0.825         113.2  workers: 68.5 M in the national accounts, used
+CN           738.5    1669.7      2261    2339       -    2339   1.035        1727.4
+CA            20.3      33.9      1672    1724    1693    1724   1.023          34.6  workers: 20.1 M in the national accounts, used
+KR            28.4      57.1      2008    1881    1900    1881   0.926          52.8  workers: 28.1 M in the national accounts, used
+BR            96.8     196.3      2028    2000       -    2000   0.986         193.5
+IN           541.5    1476.8      2727    2430       -    2430   0.891        1315.8
+MX            56.6     128.1      2262    1640    2246    2246   0.993         127.2  repaired with the OECD figure  workers: 40.1 M in the national accounts, NOT used
+RU            71.3     145.4      2038    2080       -    2080   1.021         148.4
+AU            13.8      23.8      1728    1588    1626    1588   0.946          22.5  workers: 14.2 M in the national accounts, used
+CH             4.8       8.8      1846    1536    1536    1536   0.904           8.0  workers: 5.2 M in the national accounts, used
+TR            32.2      73.6      2286    1759    1732    1759   0.734          54.0  workers: 30.7 M in the national accounts, used
+TW            11.7      27.4      2335    2034       -    2034   0.871          23.9
+NO             2.9       5.0      1725    1422    1403    1422   0.838           4.2  workers: 2.9 M in the national accounts, used
+ID           134.8     279.2      2071    1956       -    1956   0.944         263.7
+ZA            17.5      39.3      2252    2184       -    2184   0.970          38.1
+WA           438.8     970.8      2212       -       -       -   1.000         970.8
+WL           141.0     299.0      2121       -       -       -   1.000         299.0
+WE            15.3      31.4      2053       -       -       -   1.000          31.4
+WF           474.9     978.2      2060       -       -       -   1.000         978.2
+WM           114.5     263.0      2297       -       -       -   1.000         263.0
+Penn World Table against OECD: 37 countries have both; more than 3% apart: [('MX', 1640, 2246)]
+WORLD       3430.3    7624.8      2223            0.96        7343.7
+44 named countries: 5082.4 -> 4801.3 billion hours (-5.5%)
 5 'rest of' regions, unchanged: 2542.4 billion hours
-pass L0: 6 hours rows added; rows for a sub-group among them: none
-pass L1: bought 7311.8 against worked 7311.8 billion
-pass L2: 3430 million people employed in the table
-pass L3: Germany 57.3 billion hours
-pass L4: world 7312 billion hours

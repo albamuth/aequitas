@@ -45,6 +45,39 @@ PWT = {
     "TW": 2034, "NO": 1422, "ID": 1956, "ZA": 2184,
 }
 
+# A second source. OECD, "Average annual hours actually worked per worker",
+# total employment, 2022 (Turkey: 2021, the last year it has). Read from the
+# OECD data service on 2026-12-19:
+# https://www.oecd.org/en/data/indicators/hours-worked.html
+OECD = {
+    "AT": 1437, "BE": 1590, "BG": 1619, "CY": 1836, "CZ": 1779, "DE": 1343, "DK": 1386, "EE": 1602,
+    "ES": 1654, "FI": 1513, "FR": 1498, "GR": 1892, "HR": 1962, "HU": 1698, "IE": 1683, "IT": 1691,
+    "LT": 1625, "LU": 1472, "LV": 1630, "MT": 1846, "NL": 1451, "PL": 1818, "PT": 1720, "RO": 1802,
+    "SE": 1436, "SI": 1610, "SK": 1610, "GB": 1532, "US": 1810, "JP": 1607, "CA": 1693, "KR": 1900,
+    "MX": 2246, "AU": 1626, "CH": 1536, "TR": 1732, "NO": 1403,
+}
+# The repair rule: where the Penn World Table figure differs from the OECD
+# figure by more than 10%, the OECD figure is used and the country is marked.
+REPAIR_ABOVE = 0.10
+USED = {r: (OECD[r] if r in OECD and abs(v - OECD[r]) / OECD[r] > REPAIR_ABOVE else v) for r, v in PWT.items()}
+REPAIRED = sorted(r for r in PWT if USED[r] != PWT[r])
+
+# Persons employed in the national accounts, 2022, thousand persons. Read on
+# 2026-12-19. European countries: Eurostat, nama_10_a10_e, total economy,
+# domestic concept (EMP_DC, THS_PER). The others: OECD productivity database,
+# measure EMP, total economy.
+NA_EMP_K = {
+    "BE": 5053, "BG": 3444, "CZ": 5333, "DK": 3161, "DE": 45622, "EE": 668, "IE": 2598, "GR": 5037,
+    "ES": 20828, "FR": 30064, "HR": 1614, "IT": 25550, "CY": 483, "LV": 906, "LT": 1455, "LU": 501,
+    "HU": 4755, "MT": 290, "NL": 10000, "AT": 4690, "PL": 17512, "PT": 5138, "RO": 8600, "SI": 1082,
+    "SK": 2427, "FI": 2743, "SE": 5400, "NO": 2938, "CH": 5185,
+    "US": 160415, "JP": 68502, "GB": 32955.7, "CA": 20095.4, "AU": 14167.3, "KR": 28089.1,
+    "MX": 40050.8, "TR": 30715.8,
+}
+# The national accounts' count of workers is used where it is within this
+# share of the table's count. A rule of the run, not a measurement.
+HEADCOUNT_GAP = 0.10
+
 
 def compute() -> dict:
     import pymrio
@@ -87,10 +120,17 @@ def compute() -> dict:
     table = {}
     for k, r in enumerate(region_list):
         own = hrs_r[k] * 1e6 / (ppl_r[k] * 1e3) if ppl_r[k] > 0 else 0.0
-        if r in PWT and own > 0:
-            factor[k] = PWT[r] / own
+        na = NA_EMP_K.get(r)
+        use_na = bool(na is not None and ppl_r[k] > 0 and abs(na / ppl_r[k] - 1) <= HEADCOUNT_GAP)
+        if r in USED and own > 0:
+            people_used = na if use_na else ppl_r[k]                  # thousand persons
+            factor[k] = USED[r] * people_used * 1e3 / (hrs_r[k] * 1e6)
         table[r] = dict(people_million=ppl_r[k] / 1e3, hours_billion=hrs_r[k] / 1e3,
                         hours_a_worker_table=own, hours_a_worker_pwt=PWT.get(r),
+                        hours_a_worker_oecd=OECD.get(r), hours_a_worker_used=USED.get(r),
+                        repaired=(r in REPAIRED),
+                        people_na_million=(na / 1e3 if na is not None else None),
+                        headcount_from=("national accounts" if (use_na and r in USED) else "table"),
                         factor=float(factor[k]), hours_billion_corrected=hrs_r[k] * factor[k] / 1e3)
     hrs2 = hrs * factor[rnum]
 
@@ -155,6 +195,8 @@ def compute() -> dict:
         by_region=table,
         worked=[float(v) for v in worked2],
         worked_by_region=by_region(hrs2),
+        chain_by_region=by_region(m[:, 1] * x),
+        repaired=REPAIRED,
         bought_by_buyer_region=by_buyer(m[:, 1]),
         bought_by_buyer_region_table=by_buyer(m[:, 0]),
         final_demand_eur_by_buyer_region=eur_by_buyer,
@@ -177,11 +219,18 @@ def show(o):
     print("hours rows added:", o["hour_rows"])
     print("people rows added:", o["people_rows"])
     t = o["by_region"]
-    print(f"\n{'region':<8}{'people M':>10}{'hours bn':>10}{'h/worker':>10}{'PWT':>8}{'factor':>8}{'corrected bn':>14}")
+    print(f"\n{'region':<8}{'people M':>10}{'hours bn':>10}{'h/worker':>10}{'PWT':>8}{'OECD':>8}{'used':>8}{'factor':>8}{'corrected bn':>14}")
     for r, v in t.items():
         pw = f"{v['hours_a_worker_pwt']:8.0f}" if v["hours_a_worker_pwt"] else "       -"
+        oe = f"{v['hours_a_worker_oecd']:8.0f}" if v.get("hours_a_worker_oecd") else "       -"
+        us = f"{v['hours_a_worker_used']:8.0f}" if v.get("hours_a_worker_used") else "       -"
         print(f"{r:<8}{v['people_million']:10.1f}{v['hours_billion']:10.1f}{v['hours_a_worker_table']:10.0f}"
-              f"{pw}{v['factor']:8.2f}{v['hours_billion_corrected']:14.1f}")
+              f"{pw}{oe}{us}{v['factor']:8.3f}{v['hours_billion_corrected']:14.1f}"
+              f"{'  repaired with the OECD figure' if v.get('repaired') else ''}"
+              f"{'  workers: ' + format(v['people_na_million'], '.1f') + ' M in the national accounts' + (', used' if v.get('headcount_from') == 'national accounts' else ', NOT used') if v.get('people_na_million') else ''}")
+    both = [(r, v['hours_a_worker_pwt'], v['hours_a_worker_oecd']) for r, v in t.items() if v.get('hours_a_worker_oecd')]
+    far = [(r, a, b) for r, a, b in both if abs(a - b) / b > 0.03]
+    print(f"Penn World Table against OECD: {len(both)} countries have both; more than 3% apart: {far}")
     ppl = sum(v["people_million"] for v in t.values())
     h1 = sum(v["hours_billion"] for v in t.values())
     h2 = sum(v["hours_billion_corrected"] for v in t.values())
@@ -212,6 +261,12 @@ def test(o):
     chk("L3", 52 <= de <= 63, f"Germany {de:.1f} billion hours")
     tot = sum(o["worked"]) / 1e3
     chk("L4", 6860 <= tot <= 7625, f"world {tot:.0f} billion hours")
+    chk("M1", 0.98 <= t["MX"]["factor"] <= 1.00, f"Mexico's factor {t['MX']['factor']:.3f}; repaired: {o.get('repaired')}")
+    chk("H1", 0.80 <= t["DE"]["factor"] <= 0.82, f"Germany's factor {t['DE']['factor']:.3f}")
+    chk("H2", 0.855 <= t["US"]["factor"] <= 0.875, f"the United States' factor {t['US']['factor']:.3f}")
+    chk("H3", 7330 <= tot <= 7380, f"world {tot:.0f} billion hours")
+    chain = sum(sum(v) for v in o["chain_by_region"].values())
+    chk("chain", chain >= sum(o["worked"]), f"hours behind all output {chain / 1e3:.0f} billion, not below hours worked")
     return bad
 
 

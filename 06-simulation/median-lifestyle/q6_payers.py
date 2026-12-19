@@ -32,12 +32,15 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import sys
 
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ZIP = os.path.join(os.path.dirname(HERE), "data", "exiobase", "IOT_2022_pxp.zip")
-CACHE = os.path.join(HERE, "q6_payers_result.json")
+FACTORS = os.path.join(os.path.dirname(HERE), "essentials-by-category", "world_hours_pwt_result.json")
+PWT = "--pwt" in sys.argv      # hours with paid leave taken out (essentials-by-category/hours_per_worker.py)
+CACHE = os.path.join(HERE, "q6_payers_pwt_result.json" if PWT else "q6_payers_result.json")
 
 # 2022 population, millions -- the table in track6_country_labour.py
 POP_M = {
@@ -65,6 +68,9 @@ def compute() -> dict:
     F = exio.employment.F
     rows = [s for s in F.index if str(s).startswith("Employment hours")]
     hrs = F.loc[rows].sum(axis=0).values.astype(np.float64)
+    if PWT:
+        fac = json.load(open(FACTORS))["by_region"]
+        hrs = hrs * np.array([fac[str(r)]["factor"] for r, _ in idx])
     with np.errstate(divide="ignore", invalid="ignore"):
         e = np.where(x > 0, hrs / x, 0.0)
     print("solving (I-A)^T m = e ...")
@@ -139,6 +145,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--show", action="store_true")
     ap.add_argument("--test", action="store_true")
+    ap.add_argument("--pwt", action="store_true", help="use the hours with paid leave taken out")
     a = ap.parse_args()
     if a.test:
         run_tests()

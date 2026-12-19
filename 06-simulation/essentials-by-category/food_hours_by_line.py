@@ -20,9 +20,11 @@ sys.path.insert(0, HERE)
 from food_balance import RAW, GROUP_OF, GROUPS, DERIVED_PLANT, PRIMARY_CROPS, EL   # noqa: E402
 
 FBS = os.path.join(os.path.dirname(HERE), "data", "fao", "fbs_2022.csv")
-O = json.load(open(os.path.join(HERE, "world_hours_result.json")))
-BAND = json.load(open(os.path.join(HERE, "food_hours_per_kcal_result.json")))["by_region"]
-OUT = os.path.join(HERE, "food_hours_by_line_result.json")
+PWT = "--pwt" in sys.argv          # use the hours with paid leave taken out (hours_per_worker.py)
+SUF = "_pwt" if PWT else ""
+O = json.load(open(os.path.join(HERE, f"world_hours{SUF}_result.json")))
+BAND = json.load(open(os.path.join(HERE, f"food_hours_per_kcal{SUF}_result.json")))["by_region"]
+OUT = os.path.join(HERE, f"food_hours_by_line{SUF}_result.json")
 NEED = 2353
 
 # FAO area code -> region of the table

@@ -1,6 +1,7 @@
 # Data: the work behind essentials, category by category
 
-**Version:** 0.6
+**Version:** 0.7
+**Which hours:** this note gives the hours table as it is (7,625 billion hours in the world). The report uses the hours with paid leave taken out (7,346 billion). No category's share differs by more than 0.2 percentage points between the two.
 **Type:** dataset note
 **Retrieved:** 2026-12-18
 **Read:** Opened and read whole: [Cassidy and others 2013](https://iopscience.iop.org/article/10.1088/1748-9326/8/3/034015) (the article page), the [FAO food balance sheets release for 2022](https://www.fao.org/statistics/highlights-archive/highlights-detail/food-balance-sheets-2010-2022-global-regional-and-country-trends/en), the [FAO statement on jobs in food systems](https://www.fao.org/newsroom/detail/almost-half-the-world-s-population-lives-in-households-linked-to-agrifood-systems/en). Opened as a data table: [Our World in Data, minimum daily requirement of calories](https://ourworldindata.org/grapher/minimum-requirement-calories) (FAO figures by country; it has no row for the world). **Not opened:** [Berners-Lee and others 2018](https://eprints.lancs.ac.uk/id/eprint/126752) (the journal site refused; only the abstract was read), the FAO report on farm employment in 2022.

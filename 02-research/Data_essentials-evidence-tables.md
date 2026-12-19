@@ -1,6 +1,6 @@
 # Data: evidence tables for the essentials report
 
-**Version:** 0.6
+**Version:** 0.8
 **Type:** dataset note
 **Retrieved:** 2026-12-18
 **Read:** The rows below were collected by search helpers (one for each category) on 2026-12-18. **Claude did not re-open each source.** The column "Opened?" is the helper's own statement: "yes" means the helper read the figure on the page; "no" means the helper saw it in a search summary only. A row with "no" is a pointer to a source, and not a checked figure.
@@ -286,3 +286,68 @@ Search helpers looked for a second page for the figures that were unchecked. "Op
 ## Related
 
 - [The essentials report](Report_essentials-produced-needed-lost.md) · [Data: the work behind essentials](Data_essentials-labour-by-category.md) · [Data: waste by sector](Data_sector-waste.md)
+
+## The check of 2026-12-19: what was confirmed, and what was not
+
+**Who read what.** Five search helpers looked for the missing figures and the weak ones. Most publishers' websites refused them, and their reading tool could not open files. Claude then opened the sources below in a browser and read each figure. A row marked "helper" was read by a helper only.
+
+| Figure | Result of the check | Source | Read by |
+|---|---|---|---|
+| Hours a worker a year, 44 countries, 2022 (Penn World Table) | All 44 values in `hours_per_worker.py` match the source | [Our World in Data](https://ourworldindata.org/grapher/annual-working-hours-per-worker?tab=table&time=2022) | Claude |
+| Hours a worker a year, OECD, 37 of the 44 countries, 2022 | Within 3% of the Penn World Table for 36. **Mexico: 2,246 against 1,640.** Mexico 2018 to 2023: 2,258; 2,247; 2,231; 2,235; 2,246; 2,228. Turkey 2018 to 2021: 1,745; 1,732; 1,572; 1,732 | [OECD, Hours worked](https://www.oecd.org/en/data/indicators/hours-worked.html) | Claude |
+| Food need used by a second study | 2,342 kilocalories a person a day (9.8 megajoules), a mean value | [Alexander and others 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5437836), section 2.10 | Claude |
+| Food energy, 2011: reaches consumers 30.6 exajoules; eaten 28.0; needed 25.1 | Consumer waste 2.6 (8.6%); over-consumption 2.9 (10.3%) | the same paper, Table 1 | Claude |
+| Food thrown away at shops, restaurants and homes, 2022 | 1.05 billion tonnes; 19% of food available to consumers; homes 631 million tonnes, food service 290, shops 131; 79 kg a person a year at home | [UN News](https://news.un.org/en/story/2024/03/1148036) on the UNEP Food Waste Index Report 2024 | Claude |
+| Food lost between harvest and retail | 13.3% of production, 1.31 billion tonnes; sub-Saharan Africa 23%; North America and Europe 10% | [FAO, 29 September 2025](https://www.fao.org/statistics/highlights-archive/highlights-detail/on-the-international-day-of-awareness-of-food-loss-and-waste--learn-how-fao-is-leveraging-data-to-save-food-and-advance-the-2030-agenda/en) | Claude |
+| People who went hungry, 2024 | 673 million, 8.2%; range 638 to 720 million; 2.3 billion (28.0%) with moderate or severe food insecurity; Africa 307 million, more than 20% | [WHO, 28 July 2025](https://www.who.int/news/item/28-07-2025-global-hunger-declines-but-rises-in-africa-and-western-asia-un-report) | Claude |
+| Doctors, and nurses and midwives, for each 1,000 people, six places | Every figure in the report's table matches. Doctors for Nigeria and Ethiopia are for 2023 | [Our World in Data](https://ourworldindata.org/grapher/physicians-per-1000-people), the World Bank series | Claude |
+| Pupils for each qualified primary teacher, 2024 | World 25.8; sub-Saharan Africa 51.6; low-income countries 50.3; high-income countries 14.3; Ethiopia 51.7; United States 13.4 (2023) | [Our World in Data](https://ourworldindata.org/grapher/pupil-teacher-ratio-for-primary-education-by-country) | Claude |
+| World final energy, 2019 | 418 exajoules, 69% of a supply of 606 | [Wikipedia](https://en.wikipedia.org/wiki/World_energy_supply_and_consumption), citing the IEA Key World Energy Statistics 2021 | Claude |
+| Motor vehicles in use | 1.4 billion in 2019 (Ward's). 1.55 billion in 2023 is credited to OICA with no citation | [Wikipedia](https://en.wikipedia.org/wiki/Motor_vehicle) | Claude |
+| What a decent life holds in the energy study | Food with a cook stove and a refrigerator; shelter with heating, cooling and clothing; water and sanitation; health and education; a telephone and a television; 23.4 kilometres of motorised travel a day. Earlier studies: 13 to 40 gigajoules a person | [Kikstra and others 2021](https://iopscience.iop.org/article/10.1088/1748-9326/ac1c27), the body of the paper | Claude |
+| Floor area 273 billion square metres; 12.7 million built a day | Confirmed | [Eco-Business](https://www.eco-business.com/press-releases/climate-action-key-to-affordable-housing-but-buildings-decarbonisation-stalls/) | helper |
+| Housing shortfall; people with inadequate housing | "Exceeds 268.8 million units"; at least 3.4 billion, more than 1 in 3 | [Habitat for Humanity](https://www.habitat.org/2026-world-cities-report-5-takeaways) | helper |
+| The same, a second page | Up to 3.4 billion; 1.1 billion in informal settlements | [UN News, May 2026](https://news.un.org/en/story/2026/05/1167543) | helper |
+| Empty homes, China | 65 to 80 million, 2023 | [Fortune](https://fortune.com/2023/09/25/china-housing-crisis-how-many-vacant-homes-evergrande-country-garden/), citing the New York Times | helper |
+| Clothing production doubled in 15 years | On the foundation's page. The 36% fall in wears is not on it | [Ellen MacArthur Foundation](https://www.ellenmacarthurfoundation.org/a-new-textiles-economy) | helper |
+| Fibre 132 million tonnes; recycled polyester 9.3; recycled cotton 0.3 (1% of cotton), 2024 | Confirmed | [Apparel Resources](https://apparelresources.com/business-news/manufacturing/global-fibre-output-grows-6-5-2024-synthetics-widening-lead-textile-exchange/) | helper |
+| Water at home | 1.8 billion people without it; women and girls of 15 and over fetch it in 7 of 10 such households; girls under 15 in 7%, boys under 15 in 4% | [UNICEF, 2023](https://www.unicef.org/press-releases/women-and-girls-bear-brunt-water-and-sanitation-crisis-new-unicef-who-report) | helper |
+| Land transport jobs | More than 60 million direct jobs, over 2% of the world's jobs | [ILO, 2020](https://www.ilo.org/resource/news/greening-transport-sector-post-covid-19-recovery-could-create-15-million) | helper |
+| Farmland for pet food | About 49 million hectares | [University of Edinburgh](https://www.ed.ac.uk/news/2020/area-twice-size-of-uk-needed-to-feed-worlds-pets) | helper |
+| The European Union's crowding standard | It counts rooms, and gives no floor area | [Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Overcrowding_rate) | helper |
+
+**Not confirmed: seen in a search summary only.**
+
+| Figure | Why it was not read |
+|---|---|
+| The food need of 2,353 kilocalories (Berners-Lee and others 2018) | The publisher's website shows a check for automatic readers. The university's copy has no text |
+| Homes are 77% of world floor area; 3.4 and 1.3 billion square metres added in 2024 | In the key messages of the Global Status Report for Buildings and Construction 2025-2026, a file on a website that refused |
+| "96,000 homes a day" | The UN-Habitat website refused |
+| 93.7 million teachers in 2019 (pre-primary 11.6, primary 32.6, lower secondary 20.7, upper secondary 15.7, tertiary 13.1) | The Teacher Task Force page shows a check for automatic readers. The UNESCO website did not answer |
+| 44 trillion passenger-kilometres in 2015 | The ITF Transport Outlook 2019 is a file that was not read |
+| Final energy by use, 2022: industry 131, transport 97, other 140, non-energy 43 exajoules | The UN Energy Statistics Yearbook table is a file that was not read |
+| 132 kg of food waste a person a year (all of shops, restaurants and homes) | Not on the pages opened. UN News gives 79 kg for homes |
+| A garment is worn 36% fewer times; 7.6% of fibre is recycled; under 1% from old textiles | Not on a page that could be opened |
+| About 220 million construction workers, 7% of world employment | An OECD page that refused |
+| Food lost in the chain: 614 kilocalories a person a day (Kummu and others 2012) | The university page was not opened |
+
+**Not found at all.** Unpaid work by task for Germany, Japan, the United Kingdom, Brazil, Mexico, Turkey, Russia or an African country. The workers in water supply and in sanitation in the world. The share of fibre that becomes clothing. A data-based count of garments. The share of construction that is homes. A world count of empty homes. The share of energy rejected at the end use, for the world. A newer count of people far from an all-season road. Pet food as a share of crops.
+
+**Websites that refused or did not answer on 2026-12-19.** Elementa (University of California Press), the International Energy Agency and the Teacher Task Force show a check for automatic readers; it was not worked around. UNESCO closed the connection. The World Bank data service answered with an error, so the pupils-for-each-teacher figures were not read a second time. The ILO data service did not answer the browser.
+
+## The test of the paid-leave step (2026-12-19)
+
+The author asked for a test of the hours against a second kind of source. Claude read every figure below at the source.
+
+| Figure | What was read | Source |
+|---|---|---|
+| Total hours worked and persons employed, national accounts, 2022 | Germany 61.5 billion hours, 45.6 million persons; France 45.0 and 30.1; Italy 43.2 and 25.6; Spain 34.4 and 20.8; Poland 35.7 and 17.5; the Netherlands 14.5 and 10.0; Sweden 8.6 and 5.4; Austria 7.2 and 4.7. 29 countries in all | [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10_e/default/table?lang=en), `nama_10_a10_e`, total economy, domestic concept |
+| The same, OECD productivity database, 2022 | United States 286.8 billion hours, 160.4 million persons; Japan 110.1 and 68.5; United Kingdom 50.5 and 33.0; Canada 34.0 and 20.1; Australia 23.1 and 14.2; Korea 53.2 and 28.1; Mexico 84.9 and 40.1 | OECD data service, productivity database, measures HRSTO and EMP |
+| Two official sources differ | Total hours, OECD against Eurostat: Sweden 7.8 and 8.6 billion; Austria 6.7 and 7.2; Portugal 8.8 and 9.5; Poland 31.8 and 35.7; Greece 9.5 and 10.1. Germany, France and Italy are the same in both | the two rows above |
+| The OECD's same-method count ("simplified component method"), 2016 | It puts Germany's hours a worker 6.4% above Germany's official figure, and the United Kingdom's 9.4% below. The difference between the two countries falls from 310 hours to 65 | [UK Office for National Statistics](https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/articles/internationalcomparisonsofproductivityicpmethodologyupdates/labourinputmeasurementsfebruary2021) |
+| United Kingdom, 2019 | 1,668 hours a worker by the direct method; 1,538 by the simplified component method. Usual hours to actual hours: leave and holiday -8.0%, hours that vary -2.7%, sickness -2.0%, maternity or paternity leave -1.4%, bank holidays -0.9% | the same article, its charts |
+| The OECD's caution | Its hours figures are for comparing years. They are unsuitable for comparing the level between countries in one year, because sources and methods differ | [OECD, Hours worked](https://www.oecd.org/en/data/indicators/hours-worked.html) |
+
+**What the test showed.** The first paid-leave step was not supported in 18 of 29 European countries. It was repaired. The record is in `06-simulation/essentials-by-category/RESULTS.md`.
+
+**Not found.** A same-method count of hours a worker that has the United States and Japan in it. The study by Bick, Brüggemann and Fuchs-Schündeln (2019) covers 18 European countries and the United States with one method, and its tables are in a file that was not read.

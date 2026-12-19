@@ -1,0 +1,58 @@
+parsing EXIOBASE 3 (~2 min)...
+solving (I-A)^T m = e ...
+  US: HH 1175  AIC-matched 1175
+  DE: HH 746  AIC-matched 957
+  FR: HH 787  AIC-matched 998
+  GB: HH 925  AIC-matched 1193
+  IT: HH 741  AIC-matched 845
+  ES: HH 661  AIC-matched 815
+  SE: HH 759  AIC-matched 1011
+  NL: HH 1117  AIC-matched 1430
+  DK: HH 923  AIC-matched 1326
+  NO: HH 804  AIC-matched 1123
+  FI: HH 685  AIC-matched 1048
+  CH: HH 1169  AIC-matched 1326
+  AT: HH 830  AIC-matched 971
+  BE: HH 1092  AIC-matched 1385
+  IE: HH 1694  AIC-matched 1928
+  PT: HH 727  AIC-matched 837
+  PL: HH 489  AIC-matched 632
+  CA: HH 663  AIC-matched 878
+  AU: HH 781  AIC-matched 1025
+  JP: HH 766  AIC-matched 944
+  KR: HH 785  AIC-matched 949
+  CZ: HH 542  AIC-matched 719
+  GR: HH 655  AIC-matched 734
+====================================================================================
+Q6 WITH EVERY PAYER -- hours per person per year, 2022
+====================================================================================
+           HH  NPISH  GOV ind  GOV coll  AIC-matched   US ÷ HH  US ÷ AIC
+  IE     1694     10      224        32         1928      0.69      0.61
+  NL     1117     23      290       140         1430      1.05      0.82
+  BE     1092     23      270       101         1385      1.08      0.85
+  CH     1169     58       99        60         1326      1.01      0.89
+  DK      923     23      380        66         1326      1.27      0.89
+  GB      925      8      259         4         1193      1.27      0.99
+  US     1175      0        0       105         1175      1.00      1.00
+  NO      804     23      296        95         1123      1.46      1.05
+  FI      685     75      287        92         1048      1.71      1.12
+  AU      781     70      174       163         1025      1.50      1.15
+  SE      759     19      233       100         1011      1.55      1.16
+  FR      787     20      191        61          998      1.49      1.18
+  AT      830     21      119        96          971      1.41      1.21
+  DE      746     19      193        86          957      1.58      1.23
+  KR      785     46      118        66          949      1.50      1.24
+  JP      766     30      148        90          944      1.53      1.24
+  CA      663     82      133       114          878      1.77      1.34
+  IT      741      4      100        54          845      1.58      1.39
+  PT      727     30       80        90          837      1.62      1.40
+  ES      661     16      138        66          815      1.78      1.44  data gap
+  GR      655      4       75       104          734      1.79      1.60
+  CZ      542     19      158        99          719      2.17      1.63
+  PL      489     30      113        66          632      2.40      1.86  data gap
+------------------------------------------------------------------------------------
+  US extra hours against Germany, Sweden, France, Japan:
+    households only (as Q6)   49% to 58% more
+    every individual payer    16% to 24% more
+  peers' AIC-matched hours as a share of the US: 0.80 - 0.86  (Q6 household-only: 0.63 - 0.67)
+====================================================================================

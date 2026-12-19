@@ -22,7 +22,9 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-O = json.load(open(os.path.join(HERE, "world_hours_result.json")))
+PWT = "--pwt" in sys.argv          # use the hours with paid leave taken out (hours_per_worker.py)
+SUF = "_pwt" if PWT else ""
+O = json.load(open(os.path.join(HERE, f"world_hours{SUF}_result.json")))
 R = lambda a, b: list(range(a, b + 1))
 WORLD_POP_BN = 8.0     # FAO, 2023 press statement: "currently 8 billion"
 
@@ -66,8 +68,12 @@ TRADE = [154, 155]
 GOODS = set(R(1, 149))
 
 W = O["worked"]
-B = [sum(r) for r in O["bought"]]
-E = [sum(r) for r in O["final_demand_eur"]]
+if PWT:
+    B = [sum(v[i] for v in O["bought_by_buyer_region"].values()) for i in range(200)]
+    E = [sum(v[i] for v in O["final_demand_eur_by_buyer_region"].values()) for i in range(200)]
+else:
+    B = [sum(r) for r in O["bought"]]
+    E = [sum(r) for r in O["final_demand_eur"]]
 s = lambda prods, X: sum(X[p - 1] for p in prods)
 
 

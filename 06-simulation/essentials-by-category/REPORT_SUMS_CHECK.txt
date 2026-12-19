@@ -1,0 +1,58 @@
+pass  section  4  fibre a person, kg: 132 Mt / people                              16.5  report: 16.5
+pass  section  4  polyester share: 78 / 132                                      0.5909  report: 0.59
+pass  section  4  US textiles: 17.0 M short tons in tonnes                        15.42  report: 15.4
+pass  section  4  EU hours a kg: 79 / 19                                          4.158  report: 4.2
+pass  section  4  EU hours thrown away: 79 x 16 / 19                              66.53  report: 67
+pass  section  4  EU, all people: 67 h x 449 M, bn                                30.08  report: 30
+pass  section  5  floor a person, m2: 273 bn / people                             34.12  report: 34
+pass  section  5  home floor, bn m2: 77% of 273                                   210.2  report: 210
+pass  section  5  home floor a person: 210 bn / people                            26.25  report: 26
+pass  section  5  built a year, bn m2: 12.7 M x 365                               4.636  report: 4.6
+pass  section  5  shortage, bn m2: 269 M x 60                                     16.14  report: 16.1
+pass  section  5  years of building: 16.1 / 4.6                                     3.5  report: 3.5
+pass  section  5  shortage / all floor: 16.1 / 273                              0.05897  report: 0.059
+pass  section  5  shortage / home floor: 16.1 / 210                             0.07667  report: 0.077
+pass  section  5  China empty homes / shortage: 190 M / 4 / 269 M                0.1766  report: 0.18
+pass  section  5  Japan unused / shortage: 3.9 / 269                             0.0145  report: 0.014
+pass  section  6  20 litres for all, km3                                           58.4  report: 58
+pass  section  6  50 litres for all, km3                                            146  report: 146
+pass  section  6  100 litres for all, km3                                           292  report: 292
+pass  section  6  towns: 13% of 4,000 km3 in litres a person a day                178.1  report: 178
+pass  section  6  optimal need / withdrawn: 292 / 4,000                           0.073  report: 0.07
+pass  section  6  pipe loss / basic need: 126 / 58                                2.172  report: 2.17
+pass  section  8  doctors + nurses + midwives, M                                     44  report: 44
+pass  section  8  all health workers, M                                            65.1  report: 65.1
+pass  section  8  threshold: people for each worker, 1,000 / 4.45                 224.7  report: 225
+pass  section  8  257 bn hours in full-time workers, M                            128.5  report: 129
+pass  section  8  15 M missing x 2,000 h / world hours                         0.004085  report: 0.004
+pass  section  9  44 M teachers x 2,000 h / world hours                         0.01198  report: 0.012
+pass  section  2  55 M missing workers x 2,000 h / world hours                  0.01498  report: 0.015
+pass  section  2  55 M of 3,430 M workers: 1 in                                   62.36  report: 62
+pass  section 10  transport hours: 317 + 305 + 309                                  931  report: 931
+pass  section 10  seat in use: 1.5 / 5 x 4%                                       0.012  report: 0.012
+pass  section 10  people for each vehicle made: people / 92.7 M                    86.3  report: 86
+pass  section 11  166,754 TWh in exajoules                                        600.3  report: 600
+pass  section 11  US rejected: 62.3 / 94.6                                       0.6586  report: 0.66
+pass  section 11  final / supply, 2019: 418 / 606                                0.6898  report: 0.69
+pass  section 11  decent life / final: 156 / 418                                 0.3732  report: 0.37
+pass  section 11  final energy floor: 290 / 0.75                                  386.7  report: 387
+pass  section 12  extraction, bn t                                                 99.7  report: 99.7
+pass  section 12  tonnes a person: 99.7 bn / people                               12.46  report: 12.5
+pass  section 12  6 tonnes for all, bn t                                             48  report: 48
+pass  section 12  one American / decent life: 85 / 6                              14.17  report: 14
+pass  section 13  Germany, bn hours: 1,340 x 45.6 M workers                        61.1  report: 61.1
+pass  section 13  Germany factor: 61.1 / 75.7                                    0.8071  report: 0.81
+pass  section 14  Germany unpaid, bn h: 3.15 x 72.8 M x 365                        83.7  report: 84
+pass  section 14  ILO a year, bn h: 16.4 x 365                                     5986  report: 5986
+pass  section 14  US unpaid, bn h: 3.32 x 283.0 M x 365                           342.9  report: 343
+pass  section 14  US paid, bn h: 3.03 x 283.0 M x 365                               313  report: 313
+pass  section 14  ten countries: 3,306 / 4,078                                   0.8107  report: 0.81
+pass  section 16  hours a worker: 7,625 bn / 3,448 M                               2211  report: 2211
+pass  section 16  a week: 2,211 / 52                                              42.52  report: 42.5
+pass  section 16  57.6% of 6,067 M adults                                          3495  report: 3495
+pass  section 16  six countries, bn h                                              3705  report: 3704
+pass  section 16  US farms: 1.1 bn h / 2.71 M                                     405.9  report: 406
+pass  section 16  fishing: 277 bn h / 61.8 M                                       4482  report: 4480
+pass  section  3  food waste a person a day, grams: 1.05 bn t                     359.6  report: 360
+pass  section  3  thrown away, share of the energy above the need: 2.6 / 5.5     0.4727  report: 0.47
+57 of 57 sums hold

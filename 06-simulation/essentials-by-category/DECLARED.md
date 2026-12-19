@@ -241,3 +241,89 @@ A crop that is processed (pressed, milled, brewed) is followed into the region's
 - Whether the national-accounts figure is right for each country. The Penn World Table figure for Mexico (1,640) is far below the figure that other sources give for Mexico. The run prints the factor of every country so that a doubtful one can be seen.
 - Hours in the five "rest of" regions. They are not changed, so a fault there stays.
 - The faults of single rows (US farms, fishing, water supply). They stay as they are.
+
+## Declared before the run (2026-12-19): Mexico repaired, and every hours figure with paid leave taken out
+
+**Why.** A second source was read for the hours a worker a year. It supports the Penn World Table for every country it has, except Mexico. The author's standing ruling is that a doubtful input for a major producer is repaired with a second source, marked, and kept. The run also puts every hours figure of the project on the hours with paid leave taken out. Until now only the table of hours by buying region used them.
+
+| Input | Measured or assumed | Source |
+|---|---|---|
+| Hours a worker a year, 44 countries, 2022 | Published | Penn World Table, on [Our World in Data](https://ourworldindata.org/grapher/annual-working-hours-per-worker?tab=table&time=2022). All 44 values in `hours_per_worker.py` were compared again with the series on 2026-12-19, and all 44 match |
+| Hours a worker a year, 37 of the 44 countries (36 for 2022; Turkey for 2021) | Published | OECD, "Average annual hours actually worked per worker", total employment, read from the [OECD data service](https://www.oecd.org/en/data/indicators/hours-worked.html) on 2026-12-19 |
+| The repair rule | **A rule of this run, not a measurement** | Where the Penn World Table figure differs from the OECD figure by more than 10%, the OECD figure is used and the country is marked |
+| The other inputs | As in the run above | |
+
+**What the comparison showed, before the run.** For 36 countries the two sources differ by 3% or less. Japan is the largest of these: 1,652 against 1,607. Turkey: 1,732 in both sources for 2021. **Mexico: 1,640 in the Penn World Table and 2,246 in the OECD series, 27% apart.** The table's own figure for Mexico is 2,262. So the rule changes one country.
+
+**Known before the run, so not predictions.** The totals of the earlier corrected run (world 7,312 billion hours; the ten essentials 78.5% of the hours behind final purchases; ten countries' paid hours 4,053 billion).
+
+| Id | Check | Passes when |
+|---|---|---|
+| M1 (level) | Mexico's factor | between 0.98 and 1.00. It was 0.73 |
+| M2 (level) | World hours, corrected | between 7,340 and 7,352 billion. It was 7,312; Mexico adds about 34 |
+| M3 (level) | World hours for each person a year | between 928 and 931. It was 925 |
+| M4 (level) | United States, hours a person gets ÷ hours worked for each person | between 1.78 and 1.83. It was 1.79. Goods from Mexico now hold more hours |
+| M5 (level) | Germany, corrected hours, and Germany's ratio | 57.3 billion as before; ratio between 1.95 and 1.98 |
+| L0 to L3 | As in the run above | as above |
+| F1 (level) | Crop hours with suppliers, world | between 1,130 and 1,203 billion. The table as it is gives 1,203 |
+| F2 (share) | Share of crop hours on the line "food for people" | between 66% and 70%. It was 68% |
+| F3 (level) | Hours behind food above the need | between 290 and 332 billion. It was 332 |
+| F4 (level) | Hours to grow one person's food energy for a year | Canada between 2.5 and 3.5 (was 3.1). Africa outside South Africa between 184 and 188 (was 187) |
+| C1 (share) | Each category's share of the world's hours worked | moves by no more than 1.0 percentage point against the table as it is |
+| C2 (share) | The ten essentials, share of the hours behind final purchases | between 77.5% and 79.5% |
+
+**What it cannot show.**
+
+- Whether the OECD figure for Mexico is right. It is close to the table's own figure and to the figures of earlier years (2,228 to 2,258 for 2018 to 2023).
+- The seven named countries that the OECD series does not have (China, India, Brazil, Russia, Indonesia, South Africa, Taiwan). They keep the Penn World Table figure with no second source from this run.
+- The one-factor-for-a-country assumption, the "rest of" regions, and the faults of single rows stay as they were.
+
+## Declared before the check (2026-12-19): the paid-leave factors against the total hours of the national accounts
+
+**Why.** The author chose to test the hours against a second kind of source before the new peer ratios go into any document. A first reading gave a warning. The OECD's same-method count (the "simplified component method", read in an article of the UK Office for National Statistics) puts Germany's hours a worker 6.4% above Germany's official figure for 2016.
+
+**What may be wrong in the factor.** The factor in use is: hours a worker of the national accounts ÷ the table's hours a worker. That is right only if the national accounts and the table count the same number of workers. If the national accounts count more workers (for example people with small jobs), their hours a worker are lower for that reason, and the factor takes too much out.
+
+**The test.** For each country with a figure: total hours actually worked in the national accounts for 2022 ÷ the table's total hours. Call it the total-hours factor. Sources: Eurostat, national accounts employment data (hours worked, total economy, domestic concept), and the OECD for countries outside the European Union.
+
+| # | Kind | Declaration | It fails if |
+|---|---|---|---|
+| T1 | Level | Germany's total-hours factor is between 0.79 and 0.83 (expected about 0.81: about 61 billion hours against 75.7). The factor in use is 0.757 | outside the range |
+| T2 | Rule | A country's factor in use **is supported** if it is within 0.03 of its total-hours factor, and **is not supported** if the gap is larger | (a rule, not a prediction) |
+| T3 | Level | The national accounts count more workers than the table in Germany (about 45.6 million against 42.7) | the two counts are within 2% |
+| T4 | Open | For the United States, Japan, France and Sweden no prediction is made | |
+
+**What follows, decided before the data are read.** If the factors of countries with more than a quarter of the 44 named countries' hours are not supported, the factors are replaced by the total-hours factors where they exist, and every hours figure is run again. The figures put into the report, the short paper and the Overview on 2026-12-19 are then corrected again, and the author is told before anything is published.
+
+**What it cannot show.** Whether the national accounts measure hours the same way in every country; the OECD says they do not. The check removes one known fault (two different counts of workers) and not the others.
+
+### What the check showed (2026-12-19), and the run declared from it
+
+**Read at the source:** total hours worked and persons employed in the national accounts for 2022, for 29 European countries (Eurostat, `nama_10_a10_e`, total economy, domestic concept) and for 18 OECD countries (OECD productivity database, measures HRSTO and EMP).
+
+| # | Result |
+|---|---|
+| T1 | **HELD.** Germany's total-hours factor is 0.813 (61.5 billion hours against 75.7). The factor in use was 0.757 |
+| T2 | **The factor in use is not supported in 18 of 29 European countries**, with 248 of their 402 billion table hours. In 16 of the 18 it takes too much out. For the 29 together the factor in use is 0.842, and the national accounts' totals give 0.892. For the United States: 0.900 in use, 0.864 by the totals (286.8 billion hours against 331.9) |
+| T3 | **HELD.** Germany: 45.6 million workers in the national accounts, 42.7 million in the table |
+| T4 | Japan 0.802 by the totals against 0.808 in use (supported). France 0.825 against 0.799 (supported, gap 0.026). Sweden 0.826 by the OECD's hours and 0.913 by Eurostat's, against 0.795 (not supported) |
+
+**Two causes.** (1) The national accounts and the table count different numbers of workers. (2) For some countries two official sources give different hours a worker: Sweden 1,436 (OECD) and 1,584 (Eurostat), Poland 1,818 and 2,037, Austria 1,437 and 1,537, Portugal 1,720 and 1,856. The OECD uses its own same-method estimate for these countries.
+
+**The rule as written was not met, and the factors are changed all the same.** The countries whose factor is not supported hold about 11% of the 44 named countries' hours, below the quarter that was declared, because China and India have no second figure. Among the countries that have one, about half of the hours are not supported. The fault is in the method, so it is repaired.
+
+## Declared before the run (2026-12-19): the hours a worker with the national accounts' count of workers
+
+**The repaired rule.** Corrected hours of a country = hours a worker of the national accounts × the national accounts' count of workers. The count of the national accounts is used where it is within 10% of the table's count. Where it is further away (Greece, Luxembourg, Cyprus, Mexico) or was not read (China, India, Brazil, Russia, Indonesia, South Africa, Taiwan), the table's count is used, as before. **The 10% limit is a rule of this run and not a measurement.**
+
+| # | Kind | Declaration | It fails if |
+|---|---|---|---|
+| H1 | Level | Germany's factor is between 0.80 and 0.82 | outside |
+| H2 | Level | The United States' factor is between 0.855 and 0.875 | outside |
+| H3 | Level | World hours are between 7,330 and 7,380 billion. They were 7,346 | outside |
+| H4 | Level | Peer ratio Germany ÷ United States, every payer: between 0.80 and 0.85. It was 0.781 with the factor in use and 0.836 in the table as it is | outside |
+| H5 | Level | Germany's middle fifth: between 930 and 990 hours a person a year (914 in the Overview of 2026-12-19; 1,048 in the table as it is). The Netherlands: between 1,380 and 1,440 | outside either |
+| H6 | Open | Whether the French and Swedish methods have an upper edge again. No prediction | |
+| L0 to L3, M1 | As before | as before | |
+
+**What it cannot show.** Whether the count of workers in the national accounts is the right one for each country. Whether the hours a worker are comparable between countries.

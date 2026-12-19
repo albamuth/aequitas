@@ -1,8 +1,8 @@
 <!-- tag: ovw-aequitas-overview -->
 # Aequitas — Overview
 
-> **Version:** 1.1
-> **Date:** 2026-11-20
+> **Version:** 1.3
+> **Date:** 2026-12-19
 > **Audience:** everyone. No economics background is needed.
 > **Rigorous version:** [`Aequitas_Foundations.md`](Aequitas_Foundations.md). Where the two differ, Foundations governs.
 
@@ -520,7 +520,7 @@ Someone has to confirm the hours, as today. The person in charge may do it, or t
 
 ### How many hours a year of consumption takes
 
-Everything you use in a year took other people's work. Add those hours up for one typical person, and the total is between about 1,000 and 1,450 hours a year, in seven rich nations from France (1,036 hours) to the Netherlands (1,454 hours).[^nations] That is 20 to 28 hours a week. "Typical" means the middle of the income range: put all households in order from poorest to richest, divide them into five equal groups, and take the middle group.
+Everything you use in a year took other people's work. Add those hours up for one typical person, and the total is between about 900 and 1,400 hours a year, in seven rich nations from Germany (935 hours) to the Netherlands (1,388 hours).[^nations] That is 18 to 27 hours a week. "Typical" means the middle of the income range: put all households in order from poorest to richest, divide them into five equal groups, and take the middle group.
 
 ---
 
@@ -672,7 +672,7 @@ Under Aequitas a wasteful method has a higher cost, so the records favour the me
 
 [^beside-money]: [Foundations, section 4.8](Aequitas_Foundations.md#48-it-takes-people-in-it-merges-with-other-networks-and-it-can-end), the part on trading across the money boundary.
 
-[^nations]: [The middle fifth, by country](../06-simulation/median-lifestyle/MIDDLE_FIFTH.md). The numbers are per person of all ages. They count every payer: households, non-profit bodies and government. Data: EXIOBASE for 2022, with household surveys of 2015 to 2023.
+[^nations]: [The middle fifth, by country](../06-simulation/median-lifestyle/MIDDLE_FIFTH.md). The numbers are per person of all ages. They count every payer: households, non-profit bodies and government. Data: EXIOBASE for 2022, with household surveys of 2015 to 2023. Paid holidays are not counted as work: each country's hours follow the hours of its national accounts.
 
 [^privacy]: [Foundations, section 4.5](Aequitas_Foundations.md#45-it-credits-work) and [section 4.7](Aequitas_Foundations.md#47-it-publishes-its-own-workings-and-settles-disputes).
 

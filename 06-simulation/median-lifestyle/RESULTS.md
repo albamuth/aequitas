@@ -76,3 +76,40 @@ The US also sits **below the median** on material consumption per hour worked (1
 | `figD_average.png` | Mean against median |
 
 Three older figures from the superseded v1 estimate are in [`99-superseded/`](99-superseded/).
+
+## The middle fifth with paid leave taken out (2026-12-19)
+
+**Why.** The hours table counts each worker's usual week for 52 weeks, so it counts paid holidays as work. The project [`essentials-by-category`](../essentials-by-category/RESULTS.md) sets each named country's hours to the hours of its national accounts. This run applies those hours to the middle-fifth figures of [`MIDDLE_FIFTH.md`](MIDDLE_FIFTH.md). Nothing else is changed.
+
+**Two runs were made on the same day.** The first used a paid-leave step that a test then withdrew (it took too much out of most European countries). Its five declared checks (N1 to N5, in [`DECLARED.md`](DECLARED.md)) held as written. The figures below are from the second run, with the repaired step.
+
+| Id | Declared before the second run (in `../essentials-by-category/DECLARED.md`) | Result |
+|---|---|---|
+| H4 | Peer ratio Germany ÷ United States, every payer, between 0.80 and 0.85 | **HELD:** 0.815 |
+| H5 | Germany's middle fifth between 930 and 990; the Netherlands' between 1,380 and 1,440 | **HELD:** 935 and 1,388 |
+
+The script's six self-tests pass with the option.
+
+| Country | Middle fifth, the table as it is | First run (withdrawn) | **Middle fifth, repaired step** | Change against the table | Average, repaired step | Share of the hours worked abroad |
+|---|--:|--:|--:|--:|--:|--:|
+| Netherlands | 1,454 | 1,382 | **1,388** | -4.5% | 1,430 | 79% |
+| Belgium | 1,437 | 1,344 | **1,349** | -6.1% | 1,385 | 82% |
+| Denmark | 1,284 | 1,168 | **1,184** | -7.8% | 1,326 | 74% |
+| Great Britain | 1,270 | 1,154 | **1,148** | -9.6% | 1,193 | 64% |
+| Norway | 1,227 | 1,104 | **1,112** | -9.4% | 1,123 | 65% |
+| Finland | 1,118 | 1,017 | **1,029** | -8.0% | 1,048 | 62% |
+| United States | 1,104 | 1,031 | **1,011** | -8.4% | 1,175 | 50% |
+| Sweden | 1,070 | 951 | **965** | -9.8% | 1,011 | 65% |
+| Austria | 1,061 | 940 | **956** | -9.9% | 971 | 67% |
+| France | 1,036 | 927 | **938** | -9.5% | 998 | 62% |
+| Germany | 1,048 | 914 | **935** | -10.8% | 957 | 65% |
+
+*Hours per person per year, every payer. EXIOBASE 3, 2022.*
+
+**In plain words: with paid holidays taken out, a typical life in these countries takes 935 to 1,388 hours of other people's work a year, which is 18 to 27 hours a week. The table as it is gave 1,036 to 1,454, or 20 to 28 hours a week.**
+
+**The peer ratios, every payer, averages:** Germany 957 ÷ United States 1,175 = 0.815; Japan 944 (0.804); France 998 (0.849); Sweden 1,011 (0.860). In the table as it is they were 0.836, 0.836, 0.858 and 0.873.
+
+**What it does not show.** Whether one factor fits every industry of a country. The hours of the "rest of" regions, which keep the table's figure. Whether the national-accounts hours can be compared between countries: the OECD says that its hours figures are for comparing years and are unsuitable for comparing the level between countries. The United States anchor of 1,380 hours: its home part uses 1,800 hours a job a year, which is an hours-worked figure, and its import part was not run again (see `../stable-band/RESULTS_PAYERS_PAID_LEAVE.md`, section 4).
+
+**Run it.** `python middle_fifth.py --pwt` (about 4 minutes; writes `middle_fifth_pwt_result.json`) and `python q6_payers.py --pwt`. Outputs: `MIDDLE_FIFTH_PWT_RUN.txt`, `Q6_PAYERS_PWT_RUN.txt`.

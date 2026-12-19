@@ -1,0 +1,979 @@
+{
+ "lines": [
+  "food for people",
+  "animal feed",
+  "by-products (mostly feed)",
+  "fuel and industry",
+  "lost before the shop",
+  "seed",
+  "other (stocks, tourists, residuals)"
+ ],
+ "hours": {
+  "food for people": 782540879319.6572,
+  "animal feed": 131348555277.23688,
+  "by-products (mostly feed)": 69176527998.92676,
+  "fuel and industry": 65383464304.383766,
+  "lost before the shop": 75630996747.10802,
+  "seed": 28408131451.570858,
+  "other (stocks, tourists, residuals)": 8119127901.116251
+ },
+ "kcal": {
+  "food for people": 7164471737131134.0,
+  "animal feed": 4353223535715332.0,
+  "by-products (mostly feed)": 1200620996880000.5,
+  "fuel and industry": 2207907026433167.8,
+  "lost before the shop": 777788654810364.6,
+  "seed": 367425620000000.0,
+  "other (stocks, tourists, residuals)": 49886660000000.0
+ },
+ "total_crop_hours": 1160607683000.0,
+ "by_region": {
+  "AT": {
+   "food for people": 115374226.84008177,
+   "animal feed": 52155899.13358005,
+   "by-products (mostly feed)": 30097714.584276773,
+   "fuel and industry": 34197119.72575918,
+   "lost before the shop": 8249224.436783636,
+   "seed": 2928539.9689152637,
+   "other (stocks, tourists, residuals)": 3766275.310603328
+  },
+  "BE": {
+   "food for people": 92571075.47694078,
+   "animal feed": 32465180.714040227,
+   "by-products (mostly feed)": 19031476.171892136,
+   "fuel and industry": 18462315.94977571,
+   "lost before the shop": 5251480.944397837,
+   "seed": 1486050.7274930507,
+   "other (stocks, tourists, residuals)": 2608420.0154602546
+  },
+  "BG": {
+   "food for people": 300405708.86560696,
+   "animal feed": 169616610.0485431,
+   "by-products (mostly feed)": 53185319.03397313,
+   "fuel and industry": 67171270.77906719,
+   "lost before the shop": 33907383.904763184,
+   "seed": 19961503.206676003,
+   "other (stocks, tourists, residuals)": 6804204.161370458
+  },
+  "CY": {
+   "food for people": 17275304.829092648,
+   "animal feed": 1608408.471938986,
+   "by-products (mostly feed)": 1058527.691762667,
+   "fuel and industry": 232546.13295280054,
+   "lost before the shop": 859143.8521217405,
+   "seed": 608456.6441796867,
+   "other (stocks, tourists, residuals)": 600612.3779514664
+  },
+  "CZ": {
+   "food for people": 208492888.17977712,
+   "animal feed": 89070020.05152643,
+   "by-products (mostly feed)": 34417792.38213629,
+   "fuel and industry": 29880617.345580257,
+   "lost before the shop": 10980712.413852569,
+   "seed": 11328548.96419267,
+   "other (stocks, tourists, residuals)": 858420.6629347161
+  },
+  "DE": {
+   "food for people": 470626242.5076227,
+   "animal feed": 295060344.1192671,
+   "by-products (mostly feed)": 167885134.7573998,
+   "fuel and industry": 143482633.9657034,
+   "lost before the shop": 30670687.91803045,
+   "seed": 21341231.293823525,
+   "other (stocks, tourists, residuals)": 65725.4381529972
+  },
+  "DK": {
+   "food for people": 23858253.24075194,
+   "animal feed": 71090238.4574324,
+   "by-products (mostly feed)": 3250435.8397385,
+   "fuel and industry": 8454399.070910968,
+   "lost before the shop": 3276729.7984440597,
+   "seed": 2129342.5363362255,
+   "other (stocks, tourists, residuals)": 1601.0563858953933
+  },
+  "EE": {
+   "food for people": 31215241.69140596,
+   "animal feed": 14934380.678804679,
+   "by-products (mostly feed)": 5566900.413941224,
+   "fuel and industry": 2829512.5187407867,
+   "lost before the shop": 1107814.852597529,
+   "seed": 2151511.2854529093,
+   "other (stocks, tourists, residuals)": 32638.559056914586
+  },
+  "ES": {
+   "food for people": 872225538.7015707,
+   "animal feed": 281296420.1166863,
+   "by-products (mostly feed)": 103657834.14598444,
+   "fuel and industry": 176295668.17490897,
+   "lost before the shop": 82541330.957215,
+   "seed": 22216967.096667916,
+   "other (stocks, tourists, residuals)": 133240.80696660493
+  },
+  "FI": {
+   "food for people": 40166676.77344616,
+   "animal feed": 21601759.373773586,
+   "by-products (mostly feed)": 5377801.882358304,
+   "fuel and industry": 6025182.033739447,
+   "lost before the shop": 2527356.916897664,
+   "seed": 3962484.9353606333,
+   "other (stocks, tourists, residuals)": 1738.0844242166606
+  },
+  "FR": {
+   "food for people": 874241959.3362471,
+   "animal feed": 360334651.1688379,
+   "by-products (mostly feed)": 172107996.22704464,
+   "fuel and industry": 242965483.16538233,
+   "lost before the shop": 114223267.93097828,
+   "seed": 39595463.53675217,
+   "other (stocks, tourists, residuals)": 1854178.6347576394
+  },
+  "GR": {
+   "food for people": 662385498.0136127,
+   "animal feed": 259899344.50335014,
+   "by-products (mostly feed)": 76726239.74986489,
+   "fuel and industry": 98684424.53024624,
+   "lost before the shop": 75886273.12630789,
+   "seed": 24740318.78795419,
+   "other (stocks, tourists, residuals)": 618901.2886638308
+  },
+  "HR": {
+   "food for people": 89571566.5748916,
+   "animal feed": 26539758.36785567,
+   "by-products (mostly feed)": 4645917.831966747,
+   "fuel and industry": 15586100.034575008,
+   "lost before the shop": 5225715.453740077,
+   "seed": 1085591.8849674896,
+   "other (stocks, tourists, residuals)": 65349.85200340615
+  },
+  "HU": {
+   "food for people": 389632611.60970753,
+   "animal feed": 191871583.60587373,
+   "by-products (mostly feed)": 50278117.52807601,
+   "fuel and industry": 50291496.06281828,
+   "lost before the shop": 12832911.715259127,
+   "seed": 17686687.96948477,
+   "other (stocks, tourists, residuals)": 9875591.50878054
+  },
+  "IE": {
+   "food for people": 59527817.47685008,
+   "animal feed": 23004946.832233924,
+   "by-products (mostly feed)": 7043694.068765892,
+   "fuel and industry": 7146601.22301234,
+   "lost before the shop": 1075644.5877309192,
+   "seed": 385295.8114068427,
+   "other (stocks, tourists, residuals)": 0.0
+  },
+  "IT": {
+   "food for people": 1130552095.2936177,
+   "animal feed": 232387448.58746824,
+   "by-products (mostly feed)": 330479096.90047544,
+   "fuel and industry": 157370396.09426755,
+   "lost before the shop": 46847069.048040606,
+   "seed": 21118894.681619503,
+   "other (stocks, tourists, residuals)": 544999.394510991
+  },
+  "LT": {
+   "food for people": 56781684.810640365,
+   "animal feed": 40653666.16795786,
+   "by-products (mostly feed)": 11180536.992536247,
+   "fuel and industry": 17975340.88578166,
+   "lost before the shop": 7788973.061123125,
+   "seed": 11393926.910607774,
+   "other (stocks, tourists, residuals)": 1265871.171352976
+  },
+  "LU": {
+   "food for people": 9831622.291638296,
+   "animal feed": 6538432.2427062215,
+   "by-products (mostly feed)": 2544878.953522968,
+   "fuel and industry": 486785.13428991265,
+   "lost before the shop": 705998.6132016961,
+   "seed": 231090.96569771157,
+   "other (stocks, tourists, residuals)": 191.79894319240256
+  },
+  "LV": {
+   "food for people": 47460172.86708757,
+   "animal feed": 29840563.28717303,
+   "by-products (mostly feed)": 7957899.7881581355,
+   "fuel and industry": 4939551.698985558,
+   "lost before the shop": 2666238.872680407,
+   "seed": 4589491.165951865,
+   "other (stocks, tourists, residuals)": 197082.31996343358
+  },
+  "MT": {
+   "food for people": 32714118.959546816,
+   "animal feed": 1288676.1214246356,
+   "by-products (mostly feed)": 32143341.214558773,
+   "fuel and industry": 281884.1378337478,
+   "lost before the shop": 189424.85202944436,
+   "seed": 0.0,
+   "other (stocks, tourists, residuals)": 160554.71460658446
+  },
+  "NL": {
+   "food for people": 352676092.204262,
+   "animal feed": 85504692.8225599,
+   "by-products (mostly feed)": 75363386.11024974,
+   "fuel and industry": 87726546.72142467,
+   "lost before the shop": 24599648.531576693,
+   "seed": 17372742.177889947,
+   "other (stocks, tourists, residuals)": 160891.43203704845
+  },
+  "PL": {
+   "food for people": 383620016.4964623,
+   "animal feed": 373356454.5561606,
+   "by-products (mostly feed)": 90164849.77218384,
+   "fuel and industry": 106309058.47560875,
+   "lost before the shop": 51129758.25198067,
+   "seed": 41433176.98858602,
+   "other (stocks, tourists, residuals)": 820685.4590177564
+  },
+  "PT": {
+   "food for people": 197796533.78632274,
+   "animal feed": 25499867.777149864,
+   "by-products (mostly feed)": 33146634.365141872,
+   "fuel and industry": 16121604.87787956,
+   "lost before the shop": 17286130.045589756,
+   "seed": 4234222.442191813,
+   "other (stocks, tourists, residuals)": 6.705724432639591
+  },
+  "RO": {
+   "food for people": 1525088090.7336233,
+   "animal feed": 656613240.669629,
+   "by-products (mostly feed)": 114753322.32528721,
+   "fuel and industry": 216347749.8267131,
+   "lost before the shop": 70488997.46161704,
+   "seed": 138241532.3165961,
+   "other (stocks, tourists, residuals)": 1172066.6665342199
+  },
+  "SE": {
+   "food for people": 38351166.57714428,
+   "animal feed": 29801126.78481272,
+   "by-products (mostly feed)": 14946669.965541964,
+   "fuel and industry": 8409482.748937476,
+   "lost before the shop": 2495258.3481630245,
+   "seed": 2150240.610357427,
+   "other (stocks, tourists, residuals)": 14054.965043106557
+  },
+  "SI": {
+   "food for people": 26142198.62665208,
+   "animal feed": 6390043.5472592665,
+   "by-products (mostly feed)": 6432410.752966586,
+   "fuel and industry": 795029.0834133155,
+   "lost before the shop": 4312827.658245858,
+   "seed": 397229.8272612127,
+   "other (stocks, tourists, residuals)": 71260.50420168067
+  },
+  "SK": {
+   "food for people": 70115545.49078533,
+   "animal feed": 54697061.26117886,
+   "by-products (mostly feed)": 20534020.740210954,
+   "fuel and industry": 12822103.83211711,
+   "lost before the shop": 6344390.905202722,
+   "seed": 4883967.591795082,
+   "other (stocks, tourists, residuals)": 303910.178709936
+  },
+  "GB": {
+   "food for people": 326923819.4530255,
+   "animal feed": 176171045.32681042,
+   "by-products (mostly feed)": 101594258.0901267,
+   "fuel and industry": 54601114.69413211,
+   "lost before the shop": 17812379.944194812,
+   "seed": 11605606.256285604,
+   "other (stocks, tourists, residuals)": 441776.235424764
+  },
+  "US": {
+   "food for people": 2032171178.3173728,
+   "animal feed": 901655000.0926794,
+   "by-products (mostly feed)": 741099791.8510594,
+   "fuel and industry": 647677975.2185405,
+   "lost before the shop": 159913503.0551444,
+   "seed": 57054763.635166846,
+   "other (stocks, tourists, residuals)": 1952787.83003677
+  },
+  "JP": {
+   "food for people": 2584304729.4339595,
+   "animal feed": 50245514.12694842,
+   "by-products (mostly feed)": 228874339.18882445,
+   "fuel and industry": 45460306.15751259,
+   "lost before the shop": 130888739.59689094,
+   "seed": 22345367.721320264,
+   "other (stocks, tourists, residuals)": 388003.77454360685
+  },
+  "CN": {
+   "food for people": 131317703536.27483,
+   "animal feed": 39144042779.72581,
+   "by-products (mostly feed)": 16212532140.08862,
+   "fuel and industry": 19347054798.73286,
+   "lost before the shop": 11383473966.289736,
+   "seed": 1825664424.4765358,
+   "other (stocks, tourists, residuals)": 4483354.411621365
+  },
+  "CA": {
+   "food for people": 452441533.22908026,
+   "animal feed": 198481854.63672188,
+   "by-products (mostly feed)": 112419520.19345677,
+   "fuel and industry": 121572621.84144343,
+   "lost before the shop": 43540694.45982844,
+   "seed": 43532419.428417325,
+   "other (stocks, tourists, residuals)": 3410356.211051943
+  },
+  "KR": {
+   "food for people": 1884733788.4150321,
+   "animal feed": 48808186.01356142,
+   "by-products (mostly feed)": 240662089.69158328,
+   "fuel and industry": 57248264.0681233,
+   "lost before the shop": 109735897.28584762,
+   "seed": 13110481.659652274,
+   "other (stocks, tourists, residuals)": 58292.86619977917
+  },
+  "BR": {
+   "food for people": 5088513851.878334,
+   "animal feed": 1355685740.5949283,
+   "by-products (mostly feed)": 1432605863.6899736,
+   "fuel and industry": 1301992986.2055242,
+   "lost before the shop": 751693122.008199,
+   "seed": 107485001.56679021,
+   "other (stocks, tourists, residuals)": 7026434.05625055
+  },
+  "IN": {
+   "food for people": 253274031440.47516,
+   "animal feed": 20810083341.76188,
+   "by-products (mostly feed)": 24340642979.13231,
+   "fuel and industry": 9482809788.99718,
+   "lost before the shop": 17178961999.600458,
+   "seed": 8151126377.331387,
+   "other (stocks, tourists, residuals)": 1870437072.7016325
+  },
+  "MX": {
+   "food for people": 5176286842.062563,
+   "animal feed": 1061633256.0319747,
+   "by-products (mostly feed)": 252677243.18376577,
+   "fuel and industry": 514594605.23641723,
+   "lost before the shop": 392979103.96139187,
+   "seed": 82258010.13108231,
+   "other (stocks, tourists, residuals)": 2795939.392804086
+  },
+  "RU": {
+   "food for people": 2749067376.8881907,
+   "animal feed": 1844048995.8136199,
+   "by-products (mostly feed)": 198854706.70679083,
+   "fuel and industry": 310921537.0193708,
+   "lost before the shop": 208868372.69797218,
+   "seed": 613887343.5251611,
+   "other (stocks, tourists, residuals)": 2357667.348894935
+  },
+  "AU": {
+   "food for people": 475803615.56844443,
+   "animal feed": 271708019.35790104,
+   "by-products (mostly feed)": 84798909.08405943,
+   "fuel and industry": 61135454.17518419,
+   "lost before the shop": 36754104.886261016,
+   "seed": 22821937.875035353,
+   "other (stocks, tourists, residuals)": 1218959.0531145118
+  },
+  "CH": {
+   "food for people": 10184790.719876666,
+   "animal feed": 992149.5325451612,
+   "by-products (mostly feed)": 1856076.1456448403,
+   "fuel and industry": 212216.320264194,
+   "lost before the shop": 403139.831333695,
+   "seed": 50301.90223701084,
+   "other (stocks, tourists, residuals)": 171325.548098434
+  },
+  "TR": {
+   "food for people": 4327980604.479825,
+   "animal feed": 1172875307.3915403,
+   "by-products (mostly feed)": 315448808.61891454,
+   "fuel and industry": 129843681.4138614,
+   "lost before the shop": 394631806.7635513,
+   "seed": 153095399.5234568,
+   "other (stocks, tourists, residuals)": 1428391.8088515801
+  },
+  "TW": {
+   "food for people": 517157217.58426476,
+   "animal feed": 72142171.0727291,
+   "by-products (mostly feed)": 69610303.21210939,
+   "fuel and industry": 502072770.6631781,
+   "lost before the shop": 16622376.344697658,
+   "seed": 2966658.64906868,
+   "other (stocks, tourists, residuals)": 338502.4739523654
+  },
+  "NO": {
+   "food for people": 9480954.492880316,
+   "animal feed": 10028319.182801645,
+   "by-products (mostly feed)": 1794986.827603889,
+   "fuel and industry": 3054702.7782551143,
+   "lost before the shop": 551126.5646949572,
+   "seed": 265910.1537640788,
+   "other (stocks, tourists, residuals)": 0.0
+  },
+  "ID": {
+   "food for people": 39949797976.50519,
+   "animal feed": 1538679075.5325274,
+   "by-products (mostly feed)": 6248320873.497411,
+   "fuel and industry": 6753385238.953281,
+   "lost before the shop": 2632741640.561823,
+   "seed": 142702502.3493748,
+   "other (stocks, tourists, residuals)": 400522692.6003972
+  },
+  "ZA": {
+   "food for people": 3417200656.987398,
+   "animal feed": 542915361.077552,
+   "by-products (mostly feed)": 144708473.43382853,
+   "fuel and industry": 115175436.94123726,
+   "lost before the shop": 268227636.19400722,
+   "seed": 67752920.92486197,
+   "other (stocks, tourists, residuals)": 1653514.4411143155
+  },
+  "WA": {
+   "food for people": 79717729659.34465,
+   "animal feed": 16059822949.312603,
+   "by-products (mostly feed)": 5129714820.534956,
+   "fuel and industry": 11594833957.225132,
+   "lost before the shop": 7608317855.865449,
+   "seed": 1655575626.907428,
+   "other (stocks, tourists, residuals)": 123605130.8097844
+  },
+  "WL": {
+   "food for people": 18538191761.053818,
+   "animal feed": 4583769159.93682,
+   "by-products (mostly feed)": 1646955079.0826118,
+   "fuel and industry": 2209348402.0713367,
+   "lost before the shop": 1964847002.7200654,
+   "seed": 487380840.8045466,
+   "other (stocks, tourists, residuals)": 68420754.3307998
+  },
+  "WE": {
+   "food for people": 2171118735.819571,
+   "animal feed": 1327320689.3926625,
+   "by-products (mostly feed)": 175687224.45403123,
+   "fuel and industry": 358718286.3991243,
+   "lost before the shop": 270446021.40579927,
+   "seed": 408018097.3198089,
+   "other (stocks, tourists, residuals)": 6574945.209002378
+  },
+  "WF": {
+   "food for people": 204251853974.31598,
+   "animal feed": 35015540602.056816,
+   "by-products (mostly feed)": 9632302435.197441,
+   "fuel and industry": 9920179557.07067,
+   "lost before the shop": 29943746249.394176,
+   "seed": 13815799374.553814,
+   "other (stocks, tourists, residuals)": 5227701807.411086
+  },
+  "WM": {
+   "food for people": 16149501328.102629,
+   "animal feed": 1728784939.7962523,
+   "by-products (mostly feed)": 389389126.8316232,
+   "fuel and industry": 320279697.97069603,
+   "lost before the shop": 1492369613.2179236,
+   "seed": 305977574.5474442,
+   "other (stocks, tourists, residuals)": 362141719.53343236
+  }
+ },
+ "by_crop": {
+  "Paddy rice": {
+   "food for people": 94473669102.47311,
+   "animal feed": 3633498341.8673024,
+   "by-products (mostly feed)": 19780046431.484264,
+   "fuel and industry": 1872417346.3961549,
+   "lost before the shop": 4948000283.201483,
+   "seed": 2329239333.5618052,
+   "other (stocks, tourists, residuals)": 963853161.0158687
+  },
+  "Wheat": {
+   "food for people": 63187142078.078354,
+   "animal feed": 6935129861.912308,
+   "by-products (mostly feed)": 6739678621.265677,
+   "fuel and industry": 1059412240.5133934,
+   "lost before the shop": 4417622869.104193,
+   "seed": 2729111951.6587934,
+   "other (stocks, tourists, residuals)": 114128377.46728893
+  },
+  "Cereal grains nec": {
+   "food for people": 8158102280.220948,
+   "animal feed": 29120597949.72101,
+   "by-products (mostly feed)": 1376193825.6977398,
+   "fuel and industry": 6656525814.032712,
+   "lost before the shop": 2194753771.7362595,
+   "seed": 680592388.0124322,
+   "other (stocks, tourists, residuals)": 57334970.57889793
+  },
+  "Vegetables, fruit, nuts": {
+   "food for people": 481575361037.3885,
+   "animal feed": 82287270097.41278,
+   "by-products (mostly feed)": 8487513695.772129,
+   "fuel and industry": 24430579142.34456,
+   "lost before the shop": 53302866562.87864,
+   "seed": 20386664868.24986,
+   "other (stocks, tourists, residuals)": 6006759595.953553
+  },
+  "Oil seeds": {
+   "food for people": 50098470916.27278,
+   "animal feed": 6745119833.614019,
+   "by-products (mostly feed)": 6548389646.194283,
+   "fuel and industry": 23103575465.971897,
+   "lost before the shop": 4736186198.518636,
+   "seed": 1851587579.7037444,
+   "other (stocks, tourists, residuals)": 789596359.7246332
+  },
+  "Sugar cane, sugar beet": {
+   "food for people": 12514411215.015041,
+   "animal feed": 2614705622.1888204,
+   "by-products (mostly feed)": 3068781927.4792104,
+   "fuel and industry": 6937116936.74842,
+   "lost before the shop": 1160262395.8184896,
+   "seed": 430935330.38421804,
+   "other (stocks, tourists, residuals)": 395572.36579718086
+  },
+  "Crops nec": {
+   "food for people": 72533722690.20876,
+   "animal feed": 12233570.520657388,
+   "by-products (mostly feed)": 23175923851.033455,
+   "fuel and industry": 1323837358.3766105,
+   "lost before the shop": 4871304665.850307,
+   "seed": 0.0,
+   "other (stocks, tourists, residuals)": 187059864.01021183
+  }
+ },
+ "animal_farm_hours": 450663348330.46844,
+ "fishing_hours": 267972655803.33252,
+ "fibre_hours": 63693586000.0,
+ "above": {
+  "AT": {
+   "supply": 3777.7218076168706,
+   "share_above": 0.37713783072757256,
+   "food_hours": 1074805058.211644,
+   "hours_above": 405349648.10896176,
+   "restaurant_hours": 1025790000.0,
+   "population": 9064680.0
+  },
+  "BE": {
+   "supply": 3914.0136281944147,
+   "share_above": 0.39882682496292954,
+   "food_hours": 4023846243.8651195,
+   "hours_above": 1604817821.5797355,
+   "restaurant_hours": 939905000.0,
+   "population": 11641820.0
+  },
+  "BG": {
+   "supply": 3003.4371623562593,
+   "share_above": 0.21656426527198513,
+   "food_hours": 532139297.06022555,
+   "hours_above": 115242355.89019838,
+   "restaurant_hours": 357518000.0,
+   "population": 6825860.0
+  },
+  "CY": {
+   "supply": 2867.1734883039935,
+   "share_above": 0.17933113932639644,
+   "food_hours": 104457367.43750988,
+   "hours_above": 18732458.71360467,
+   "restaurant_hours": 16533000.000000002,
+   "population": 1331370.0
+  },
+  "CZ": {
+   "supply": 3393.4471113971913,
+   "share_above": 0.3066047818758565,
+   "food_hours": 1125502790.8429606,
+   "hours_above": 345084537.68707365,
+   "restaurant_hours": 845179000.0,
+   "population": 10673210.0
+  },
+  "DE": {
+   "supply": 3600.6176402616206,
+   "share_above": 0.34650100758017977,
+   "food_hours": 13540662995.348373,
+   "hours_above": 4691853371.191866,
+   "restaurant_hours": 4945898000.0,
+   "population": 84086230.0
+  },
+  "DK": {
+   "supply": 3693.224537648897,
+   "share_above": 0.36288736955649126,
+   "food_hours": 793423711.5274335,
+   "hours_above": 287923443.6199387,
+   "restaurant_hours": 817783000.0,
+   "population": 5902900.0
+  },
+  "EE": {
+   "supply": 3308.4408477283655,
+   "share_above": 0.2887888560511481,
+   "food_hours": 254204193.20539698,
+   "hours_above": 73411338.15919164,
+   "restaurant_hours": 125713000.0,
+   "population": 1350090.0
+  },
+  "ES": {
+   "supply": 3355.238097960375,
+   "share_above": 0.29870848765386526,
+   "food_hours": 10623160515.027718,
+   "hours_above": 3173228211.548186,
+   "restaurant_hours": 1188670000.0,
+   "population": 47828380.0
+  },
+  "FI": {
+   "supply": 3369.273067198873,
+   "share_above": 0.3016297720397523,
+   "food_hours": 652946236.284842,
+   "hours_above": 196948024.4048111,
+   "restaurant_hours": 532527000.00000006,
+   "population": 5569300.0
+  },
+  "FR": {
+   "supply": 3542.60939665649,
+   "share_above": 0.33580032779770796,
+   "food_hours": 10888719006.241602,
+   "hours_above": 3656435411.593063,
+   "restaurant_hours": 4949745000.0,
+   "population": 66277410.0
+  },
+  "GR": {
+   "supply": 3365.218439663763,
+   "share_above": 0.30078833151909723,
+   "food_hours": 1573611411.5428872,
+   "hours_above": 473323950.9373965,
+   "restaurant_hours": 520570000.00000006,
+   "population": 10412480.0
+  },
+  "HR": {
+   "supply": 3416.4858504615445,
+   "share_above": 0.3112806248905947,
+   "food_hours": 447438281.0211788,
+   "hours_above": 139278867.71624607,
+   "restaurant_hours": 197588000.0,
+   "population": 3907030.0
+  },
+  "HU": {
+   "supply": 3484.548390325982,
+   "share_above": 0.3247331543644095,
+   "food_hours": 1519021377.4456336,
+   "hours_above": 493276603.4448909,
+   "restaurant_hours": 619049000.0,
+   "population": 9684310.0
+  },
+  "IE": {
+   "supply": 3941.6069840329283,
+   "share_above": 0.40303535853986017,
+   "food_hours": 1244874350.5022888,
+   "hours_above": 501728380.19176555,
+   "restaurant_hours": 1641353000.0,
+   "population": 5110020.0
+  },
+  "IT": {
+   "supply": 3708.7426254425,
+   "share_above": 0.3655531705386924,
+   "food_hours": 7887953803.874039,
+   "hours_above": 2883466522.068894,
+   "restaurant_hours": 4918913000.0,
+   "population": 59619110.0
+  },
+  "LT": {
+   "supply": 3357.58375172806,
+   "share_above": 0.2991984194619203,
+   "food_hours": 588255154.2793382,
+   "hours_above": 176005012.40070605,
+   "restaurant_hours": 278283000.0,
+   "population": 2816920.0
+  },
+  "LU": {
+   "supply": 3504.9273845326734,
+   "share_above": 0.3286594152039086,
+   "food_hours": 591176675.0668454,
+   "hours_above": 194295780.30966052,
+   "restaurant_hours": 354000.0,
+   "population": 653310.0
+  },
+  "LV": {
+   "supply": 3346.4845163809564,
+   "share_above": 0.2968740812987106,
+   "food_hours": 178021320.7406645,
+   "hours_above": 52849916.04646788,
+   "restaurant_hours": 69322000.0,
+   "population": 1881060.0
+  },
+  "MT": {
+   "supply": 3379.8504429834948,
+   "share_above": 0.30381534931973597,
+   "food_hours": 48788967.57481206,
+   "hours_above": 14822837.226690799,
+   "restaurant_hours": 28411000.0,
+   "population": 528190.0
+  },
+  "NL": {
+   "supply": 3485.0474069057072,
+   "share_above": 0.32482984439825047,
+   "food_hours": 7465646000.0,
+   "hours_above": 2425064628.512421,
+   "restaurant_hours": 1287628000.0,
+   "population": 17904420.0
+  },
+  "PL": {
+   "supply": 3717.1583738313325,
+   "share_above": 0.36698957554108014,
+   "food_hours": 4155350997.0515933,
+   "hours_above": 1524970498.6321683,
+   "restaurant_hours": 1086572000.0,
+   "population": 38385740.0
+  },
+  "PT": {
+   "supply": 3498.4070626648345,
+   "share_above": 0.32740817239042097,
+   "food_hours": 1408338582.2270927,
+   "hours_above": 461101561.313889,
+   "restaurant_hours": 1239356000.0,
+   "population": 10417070.0
+  },
+  "RO": {
+   "supply": 3682.3463105427027,
+   "share_above": 0.3610052391695837,
+   "food_hours": 3214866174.027834,
+   "hours_above": 1160583532.0531228,
+   "restaurant_hours": 354922000.0,
+   "population": 19166770.0
+  },
+  "SE": {
+   "supply": 3327.6611975545416,
+   "share_above": 0.2928967643312992,
+   "food_hours": 1244110258.4413302,
+   "hours_above": 364395869.168842,
+   "restaurant_hours": 947352000.0,
+   "population": 10487340.0
+  },
+  "SI": {
+   "supply": 3141.9930045497176,
+   "share_above": 0.2511122728176758,
+   "food_hours": 322615812.6877363,
+   "hours_above": 81012789.97093903,
+   "restaurant_hours": 194034000.0,
+   "population": 2115230.0
+  },
+  "SK": {
+   "supply": 3014.293403773706,
+   "share_above": 0.2193858776142389,
+   "food_hours": 774973827.7509764,
+   "hours_above": 170018313.32921398,
+   "restaurant_hours": 651657000.0,
+   "population": 5473200.0
+  },
+  "GB": {
+   "supply": 3340.902771554262,
+   "share_above": 0.29569934808209575,
+   "food_hours": 10438822885.03433,
+   "hours_above": 3086753121.8491135,
+   "restaurant_hours": 6239080000.0,
+   "population": 68179320.0
+  },
+  "US": {
+   "supply": 3929.5688209254204,
+   "share_above": 0.4012065681430502,
+   "food_hours": 37147453948.99114,
+   "hours_above": 14903802514.126736,
+   "restaurant_hours": 23627918000.0,
+   "population": 341534050.0
+  },
+  "JP": {
+   "supply": 2948.177554744857,
+   "share_above": 0.20187982022553763,
+   "food_hours": 21684442323.416138,
+   "hours_above": 4377651317.942289,
+   "restaurant_hours": 13372536000.0,
+   "population": 124997580.0
+  },
+  "CN": {
+   "supply": 3473.1192675418247,
+   "share_above": 0.32251102863352377,
+   "food_hours": 334340641431.2777,
+   "hours_above": 107828544181.99352,
+   "restaurant_hours": 49816069000.0,
+   "population": 1425179570.0
+  },
+  "CA": {
+   "supply": 3581.860609367135,
+   "share_above": 0.3430788473882733,
+   "food_hours": 4817782962.026493,
+   "hours_above": 1652879425.5789106,
+   "restaurant_hours": 3595614000.0,
+   "population": 38821260.0
+  },
+  "KR": {
+   "supply": 3423.197268624494,
+   "share_above": 0.3126309074950039,
+   "food_hours": 9667868143.281193,
+   "hours_above": 3022474391.1760373,
+   "restaurant_hours": 5273251000.0,
+   "population": 51782510.0
+  },
+  "BR": {
+   "supply": 3393.841723411588,
+   "share_above": 0.30668540498856967,
+   "food_hours": 22844817156.116024,
+   "hours_above": 7006172001.413267,
+   "restaurant_hours": 12430942000.0,
+   "population": 210306410.0
+  },
+  "IN": {
+   "supply": 2611.8888681892126,
+   "share_above": 0.0991194040995691,
+   "food_hours": 483787332496.0356,
+   "hours_above": 47952712107.92715,
+   "restaurant_hours": 231899000.0,
+   "population": 1425423210.0
+  },
+  "MX": {
+   "supply": 3263.0854725556364,
+   "share_above": 0.2789033508959423,
+   "food_hours": 19453589358.030228,
+   "hours_above": 5425671258.908274,
+   "restaurant_hours": 7298173000.0,
+   "population": 128613120.0
+  },
+  "RU": {
+   "supply": 3501.691835242911,
+   "share_above": 0.32803909918110397,
+   "food_hours": 24007736640.071217,
+   "hours_above": 7875476300.786145,
+   "restaurant_hours": 7210378000.0,
+   "population": 145579900.0
+  },
+  "AU": {
+   "supply": 3539.562018055646,
+   "share_above": 0.33522848646326275,
+   "food_hours": 1099096066.8817694,
+   "hours_above": 368448310.97850055,
+   "restaurant_hours": 1345825000.0,
+   "population": 26200980.0
+  },
+  "CH": {
+   "supply": 3460.6279328482965,
+   "share_above": 0.3200655933955474,
+   "food_hours": 973645675.829464,
+   "hours_above": 311630480.99136615,
+   "restaurant_hours": 1186280000.0,
+   "population": 8792180.0
+  },
+  "TR": {
+   "supply": 3825.421368873724,
+   "share_above": 0.38490436134810235,
+   "food_hours": 9801592783.03947,
+   "hours_above": 3772675810.3499765,
+   "restaurant_hours": 4090460000.0,
+   "population": 87058470.0
+  },
+  "TW": {
+   "supply": 2973.61032480674,
+   "share_above": 0.20870600281059848,
+   "food_hours": 7211562000.0,
+   "hours_above": 1505096279.040805,
+   "restaurant_hours": 897537000.0,
+   "population": 23420110.0
+  },
+  "NO": {
+   "supply": 3491.2231715913586,
+   "share_above": 0.32602417996456445,
+   "food_hours": 746354479.3313526,
+   "hours_above": 243329607.0868837,
+   "restaurant_hours": 630249000.0,
+   "population": 5456800.0
+  },
+  "ID": {
+   "supply": 2906.7558347093577,
+   "share_above": 0.19050648427260386,
+   "food_hours": 73372456827.16853,
+   "hours_above": 13977928792.587288,
+   "restaurant_hours": 14131154000.0,
+   "population": 278830530.0
+  },
+  "ZA": {
+   "supply": 2713.389696632238,
+   "share_above": 0.13281899650446116,
+   "food_hours": 4458910000.0,
+   "hours_above": 592227951.7037069,
+   "restaurant_hours": 1025992000.0,
+   "population": 62378410.0
+  },
+  "WA": {
+   "supply": 2732.299834114492,
+   "share_above": 0.13882072142255164,
+   "food_hours": 215136502439.66864,
+   "hours_above": 29865404472.99934,
+   "restaurant_hours": 52236257000.0,
+   "population": 1033892160.0
+  },
+  "WL": {
+   "supply": 2926.5356871794215,
+   "share_above": 0.19597768436310847,
+   "food_hours": 31818572358.37348,
+   "hours_above": 6235730130.534046,
+   "restaurant_hours": 21315552000.0,
+   "population": 299445920.0
+  },
+  "WE": {
+   "supply": 3082.750758473137,
+   "share_above": 0.23672064842328577,
+   "food_hours": 5225334642.4727335,
+   "hours_above": 1236944604.7948036,
+   "restaurant_hours": 1928391000.0,
+   "population": 68420850.0
+  },
+  "WF": {
+   "supply": 2558.115289022247,
+   "share_above": 0.08018219112424962,
+   "food_hours": 331426392851.3973,
+   "hours_above": 26574494375.231377,
+   "restaurant_hours": 36432405000.0,
+   "population": 1216534280.0
+  },
+  "WM": {
+   "supply": 2883.553932319753,
+   "share_above": 0.18399306715686592,
+   "food_hours": 52482367563.22578,
+   "hours_above": 9656391779.611921,
+   "restaurant_hours": 9858462000.0,
+   "population": 382894710.0
+  }
+ },
+ "food_hours_bought": 1778222185440.9553,
+ "hours_above_need": 323157660903.4314,
+ "restaurant_hours": 303955049000.0,
+ "restaurant_hours_above": 73592967067.61362,
+ "h2": {
+  "CN": {
+   "fbs": 2740225190000000.0,
+   "low": 2333824562369831.0,
+   "high": 3899333425052615.0,
+   "ok": true
+  },
+  "US": {
+   "fbs": 1939690830000000.0,
+   "low": 1732392349358596.8,
+   "high": 2645203847826375.0,
+   "ok": true
+  },
+  "WA": {
+   "fbs": 1554579580000000.0,
+   "low": 1422700585632430.8,
+   "high": 2421889633940110.5,
+   "ok": true
+  },
+  "IN": {
+   "fbs": 1676694640000000.0,
+   "low": 1497876669810511.5,
+   "high": 2266498708425566.0,
+   "ok": true
+  },
+  "ID": {
+   "fbs": 674714340000000.0,
+   "low": 699229299815895.0,
+   "high": 1971497128223459.2,
+   "ok": true
+  },
+  "WF": {
+   "fbs": 1309365920000000.0,
+   "low": 993221165441113.9,
+   "high": 1700577824855857.2,
+   "ok": true
+  }
+ },
+ "unmapped": [],
+ "world_pop": 7902855780.0
+}

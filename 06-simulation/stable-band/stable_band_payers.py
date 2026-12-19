@@ -109,11 +109,16 @@ def main():
     ap.add_argument("--floors", type=float, nargs="+", default=None,
                     help="floors F (h/day) to report; default is the 2026-10-30 set (2, 10, 14). "
                          "Author request 2026-11-07: 2 6 10 16")
+    ap.add_argument("--peers", nargs="+", default=None,
+                    help='peer ratios as name=ratio, for example "Germany=0.781"; '
+                         "default is the 2026-10-30 set (0.836, 0.858, 0.873)")
     args = ap.parse_args()
     if args.test:
         run_tests()
         return
-    global FLOORS
+    global FLOORS, PEERS
+    if args.peers:
+        PEERS = tuple((q.split("=")[0], float(q.split("=")[1])) for q in args.peers)
     if args.floors:
         FLOORS = tuple(args.floors)
 

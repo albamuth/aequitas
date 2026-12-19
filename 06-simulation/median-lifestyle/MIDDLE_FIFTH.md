@@ -1,9 +1,9 @@
 # The middle fifth — hours behind a near-median life, by country
 
-> **Version:** 0.1
-> **Date:** 2026-11-09
+> **Version:** 0.4
+> **Date:** 2026-12-19
 
-**Script:** [`middle_fifth.py`](middle_fifth.py) · 6 self-tests green · run transcript [`MIDDLE_FIFTH_RUN.txt`](MIDDLE_FIFTH_RUN.txt)
+**Script:** [`middle_fifth.py`](middle_fifth.py)` --pwt` · 6 self-tests green · run transcript [`MIDDLE_FIFTH_PWT_RUN.txt`](MIDDLE_FIFTH_PWT_RUN.txt)
 
 ## The answer
 
@@ -21,23 +21,25 @@
 
 ## The figures
 
-| Country | Average | **Middle fifth** | Middle ÷ average | Survey year | Share of hours worked abroad |
-|---|--:|--:|--:|--:|--:|
-| Netherlands | 1,497 | **1,454** | 0.97 | 2020 | 78% |
-| Belgium | 1,475 | **1,437** | 0.97 | 2020 | 81% |
-| Denmark | 1,437 | **1,284** | 0.89 | 2020 | 72% |
-| Great Britain | 1,319 | **1,270** | 0.96 | 2015 | 60% |
-| **United States** | **1,283** | **1,104** | **0.86** | 2023 | 47% |
-| Norway | 1,239 | **1,227** | 0.99 | 2020 | 62% |
-| Finland | 1,138 | **1,118** | 0.98 | 2020 | 60% |
-| Sweden | 1,120 | **1,070** | 0.96 | 2015 | 62% |
-| France | 1,101 | **1,036** | 0.94 | 2020 | 59% |
-| Austria | 1,077 | **1,061** | 0.99 | 2020 | 64% |
-| Germany | 1,072 | **1,048** | 0.98 | 2020 | 61% |
+| Country | Average | **Middle fifth** | Middle ÷ average | Survey year | Share of hours worked abroad | Middle fifth in the hours table as it is |
+|---|--:|--:|--:|--:|--:|--:|
+| Netherlands | 1,430 | **1,388** | 0.97 | 2020 | 79% | 1,454 |
+| Belgium | 1,385 | **1,349** | 0.97 | 2020 | 82% | 1,437 |
+| Denmark | 1,326 | **1,184** | 0.89 | 2020 | 74% | 1,284 |
+| Great Britain | 1,193 | **1,148** | 0.96 | 2015 | 64% | 1,270 |
+| Norway | 1,123 | **1,112** | 0.99 | 2020 | 65% | 1,227 |
+| Finland | 1,048 | **1,029** | 0.98 | 2020 | 62% | 1,118 |
+| **United States** | **1,175** | **1,011** | **0.86** | 2023 | 50% | 1,104 |
+| Sweden | 1,011 | **965** | 0.95 | 2015 | 65% | 1,070 |
+| Austria | 971 | **956** | 0.98 | 2020 | 67% | 1,061 |
+| France | 998 | **938** | 0.94 | 2020 | 62% | 1,036 |
+| Germany | 957 | **935** | 0.98 | 2020 | 65% | 1,048 |
 
-*Hours per person per year. EXIOBASE 3, 2022. Sweden and Great Britain have no 2020 survey.*
+*Hours per person per year. EXIOBASE 3, 2022, with paid leave taken out. Sweden and Great Britain have no 2020 survey.*
 
-**In plain words: using the middle fifth lowers the US figure by 14% and most European figures by 1% to 6%.** By the average the US takes 20% more hours than Germany. By the middle fifth it takes 5% more: 1,104 against 1,048.
+**Paid leave.** The hours table counts each worker's usual week for 52 weeks, so it counts paid holidays as work. The figures above set each named country's hours to the hours of its national accounts: the hours a worker × the number of workers that the national accounts count. The run, its five declared checks and its limits are in the last section of [`RESULTS.md`](RESULTS.md). The last column is the figure before that step.
+
+**In plain words: using the middle fifth lowers the US figure by 14% and most European figures by 1% to 6%.** By the average the US takes 23% more hours than Germany. By the middle fifth it takes 8% more: 1,011 against 935.
 
 ## How it is computed
 
@@ -57,17 +59,17 @@
 
 where `r_cd` is the middle fifth's spending on `d` divided by the average household's, and `H_cd` is the household hours per person behind division `d` in EXIOBASE. **Government care and schooling, and non-profits, are held at each country's average**, because they are used about equally across income fifths.
 
-**Worked, for the US.** The US average is 1,283 h, all of it household spending in EXIOBASE. Division by division the middle fifth's ratios run from 0.65 (education) and 0.75 (recreation) to 0.95 (food at home) and 1.02 (communication), and the sum is **1,104 h**, which is 0.86 of the average.
+**Worked, for the US, in the hours table as it is.** The US average is 1,283 h, all of it household spending in EXIOBASE. Division by division the middle fifth's ratios run from 0.65 (education) and 0.75 (recreation) to 0.95 (food at home) and 1.02 (communication), and the sum is **1,104 h**, which is 0.86 of the average.
 
 ## Why some countries stay high at the median
 
-**The Netherlands and Belgium stay near 1,450 h even for the middle fifth, so a few large consumers do not explain their figure.** What explains it is where the work is done: **78% and 81% of their hours are worked abroad**, against 47% for the US.
+**The Netherlands and Belgium stay between 1,340 and 1,390 h even for the middle fifth, so a few large consumers do not explain their figure.** What explains it is where the work is done: **79% and 82% of their hours are worked abroad**, against 50% for the US.
 
 | | Spending per person | Hours per €1,000 spent |
 |---|--:|--:|
-| United States | €49,900 | 25.7 |
-| Germany | €30,800 | 34.8 |
-| Netherlands | €32,300 | **46.3** |
+| United States | €49,900 | 23.5 |
+| Germany | €30,800 | 31.0 |
+| Netherlands | €32,300 | **44.2** |
 
 **In plain words: a euro buys far more hours of work in a low-wage country than in Europe, and the Netherlands and Belgium import much of what they consume.** Hours count every worker's hour as one hour wherever it was worked (A2, time as measure), so money that buys cheap foreign labour shows up as many hours.
 

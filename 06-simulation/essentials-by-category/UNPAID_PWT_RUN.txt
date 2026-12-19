@@ -1,0 +1,16 @@
+country          adults M women h/d  men h/d women % unpaid bn h  paid bn h unpaid/paid unpaid h/adult paid h/adult
+India              1077.7      5.37     0.70      88      1193.9     1315.8        0.91           1108         1221
+China              1186.5      3.68     1.42      72      1104.4     1727.4        0.64            931         1456
+United States       283.0      3.70     2.42      60       316.1      287.1        1.10           1117         1015
+Japan               109.8      3.53     0.90      80        88.7      113.2        0.78            808         1031
+Russia              120.0      3.91     1.73      69       123.5      148.4        0.83           1029         1237
+Brazil              169.0      2.83     1.37      67       129.6      193.5        0.67            766         1145
+Germany              72.8      3.77     2.53      60        83.7       61.1        1.37           1150          840
+United Kingdom       56.7      3.84     2.94      57        70.2       50.4        1.39           1237          889
+Mexico               97.4      5.14     2.04      72       127.6      127.2        1.00           1310         1306
+Turkey               68.2      4.60     0.89      84        68.3       54.0        1.26           1002          792
+Kenya                34.6      4.49     0.87      84        33.9                                   978
+
+the 10 countries with paid hours: adults 3241 M (53% of the world's), unpaid 3306 bn h, paid 4078 bn h, ratio 0.81
+ILO: 5986 bn h a year in 64 countries; world paid hours 7344 bn
+if the rest of the world's adults did unpaid work at the rate of the 10: 6188 bn h a year

@@ -19,6 +19,9 @@
 | `unpaid_work.py` | Unpaid care and housework in 11 countries, beside paid hours |
 | `hours_by_buyer.py` | Paid hours behind what one person gets in a year, by category and region. With `--pwt` it uses the hours of `hours_per_worker.py` |
 | `hours_per_worker.py` | Takes paid leave and holidays out of the hours of the 44 named countries, with the hours a worker a year of the national accounts (Penn World Table) |
+| `per_person_per_day.py` | Turns the saved results into figures for one person and one day. It measures nothing new |
+| `check_report_sums.py` | Re-adds 56 sums that the report states, from the inputs the report gives |
+| `--pwt` | An option of `categories.py`, the three food-hours scripts, `unpaid_work.py` and `hours_by_buyer.py`: use the hours with paid leave taken out |
 | [RESULTS.md](RESULTS.md) | The result, with the failed check W1 |
 | [CHANGELOG.md](CHANGELOG.md) | Changes |
 

@@ -25,8 +25,10 @@ import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 SIM = os.path.dirname(HERE)
 ZIP = os.path.join(SIM, "data", "exiobase", "IOT_2022_pxp.zip")
-O = json.load(open(os.path.join(HERE, "world_hours_result.json")))
-OUT = os.path.join(HERE, "food_hours_per_kcal_result.json")
+PWT = "--pwt" in sys.argv          # use the hours with paid leave taken out (hours_per_worker.py)
+SUF = "_pwt" if PWT else ""
+O = json.load(open(os.path.join(HERE, f"world_hours{SUF}_result.json")))
+OUT = os.path.join(HERE, f"food_hours_per_kcal{SUF}_result.json")
 
 NEED_KCAL_DAY = 2353      # Berners-Lee and others 2018, read in a news report only
 WORLD_POP = 8.0e9         # FAO press statement, 2023

@@ -1,9 +1,9 @@
 # Measurements — what the simulations found
 
-> **Version:** 0.3
-> **Date:** 2026-12-17
+> **Version:** 0.4
+> **Date:** 2026-12-19
 > **What this is:** the reports of simulations that were in the body of Foundations until version 0.81. Foundations now keeps one sentence, the setting and a footnote for each result. The full tables are here.
-> **How to read it:** each block is word for word as it stood in Foundations 0.81, except the last one, which is newer and uses the present section numbers. Its section references (§) are the numbers of version 0.81. Foundations 1.0 has new numbers: old §5.5.3 is §5.3, old §3.5 is §3.9, old §4.4 is §4.4. The whole map is in [`../Aequitas_Foundations_CHANGELOG.md`](../Aequitas_Foundations_CHANGELOG.md), entry v1.0.
+> **How to read it:** each block is word for word as it stood in Foundations 0.81, with two exceptions. The last block is newer and uses the present section numbers. The peer ratios, and the figures that follow from them, are those of 2026-12-19. Its section references (§) are the numbers of version 0.81. Foundations 1.0 has new numbers: old §5.5.3 is §5.3, old §3.5 is §3.9, old §4.4 is §4.4. The whole map is in [`../Aequitas_Foundations_CHANGELOG.md`](../Aequitas_Foundations_CHANGELOG.md), entry v1.0.
 > **Where a number is true:** every figure here is a reading at a stated setting. Quote the setting with the figure.
 
 | Block | What it holds |
@@ -58,7 +58,7 @@
 >
 > *(The split is @amber's, c49097, 2026-09-09, refining their own earlier rule above.)*
 >
-> **The measured anchor (2026-08).** A bottom-up estimate puts the **labour a median US lifestyle commands at ≈ 1,380 h/yr** (`06-simulation/median-lifestyle/MEDIAN_LIFESTYLE_RESULT.md`; measured from BLS employment-requirements × the actual PCE mix, EXIOBASE import labour, §4.5 durables, and own-pollution remediation — *not* a blanket ratio). **Do not set that figure against the 3,650 h/yr of self-care credit and call the difference slack.** That is the circular comparison struck above. **The figure earns its place as the denominator for the deployable-hours test, and for the efficiency spread below. And the same-standard efficiency spread is real and modest:** cross-country accounting (EXIOBASE, `06-simulation/median-lifestyle/Q6.md` and `q6_payers.py`) counts the labour behind every payer's consumption, meaning households, non-profits and government. It finds the US the labour-inefficient outlier among Germany, Sweden, France and Japan, which deliver a comparable-or-better material standard (and longer lives) on **0.84 – 0.87 of the US hours**, so the US uses 15 – 20% more. Germany and Japan are at 0.836, France at 0.858 and Sweden at 0.873. Spain and Poland are left out, because their input-output data is missing most shop and wholesale work. The CO₂ comparison (the US at 2.5 – 4× the peers per capita) counts households only and has not been recomputed. **This is the positive form of A4 (no externalities) and A5 (cost, not price):** the inefficient, fossil-heavy, long-chain method is simply *dearer in the ledger*, so the accounting rewards the efficiency the leaders already demonstrate — no mandate required. **It is a 13 – 16% pull on the hours. It narrows the hours gap above and does not close it.**
+> **The measured anchor (2026-08).** A bottom-up estimate puts the **labour a median US lifestyle commands at ≈ 1,380 h/yr** (`06-simulation/median-lifestyle/MEDIAN_LIFESTYLE_RESULT.md`; measured from BLS employment-requirements × the actual PCE mix, EXIOBASE import labour, §4.5 durables, and own-pollution remediation — *not* a blanket ratio). **Do not set that figure against the 3,650 h/yr of self-care credit and call the difference slack.** That is the circular comparison struck above. **The figure earns its place as the denominator for the deployable-hours test, and for the efficiency spread below. And the same-standard efficiency spread is real and modest:** cross-country accounting (EXIOBASE, `06-simulation/median-lifestyle/Q6.md` and `q6_payers.py`) counts the labour behind every payer's consumption, meaning households, non-profits and government. It finds the US the labour-inefficient outlier among Germany, Sweden, France and Japan, which deliver a comparable-or-better material standard (and longer lives) on **0.80 – 0.86 of the US hours**, so the US uses 16 – 24% more. Japan is at 0.804, Germany at 0.815, France at 0.849 and Sweden at 0.860. These ratios count hours worked: paid holidays are taken out. Spain and Poland are left out, because their input-output data is missing most shop and wholesale work. The CO₂ comparison (the US at 2.5 – 4× the peers per capita) counts households only and has not been recomputed. **This is the positive form of A4 (no externalities) and A5 (cost, not price):** the inefficient, fossil-heavy, long-chain method is simply *dearer in the ledger*, so the accounting rewards the efficiency the leaders already demonstrate — no mandate required. **It is a 13 – 16% pull on the hours. It narrows the hours gap above and does not close it.**
 
 ---
 
@@ -134,41 +134,43 @@
 
 ## The band by production method, by pledge density, and on a ledger rebuilt to birth
 
-> Moved from `Aequitas_Foundations.md` version 0.81, section 5.5.3, on 2026-11-20. The words are unchanged.
+> Moved from `Aequitas_Foundations.md` version 0.81, section 5.5.3, on 2026-11-20. The peer ratios and the figures that follow from them are those of 2026-12-19. The other words are unchanged.
 
 ##### How much of the upper edge is the production method
 
-> **⚠️ The 1,380 h/yr anchor is a median *American* lifestyle, and that is not a neutral choice.** `06-simulation/median-lifestyle/Q6.md` and `q6_payers.py` count the labour behind every payer's consumption and measure the US as the labour-inefficient outlier: **Germany, Japan, France and Sweden reach a comparable-or-better material standard, and longer lives, on 0.84 – 0.87 of the US embodied labour** (Germany and Japan 0.836, France 0.858, Sweden 0.873).
+> **⚠️ The 1,380 h/yr anchor is a median *American* lifestyle, and that is not a neutral choice.** `06-simulation/median-lifestyle/Q6.md` and `q6_payers.py` count the labour behind every payer's consumption and measure the US as the labour-inefficient outlier: **Germany, Japan, France and Sweden reach a comparable-or-better material standard, and longer lives, on 0.80 – 0.86 of the US embodied labour** (Japan 0.804, Germany 0.815, France 0.849, Sweden 0.860). The ratios count hours worked: paid holidays are taken out with the hours of each country's national accounts (`06-simulation/stable-band/RESULTS_PAYERS_PAID_LEAVE.md`). **Each ratio is unsure by about 0.03.** With paid holidays counted as work the same ratios are 0.836, 0.836, 0.858 and 0.873, and two official sources differ by 7% to 12% on the hours a worker of some countries.
 
-**Hold the physical envelope fixed — the same energy, the same materials — and change only how much debit a unit of the same real standard costs.** The US row and the three peer rows were run on 2026-10-30 and 2026-11-07, at `F` = 2, 6, 10, 14 and 16 (`06-simulation/stable-band/RESULTS_PAYERS.md`, `RESULTS_PAYERS_F2-6-10-16.md`). Each peer's capacity is the same envelope divided by that peer's debit-hours per unit.
+**Hold the physical envelope fixed — the same energy, the same materials — and change only how much debit a unit of the same real standard costs.** The US row and the four peer rows were run on 2026-12-19, at `F` = 2, 6, 10, 14 and 16 (`06-simulation/stable-band/RESULTS_PAYERS_PAID_LEAVE.md`). Each peer's capacity is the same envelope divided by that peer's debit-hours per unit.
 
 | Production method | Debit-hours per unit | Real living the same envelope delivers | As a share of the 66,407 units people want |
 |---|---|---|---|
 | **US** | 13.80 | **56,446** | **85%** |
-| German or Japanese, at 0.836 of the US | 11.54 | **67,519** | **101.7%** |
-| French, at 0.858 | 11.84 | **65,788** | **99.1%** |
-| Swedish, at 0.873 | 12.05 | **64,658** | **97.4%** |
+| Japanese, at 0.804 of the US | 11.10 | **70,206** | **105.7%** |
+| German, at 0.815 | 11.25 | **69,259** | **104.3%** |
+| French, at 0.849 | 11.72 | **66,485** | **100.1%** |
+| Swedish, at 0.860 | 11.87 | **65,635** | **98.8%** |
 
-**In plain words: at the US method the envelope delivers 85% of what people want. At the German or Japanese ratio it delivers more than people want, and at the French and Swedish ratios a little less.** The German and Japanese row's surplus is set by the capacity input before a single person is simulated, so it is a fact about the input and not a finding about the people.
+**In plain words: at the US method the envelope delivers 85% of what people want. At the Japanese and German ratios it delivers more than people want. At the French ratio it delivers what they want, and at the Swedish ratio a little less.** Each peer row's surplus or shortage is set by the capacity input before a single person is simulated, so it is a fact about the input and not a finding about the people. The French row is 0.1% above the wants, which is far inside the doubt of its ratio.
 
 **Under the US method the envelope delivers 85% of wants**, and at `F` = 10 the re-measured gate stops rationing above ρ = 0.330, so at ρ = 1.2 the 15% shortfall is settled at distribution rather than by the gate.
 
 **At the peer methods the upper edge exists only where capacity is below wants.** The table gives the cumulative edge, the one a ledger rebuilt to birth sees, beside the one-day edge.
 
-| `F` | German or Japanese | French, one-day / cumulative | Swedish, one-day / cumulative | Break-even at the French method, `1,184 ÷ (365·F)` |
-|--:|---|--:|--:|--:|
-| 2 h/day | no edge | 2.365 / 1.653 | 1.823 / 1.656 | 1.622 |
-| 6 h/day | no edge | 0.943 / 0.562 | 0.755 / 0.558 | 0.541 |
-| 10 h/day | no edge | 0.612 / 0.342 | 0.496 / 0.337 | 0.324 |
-| 16 h/day | no edge | 0.411 / 0.217 | 0.336 / 0.212 | 0.203 |
+| `F` | Japanese, German or French | Swedish, one-day / cumulative | Break-even at the Swedish method, `1,187 ÷ (365·F)` |
+|--:|---|--:|--:|
+| 2 h/day | no edge | 2.247 / 1.650 | 1.626 |
+| 6 h/day | no edge | 0.903 / 0.560 | 0.542 |
+| 10 h/day | no edge | 0.587 / 0.340 | 0.325 |
+| 14 h/day | no edge | 0.440 / 0.245 | 0.232 |
+| 16 h/day | no edge | 0.394 / 0.215 | 0.203 |
 
-**Worked, at `F` = 6 by the French method.** A floor-only person may carry 0.562 × 6 × 365 = **1,231 h** of debit a year at the cumulative edge, against the **1,184 h** a median lifestyle takes by that method, so the edge sits 47 h a year above break-even. By the US method the same person may carry 0.485 × 6 × 365 = **1,062 h** against 1,380 h, which is 318 h a year below it. **At the peer methods the cumulative edge sits just above break-even wherever an edge exists, and at the US method it sits below.**
+**Worked, at `F` = 6 by the Swedish method.** A floor-only person may take on 0.560 × 6 × 365 = **1,226 h** of debit a year at the cumulative edge, against the **1,187 h** a median lifestyle takes by that method, so the edge sits 39 h a year above break-even. By the US method the same person may take on 0.485 × 6 × 365 = **1,062 h** against 1,380 h, which is 318 h a year below it. **At the Swedish method the cumulative edge sits just above break-even, and at the US method it sits below.**
 
-> **The band is open at every floor asked under every peer method, with one assumption declared.** The essentials baskets were scaled by each peer's ratio (broad 691 – 842 h at 0.836 – 0.873), which gives a broad lower edge of **0.95 – 1.15** at `F` = 2 (narrow: 0.59 – 0.78). Every peer upper edge is above its lower edge, including at `F` = 2, where the US band is closed. **Nobody has measured a peer's essentials basket**, so the peer rows are open under a scaling assumption and not under a measurement.
+> **The band is open at every floor asked under every peer method, with one assumption declared.** The essentials baskets were scaled by each peer's ratio (broad 664 – 830 h at 0.804 – 0.860), which gives a broad lower edge of **0.91 – 1.14** at `F` = 2 (narrow: 0.57 – 0.77). Every peer upper edge is above its lower edge, including at `F` = 2, where the US band is closed. **Nobody has measured a peer's essentials basket**, so the peer rows are open under a scaling assumption and not under a measurement.
 
-**The size of the upper edge follows the production method, and the measurement now says by how much.** At `F` = 10 the one-day edge is 0.330 by the US method, 0.496 by the Swedish, 0.612 by the French, and absent by the German or Japanese. The US shortfall of 15% is the one case where the gate must ration at every floor; at the peers' ratios the envelope sits between a 2.6% shortage and a 1.7% surplus.
+**The size of the upper edge follows the production method, and the measurement now says by how much.** At `F` = 10 the one-day edge is 0.330 by the US method, 0.587 by the Swedish, and absent by the French, German or Japanese. The US shortfall of 15% is the one case where the gate must ration at every floor; at the peers' ratios the envelope sits between a 1.2% shortage and a 5.7% surplus.
 
-**And the same measurement gives the mechanism that moves people toward the efficient method, with no mandate and nothing forbidden.** One median American lifestyle costs **1,380 hours** of other people's labour by the American method and about **1,150 to 1,200** by the German or Japanese (the same lifestyle at 0.836 – 0.873 of the US labour, scaled from the Q6 ratios and not measured separately). **Two people can live the same material life and carry different debit, because one is supplied by a longer chain.** A fixed debit allowance then buys 15 – 20% more of the same life for whoever is supplied by the efficient one. **That is A4 and A5 producing a pull toward the sustainable method out of the arithmetic, rather than a rule anyone enforces.**
+**And the same measurement gives the mechanism that moves people toward the efficient method, with no mandate and nothing forbidden.** One median American lifestyle costs **1,380 hours** of other people's labour by the American method and about **1,110 to 1,190** by the Japanese, German, French or Swedish (the same lifestyle at 0.804 – 0.860 of the US labour, scaled from the Q6 ratios and not measured separately). **Two people can live the same material life and have different debit, because one is supplied by a longer chain.** A fixed debit allowance then buys 16 – 24% more of the same life for whoever is supplied by the efficient one. **That is A4 and A5 producing a pull toward the sustainable method out of the arithmetic, rather than a rule anyone enforces.**
 
 > **⚠️ The band was computed in published ρ with no pledge term, and the pledge term lowers its upper edge.** Committed pledges can double a network's gate (§4.6), so a network's **effective** tolerance runs to `2ρ`. **Terms used here.** `p` is the **pledge density**: the share of the network's earned credit that has been committed as backing, so across the network `P = p·C`. The **publishable upper edge** is the highest published ρ at which the gate still rations.
 >
@@ -234,21 +236,21 @@
 
 ### 1. The production method, and the capacity that the runs assume
 
-**Every edge in this paper rests on one assumed number: the US method makes 85% of what people want.** Nobody measured it. A peer method's share is that number divided by the peer's hours as a share of the US hours. For Germany it is 0.85 ÷ 0.836 = 101.7%.
+**Every edge in this paper rests on one assumed number: the US method makes 85% of what people want.** Nobody measured it. A peer method's share is that number divided by the peer's hours as a share of the US hours. For Germany it is 0.85 ÷ 0.815 = 104.3%.
 
-A run of 2026-12-12 and one of 2026-12-13 changed the assumed share. The table gives the cumulative upper edge at `F` = 2.
+Runs of 2026-12-12 and 2026-12-13 changed the assumed share, and a run of 2026-12-19 repeated them at the ratios above. The table gives the cumulative upper edge at `F` = 2.
 
-| Assumed US share | Germany and Japan | France | Sweden |
-|--:|--:|--:|--:|
-| 70% | 0.810 | 0.770 | 0.747 |
-| 75% | 1.040 | 0.963 | 0.920 |
-| 80% | 1.487 | 1.288 | 1.196 |
-| 85% | no upper edge | 1.653 | 1.656 |
-| 90% | no upper edge | no upper edge | no upper edge |
+| Assumed US share | Japan | Germany | France | Sweden |
+|--:|--:|--:|--:|--:|
+| 70% | 0.889 | 0.859 | 0.785 | 0.766 |
+| 75% | 1.210 | 1.140 | 0.992 | 0.956 |
+| 80% | 1.571 | 1.553 | 1.357 | 1.274 |
+| 85% | no upper edge | no upper edge | no upper edge | 1.650 |
+| 90% | no upper edge | no upper edge | no upper edge | no upper edge |
 
-The lower edge for the broad basket, scaled by each ratio, is 0.946 to 1.105 for Germany and Japan, 0.971 to 1.134 for France, and 0.988 to 1.154 for Sweden. So at 70% the band at `F` = 2 is closed for all four nations. At 75% it is closed for France and Sweden, and for Germany and Japan it is open at the low end of the basket and closed at the high end. At `F` = 10 and `F` = 14 it is open for all four at every share in the table.
+The lower edge for the broad basket, scaled by each ratio, is 0.910 to 1.063 for Japan, 0.922 to 1.077 for Germany, 0.961 to 1.122 for France, and 0.973 to 1.137 for Sweden. So at 70% the band at `F` = 2 is closed for all four nations. At 75% it is open for Japan and Germany and closed for Sweden, and for France it is open at the low end of the basket and closed at the high end. At `F` = 10 and `F` = 14 it is open for all four at every share in the table.
 
-**In plain words: "Germany has no upper edge" says where the assumed 85% is. It is not a measurement of Germany.** With an assumed 83%, Germany has an upper edge.
+**In plain words: "Germany has no upper edge" says where the assumed 85% is. It is not a measurement of Germany.** With an assumed 81%, Germany has an upper edge.
 
 `06-simulation/stable-band/RESULTS_CAPSHARE.md` and `RESULTS_CAPSHARE_ADDENDUM.md`.
 

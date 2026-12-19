@@ -1,0 +1,34 @@
+world hours, 2022: 7.344 trillion; 918 hours a person at 8.0 billion people
+
+group                                                              worked     %   bought     % h/person
+Food: farms                                                        1442.4  19.6    877.2  11.9    109.7
+Food: fishing                                                       268.0   3.6     71.0   1.0      8.9
+Food: manufacture                                                   137.7   1.9    811.0  11.0    101.4
+Food: hotels and restaurants                                        326.4   4.4    304.0   4.1     38.0
+Clothing: fibres and wool                                            61.0   0.8      1.7   0.0      0.2
+Clothing: textiles, apparel, leather                                208.1   2.8    300.0   4.1     37.5
+Buildings: construction, all kinds                                  661.0   9.0   1132.6  15.4    141.6
+Buildings: real estate services                                      36.8   0.5    125.7   1.7     15.7
+Water: collected, purified, distributed                               0.6   0.0      1.9   0.0      0.2
+Sanitation: waste and sewage treatment                               11.2   0.2      6.2   0.1      0.8
+Health and social work                                              257.2   3.5    374.3   5.1     46.8
+Education                                                           333.2   4.5    394.4   5.4     49.3
+Transport: services                                                 454.9   6.2    317.0   4.3     39.6
+Transport: vehicles made                                            135.9   1.9    305.3   4.2     38.2
+Transport: vehicle sale, repair, fuel retail                        393.5   5.4    308.8   4.2     38.6
+Energy: coal, oil, gas extraction                                    52.1   0.7     35.7   0.5      4.5
+Energy: refining and fuels                                           25.8   0.4     72.0   1.0      9.0
+Energy: electricity, gas, heat                                       69.0   0.9     48.7   0.7      6.1
+Mining: ores, stone, minerals                                         3.1   0.0      3.6   0.0      0.4
+Forestry and wood                                                    44.8   0.6     13.5   0.2      1.7
+Materials: paper, chemicals, plastics, glass, cement, metals        372.7   5.1    255.4   3.5     31.9
+Machines, electronics, furniture, other goods                       205.8   2.8    368.2   5.0     46.0
+Tobacco; printed matter                                              39.8   0.5     64.5   0.9      8.1
+Wholesale and retail trade                                          673.6   9.2      0.0   0.0      0.0
+Post and telecommunication; computer services                       170.1   2.3    159.1   2.2     19.9
+Finance, insurance, renting                                         118.3   1.6    106.4   1.4     13.3
+Research; other business services                                   233.8   3.2    100.4   1.4     12.5
+Public administration and defence                                   269.9   3.7    506.4   6.9     63.3
+Recreation, membership bodies, other services, household staff      336.8   4.6    278.7   3.8     34.8
+Manure (no hours)                                                     0.0   0.0      0.0   0.0      0.0
+sum                                                                7343.7 100.0   7343.7 100.0

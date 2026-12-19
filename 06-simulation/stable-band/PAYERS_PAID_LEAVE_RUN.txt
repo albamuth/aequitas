@@ -1,0 +1,166 @@
+N=60,000 seed=7 total wants 66,407 real units, age seeds (11, 12, 13, 14, 15), M=100
+
+===== US (control): ratio 1.000, h 1380.0 h/yr, kappa 3.7808, capacity 56,446 (0.850 x wants) =====
+narrow basket 516-655 h, broad 826-965 h (assumption A: US baskets x 1.000)
+
+F=2  break-even 1.8904  admitted at rho=4.0: 66,319 (capacity 56,446)
+  upper edge one-day: 1.017   cumulative: mean 1.017 sd 0.0000 flags ['']
+  rho_sat one-day: 4.000 (>=)   cumulative: mean 3.962 sd 0.0144 flags ['']
+  lower edge narrow 0.707-0.897  broad 1.132-1.322
+  band narrow: open | broad: CLOSED
+
+F=6  break-even 0.6301  admitted at rho=4.0: 66,407 (capacity 56,446)
+  upper edge one-day: 0.485   cumulative: mean 0.485 sd 0.0000 flags ['']
+  rho_sat one-day: 1.608   cumulative: mean 1.499 sd 0.0043 flags ['']
+  lower edge narrow 0.236-0.299  broad 0.377-0.441
+  band narrow: open | broad: open
+
+F=10  break-even 0.3781  admitted at rho=4.0: 66,407 (capacity 56,446)
+  upper edge one-day: 0.330   cumulative: mean 0.330 sd 0.0000 flags ['']
+  rho_sat one-day: 1.023   cumulative: mean 0.952 sd 0.0041 flags ['']
+  lower edge narrow 0.141-0.179  broad 0.226-0.264
+  band narrow: open | broad: open
+
+F=14  break-even 0.2701  admitted at rho=4.0: 66,407 (capacity 56,446)
+  upper edge one-day: 0.253   cumulative: mean 0.253 sd 0.0000 flags ['']
+  rho_sat one-day: 0.763   cumulative: mean 0.708 sd 0.0019 flags ['']
+  lower edge narrow 0.101-0.128  broad 0.162-0.189
+  band narrow: open | broad: open
+
+F=16  break-even 0.2363  admitted at rho=4.0: 66,407 (capacity 56,446)
+  upper edge one-day: 0.228   cumulative: mean 0.228 sd 0.0000 flags ['']
+  rho_sat one-day: 0.683   cumulative: mean 0.633 sd 0.0024 flags ['']
+  lower edge narrow 0.088-0.112  broad 0.141-0.165
+  band narrow: open | broad: open
+
+===== Germany: ratio 0.815, h 1124.7 h/yr, kappa 3.0814, capacity 69,259 (1.043 x wants) =====
+narrow basket 421-534 h, broad 673-786 h (assumption A: US baskets x 0.815)
+
+F=2  break-even 1.5407  admitted at rho=4.0: 66,386 (capacity 69,259)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 3.413   cumulative: mean 3.229 sd 0.0117 flags ['']
+  lower edge narrow 0.576-0.731  broad 0.922-1.077
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+F=6  break-even 0.5136  admitted at rho=4.0: 66,407 (capacity 69,259)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 1.310   cumulative: mean 1.221 sd 0.0035 flags ['']
+  lower edge narrow 0.192-0.244  broad 0.307-0.359
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+F=10  break-even 0.3081  admitted at rho=4.0: 66,407 (capacity 69,259)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 0.834   cumulative: mean 0.776 sd 0.0033 flags ['']
+  lower edge narrow 0.115-0.146  broad 0.184-0.215
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+F=14  break-even 0.2201  admitted at rho=4.0: 66,407 (capacity 69,259)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 0.622   cumulative: mean 0.577 sd 0.0015 flags ['']
+  lower edge narrow 0.082-0.104  broad 0.132-0.154
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+F=16  break-even 0.1926  admitted at rho=4.0: 66,407 (capacity 69,259)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 0.557   cumulative: mean 0.516 sd 0.0019 flags ['']
+  lower edge narrow 0.072-0.091  broad 0.115-0.135
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+===== Japan: ratio 0.804, h 1109.5 h/yr, kappa 3.0398, capacity 70,206 (1.057 x wants) =====
+narrow basket 415-527 h, broad 664-776 h (assumption A: US baskets x 0.804)
+
+F=2  break-even 1.5199  admitted at rho=4.0: 66,388 (capacity 70,206)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 3.367   cumulative: mean 3.185 sd 0.0116 flags ['']
+  lower edge narrow 0.568-0.721  broad 0.910-1.063
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+F=6  break-even 0.5066  admitted at rho=4.0: 66,407 (capacity 70,206)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 1.293   cumulative: mean 1.205 sd 0.0035 flags ['']
+  lower edge narrow 0.189-0.240  broad 0.303-0.354
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+F=10  break-even 0.3040  admitted at rho=4.0: 66,407 (capacity 70,206)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 0.823   cumulative: mean 0.766 sd 0.0033 flags ['']
+  lower edge narrow 0.114-0.144  broad 0.182-0.213
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+F=14  break-even 0.2171  admitted at rho=4.0: 66,407 (capacity 70,206)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 0.614   cumulative: mean 0.569 sd 0.0015 flags ['']
+  lower edge narrow 0.081-0.103  broad 0.130-0.152
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+F=16  break-even 0.1900  admitted at rho=4.0: 66,407 (capacity 70,206)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 0.549   cumulative: mean 0.509 sd 0.0019 flags ['']
+  lower edge narrow 0.071-0.090  broad 0.114-0.133
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+===== France: ratio 0.849, h 1171.6 h/yr, kappa 3.2099, capacity 66,485 (1.001 x wants) =====
+narrow basket 438-556 h, broad 701-819 h (assumption A: US baskets x 0.849)
+
+F=2  break-even 1.6050  admitted at rho=4.0: 66,377 (capacity 66,485)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 3.555   cumulative: mean 3.364 sd 0.0122 flags ['']
+  lower edge narrow 0.600-0.762  broad 0.961-1.122
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+F=6  break-even 0.5350  admitted at rho=4.0: 66,407 (capacity 66,485)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 1.365   cumulative: mean 1.272 sd 0.0037 flags ['']
+  lower edge narrow 0.200-0.254  broad 0.320-0.374
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+F=10  break-even 0.3210  admitted at rho=4.0: 66,407 (capacity 66,485)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 0.869   cumulative: mean 0.809 sd 0.0034 flags ['']
+  lower edge narrow 0.120-0.152  broad 0.192-0.224
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+F=14  break-even 0.2293  admitted at rho=4.0: 66,407 (capacity 66,485)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 0.648   cumulative: mean 0.601 sd 0.0016 flags ['']
+  lower edge narrow 0.086-0.109  broad 0.137-0.160
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+F=16  break-even 0.2006  admitted at rho=4.0: 66,407 (capacity 66,485)
+  upper edge one-day: 4.000 (>=)   cumulative: mean 4.000 sd 0.0000 flags ['censored']
+  rho_sat one-day: 0.580   cumulative: mean 0.537 sd 0.0020 flags ['']
+  lower edge narrow 0.075-0.095  broad 0.120-0.140
+  band narrow: open (no upper edge) | broad: open (no upper edge)
+
+===== Sweden: ratio 0.860, h 1186.8 h/yr, kappa 3.2515, capacity 65,635 (0.988 x wants) =====
+narrow basket 444-563 h, broad 710-830 h (assumption A: US baskets x 0.860)
+
+F=2  break-even 1.6258  admitted at rho=4.0: 66,374 (capacity 65,635)
+  upper edge one-day: 2.247   cumulative: mean 1.650 sd 0.0005 flags ['']
+  rho_sat one-day: 3.601   cumulative: mean 3.407 sd 0.0123 flags ['']
+  lower edge narrow 0.608-0.772  broad 0.973-1.137
+  band narrow: open | broad: open
+
+F=6  break-even 0.5419  admitted at rho=4.0: 66,407 (capacity 65,635)
+  upper edge one-day: 0.903   cumulative: mean 0.560 sd 0.0005 flags ['']
+  rho_sat one-day: 1.383   cumulative: mean 1.289 sd 0.0037 flags ['']
+  lower edge narrow 0.203-0.257  broad 0.324-0.379
+  band narrow: open | broad: open
+
+F=10  break-even 0.3252  admitted at rho=4.0: 66,407 (capacity 65,635)
+  upper edge one-day: 0.587   cumulative: mean 0.340 sd 0.0004 flags ['']
+  rho_sat one-day: 0.880   cumulative: mean 0.819 sd 0.0035 flags ['']
+  lower edge narrow 0.122-0.154  broad 0.195-0.227
+  band narrow: open | broad: open
+
+F=14  break-even 0.2323  admitted at rho=4.0: 66,407 (capacity 65,635)
+  upper edge one-day: 0.440   cumulative: mean 0.245 sd 0.0003 flags ['']
+  rho_sat one-day: 0.656   cumulative: mean 0.609 sd 0.0016 flags ['']
+  lower edge narrow 0.087-0.110  broad 0.139-0.162
+  band narrow: open | broad: open
+
+F=16  break-even 0.2032  admitted at rho=4.0: 66,407 (capacity 65,635)
+  upper edge one-day: 0.394   cumulative: mean 0.215 sd 0.0003 flags ['']
+  rho_sat one-day: 0.587   cumulative: mean 0.544 sd 0.0021 flags ['']
+  lower edge narrow 0.076-0.096  broad 0.122-0.142
+  band narrow: open | broad: open
