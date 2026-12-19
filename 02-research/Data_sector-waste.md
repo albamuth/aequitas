@@ -86,4 +86,5 @@
 ## Related
 
 - [Problem_artificial-scarcity.md](Problem_artificial-scarcity.md) · [Data: cross-country labour efficiency](Data_cross-country-labour-efficiency.md) · [Data: labour and pollution intensity](Data_labour-and-pollution-intensity.md)
+- [Data: published counts of unproductive labour](Data_unproductive-labour-published-estimates.md), and the author's ruling of 2026-12-18 on the run that used these rows: [the waste run](../06-simulation/waste-by-sector/RESULTS.md)
 - [debit-tolerance](../01-wiki/debit-tolerance.md)

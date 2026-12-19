@@ -167,5 +167,5 @@ All rows are kg a person a year. Eurostat counts edible and inedible parts. It l
 
 ## Related
 
-- [Data: waste by sector](Data_sector-waste.md) · [Problem: artificial scarcity](Problem_artificial-scarcity.md) · [Data: cross-country labour efficiency](Data_cross-country-labour-efficiency.md) · [Data: labour and pollution intensity](Data_labour-and-pollution-intensity.md)
+- [Data: the work behind essentials, category by category](Data_essentials-labour-by-category.md) · [Data: waste by sector](Data_sector-waste.md) · [Problem: artificial scarcity](Problem_artificial-scarcity.md) · [Data: cross-country labour efficiency](Data_cross-country-labour-efficiency.md) · [Data: labour and pollution intensity](Data_labour-and-pollution-intensity.md)
 - [debit-tolerance](../01-wiki/debit-tolerance.md)

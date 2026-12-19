@@ -1,0 +1,18 @@
+one person needs 0.859 million kcal a year; the world needs 6.871e+15 kcal
+region                                 farm bn h with suppliers  ratio h / M kcal          band  h a person a year  whole need, bn h
+India                                     295.04         352.46   1.19     206.81  155.5-235.3               177.6              1421
+Rest of Africa                            257.12         277.80   1.08     217.16  163.4-279.7               186.5              1492
+China                                     164.45         202.66   1.23      74.39   52.0-86.8                 63.9               511
+Rest of Asia and Pacific                   78.65          95.23   1.21      51.73   39.3-66.9                 44.4               355
+Indonesia                                  54.63          57.12   1.05      41.76   29.0-81.7                 35.9               287
+Rest of America                            21.32          25.20   1.18      27.81   19.8-38.9                 23.9               191
+Rest of Middle East                        16.18          19.84   1.23      86.20   58.9-101.0                74.0               592
+Brazil                                      5.35           7.13   1.33       5.95    3.9-8.6                   5.1                41
+Russia                                      3.36           5.80   1.72      11.35    9.5-13.1                  9.7                78
+Rest of Europe                              3.61           4.66   1.29       9.26    7.6-11.1                  8.0                64
+France                                      1.01           2.04   2.03       7.27    6.1-8.0                   6.2                50
+Germany                                     0.69           1.30   1.87       7.14    5.9-7.9                   6.1                49
+Canada                                      0.25           0.97   3.91       3.65    3.0-4.6                   3.1                25
+Australia                                   0.28           0.91   3.31       4.11    3.5-4.5                   3.5                28
+United States (farm hours doubtful)         0.49           4.25   8.72       1.99    1.6-2.5                   1.7                14
+World                                     931.34        1098.28   1.18      65.27   48.4-82.5                 56.1               448

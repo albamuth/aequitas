@@ -1,0 +1,62 @@
+need: 2353 kcal x 365 x 8.0 billion = 6.871e+15 kcal a year
+food crops grown, kcal a year: low 1.331e+16  middle 1.683e+16  high 2.268e+16
+grown / need: low 1.94  middle 2.45  high 3.30
+crop farm hours: 931.3 billion; hours for each million kcal: middle 55.4 (band 41.1 to 70.0)
+one person needs 0.859 million kcal a year -> 47.5 crop farm hours a year at the world rate
+the whole need at the world rate: 380 billion hours
+crop tonnes filed under another product: 0.00%; tonnes in cells with no hours: 1.97%
+
+WORLD, by crop product
+product                      bn t   kcal mid    bn h  h/M kcal            band
+Paddy rice                   0.80   2.25e+15    90.6      40.3    40.3-40.3   
+Wheat                        0.78   2.60e+15    74.8      28.8    28.8-28.8   
+Cereal grains nec            1.54   5.22e+15    33.3       6.4     5.6-6.8    
+Vegetables, fruit, nuts      3.11   1.85e+15   628.1     339.1   155.5-536.3  
+Oil seeds                    1.10   4.25e+15    82.6      19.4    13.0-47.6   
+Sugar cane, sugar beet       2.17   6.50e+14    21.9      33.7    14.4-33.7   
+
+BY REGION, all food crops (largest by hours first)
+region                        bn h   % h   kcal mid % kcal  h/M kcal              band  cereals h/M kcal
+India                        295.0  31.7   1.70e+15   10.1     173.1    130.2-197.0                93.37
+Rest of Africa               257.1  27.6   1.28e+15    7.6     201.0    151.2-258.9                12.18
+China                        164.4  17.7   2.72e+15   16.2      60.4     42.2-70.5                 12.32
+Rest of Asia and Pacific      78.6   8.4   1.84e+15   10.9      42.7     32.5-55.3                 10.13
+Indonesia                     54.6   5.9   1.37e+15    8.1      39.9     27.7-78.1                130.70
+Rest of America               21.3   2.3   9.06e+14    5.4      23.5     16.8-32.9                 13.23
+Rest of Middle East           16.2   1.7   2.30e+14    1.4      70.3     48.0-82.4                 17.08
+Turkey                         7.3   0.8   1.61e+14    1.0      45.3     31.2-54.7                 19.02
+Mexico                         5.6   0.6   1.76e+14    1.0      31.8     22.0-37.0                 12.57
+Brazil                         5.3   0.6   1.20e+15    7.1       4.5      2.9-6.4                   1.81
+South Africa                   4.1   0.4   9.11e+13    0.5      44.9     33.7-52.9                  9.61
+Rest of Europe                 3.6   0.4   5.03e+14    3.0       7.2      5.9-8.6                   2.76
+Russia                         3.4   0.4   5.11e+14    3.0       6.6      5.5-7.6                   4.52
+Japan                          2.1   0.2   4.32e+13    0.3      48.7     35.2-53.2                 18.13
+
+LARGEST BY KILOCALORIES
+China                        164.4  17.7   2.72e+15   16.2     60.36    42.17-70.46                12.32
+United States                  0.5   0.1   2.13e+15   12.7      0.23     0.18-0.28                  0.05
+Rest of Asia and Pacific      78.6   8.4   1.84e+15   10.9     42.72    32.47-55.28                10.13
+India                        295.0  31.7   1.70e+15   10.1    173.12   130.17-196.97               93.37
+Indonesia                     54.6   5.9   1.37e+15    8.1     39.94    27.71-78.12               130.70
+Rest of Africa               257.1  27.6   1.28e+15    7.6    200.99   151.19-258.87               12.18
+Brazil                         5.3   0.6   1.20e+15    7.1      4.46     2.90-6.44                  1.81
+Rest of America               21.3   2.3   9.06e+14    5.4     23.53    16.78-32.91                13.23
+Russia                         3.4   0.4   5.11e+14    3.0      6.58     5.51-7.61                  4.52
+Rest of Europe                 3.6   0.4   5.03e+14    3.0      7.17     5.85-8.60                  2.76
+France                         1.0   0.1   2.80e+14    1.7      3.59     3.01-3.95                  1.56
+Canada                         0.2   0.0   2.65e+14    1.6      0.93     0.76-1.19                  0.34
+Rest of Middle East           16.2   1.7   2.30e+14    1.4     70.30    48.02-82.36                17.08
+Australia                      0.3   0.0   2.23e+14    1.3      1.24     1.06-1.35                  0.67
+
+THE WHOLE NEED, IF ALL OF IT WERE GROWN AT ONE REGION'S RATE (billion hours; hours a person)
+India                         1189.5    148.68
+Rest of Africa                1381.0    172.62
+Rest of Asia and Pacific       293.6     36.69
+China                          414.7     51.84
+Indonesia                      274.4     34.30
+Brazil                          30.7      3.83
+Rest of America                161.6     20.20
+Russia                          45.2      5.65
+Germany                         26.2      3.28
+France                          24.7      3.08
+United States                    1.6      0.20

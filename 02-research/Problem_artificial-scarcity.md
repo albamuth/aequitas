@@ -127,6 +127,8 @@ Letteboer's test gives a way to sort one shortage from another. It is the most u
 
 ## Related
 
+- [Report: the essentials of life](Report_essentials-produced-needed-lost.md) · [Data: the work behind essentials](Data_essentials-labour-by-category.md)
+
 - [Saadia, Trekonomics](Saadia_trekonomics.md) · [Veblen, conspicuous consumption](Veblen_conspicuous-consumption.md) · [George, land and rent](George_land-and-rent.md) · [DeLanda, markets and antimarkets](DeLanda_markets-antimarkets.md) · [Data: cross-country labour efficiency](Data_cross-country-labour-efficiency.md)
 - [post-scarcity](../01-wiki/post-scarcity.md) · [debit-tolerance](../01-wiki/debit-tolerance.md) · [pledge-and-signal](../01-wiki/pledge-and-signal.md) · [cost-not-price](../01-wiki/cost-not-price.md)
 - [Foundations](../00-strategy/Aequitas_Foundations.md): section 3.5 (the hours), section 4.5 (no patents), section 4.6 (much scarcity is produced), section 5.5.3 (the tolerance)

@@ -1,0 +1,35 @@
+parsing EXIOBASE 3 (~2 min)...
+solving (I-A)^T m = e ...
+solving (I-A) q = y ...
+all US consumption, bought reading :   1398.1 h a person a year
+all US consumption, worked reading :   1398.1 h
+  of it worked inside the US       :    740.8 h (53.0%)
+retail and wholesale, bought as an item: 224.0 h
+
+BOUGHT (with the trade share of goods)
+  Food eaten at home                     131.0 h
+  Clothing and footwear                  121.3 h
+  Shelter services                        37.5 h
+  Health and social care                 252.8 h
+  Hotels and restaurants                  78.6 h
+  Vehicles                                35.7 h
+  Furnishings and equipment               93.7 h
+  Public administration and defence      115.7 h
+
+WORKED in sector groups behind US consumption
+  Finance and insurance                   52.9 h   inside the US    40.4 h
+  Real estate and renting                  7.4 h   inside the US     6.7 h
+  Other business services                 81.0 h   inside the US    53.5 h
+
+PRODUCTS PICKED
+  Food eaten at home: ['1 Paddy rice', '2 Wheat', '3 Cereal grains nec'] ... 26 products
+  Clothing and footwear: ['55 Textiles (17)', '56 Wearing apparel; furs (18)', '57 Leather and leather products (19)']
+  Shelter services: ['168 Real estate services (70)']
+  Health and social care: ['175 Health and social work services (85)']
+  Hotels and restaurants: ['156 Hotel and restaurant services (55)']
+  Vehicles: ['123 Motor vehicles, trailers and semi-trailers (34)']
+  Furnishings and equipment: ['118 Machinery and equipment n.e.c. (29)', '120 Electrical machinery and apparatus n.e.c. (31)', '125 Furniture; other manufactured goods n.e.c. (36)']
+  Public administration and defence: ['173 Public administration and defence services; compulsory social security services (75)']
+  WORKED Finance and insurance: ['165 Financial intermediation services, except insurance and pension funding services (65)', '166 Insurance and pension funding services, except compulsory social security services (66)', '167 Services auxiliary to financial intermediation (67)']
+  WORKED Real estate and renting: ['168 Real estate services (70)', '169 Renting services of machinery and equipment without operator and of personal and household goods (71)']
+  WORKED Other business services: ['172 Other business services (74)']

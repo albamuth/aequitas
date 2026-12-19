@@ -1,0 +1,112 @@
+sector hours: 1398.1 h a person, scaled by 0.9871 to the 1380 h anchor
+  Food eaten at home                    131.0 h a person     129.3 h of the 1,380
+  Clothing and footwear                 121.3 h a person     119.7 h of the 1,380
+  Shelter services                       37.5 h a person      37.1 h of the 1,380
+  Health and social care                252.8 h a person     249.5 h of the 1,380
+  Hotels and restaurants                 78.6 h a person      77.6 h of the 1,380
+  Vehicles                               35.7 h a person      35.2 h of the 1,380
+  Furnishings and equipment              93.7 h a person      92.5 h of the 1,380
+  Public administration and defence     115.7 h a person     114.2 h of the 1,380
+  hours worked inside the US          740.8 h a person     731.3 h of the 1,380 (53.0%)
+
+L3  hours worked in finance, insurance, real estate, renting and business services behind US consumption: 139.5 h of the 1,380
+      Finance and insurance          52.2 h   inside the US   39.8 h
+      Real estate and renting         7.3 h   inside the US    6.6 h
+      Other business services        79.9 h   inside the US   52.9 h
+    class B high as written: 171 h  ->  L3 FAILS
+
+CLASS A, hours of the 1,380
+  low  food 18.1  clothing 4.8  vehicles 0.0  furnishings 7.2  housing 0.5  health 4.0  | sum 34.6 h = 2.5%
+  high food 60.0  clothing 38.0  vehicles 4.7  furnishings 32.4  housing 1.5  health 19.0  | sum 155.6 h = 11.3%
+  food, the four corners (share x base):
+    14% of food at home                  18.1 h
+    14% of with hotels and restaurants   29.0 h
+    29% of food at home                  37.5 h
+    29% of with hotels and restaurants   60.0 h
+
+CLASS B, hours of the 1,380 (after 1 h added back)
+  low  as the row is written   72.1 h (5.2%)   on US hours only   37.8 h (2.7%)
+  high as the row is written  170.1 h (12.3%)   on US hours only   89.7 h (6.5%)
+
+THE CASES
+  case                                          w  hours of 1,380  h a unit  capacity share  world ratio
+  US control, no waste out                   0.0%           0.0 h     13.80           85.0%        0.625
+  A, low                                     2.5%          34.6 h     13.45           87.2%        0.641
+  A and B, low                               7.6%         105.0 h     12.75           92.0%        0.676
+  A, B and C, low                            9.0%         124.1 h     12.56           93.4%        0.687
+  A and B, low, B on US hours only           5.2%          71.5 h     13.09           89.6%        0.659
+  A, high                                   11.3%         155.6 h     12.24           95.8%        0.704
+  A and B, high                             22.2%         306.5 h     10.74          109.3%        0.803
+  A, B and C, high                          24.5%         337.6 h     10.42          112.5%        0.827
+  A and B, high, B on US hours only         17.0%         235.1 h     11.45          102.5%        0.753
+  thresholds: 15.0% closes the US envelope; 37.5% closes the world gap by the US method.
+  world ratio with no waste out: 0.625. Energy: 0.19 of what is needed, not computed again.
+  German method (0.836) with food waste out, low: hours 1139, world ratio 0.758
+  German method (0.836) with food waste out, high: hours 1122, world ratio 0.768
+
+CLASS D, a point inside the band of hours (never added)
+  US control, no waste out                hours worked now 0.61-0.67 of the need; with all who want work 0.66-0.73
+  A and B, low                            hours worked now 0.66-0.73 of the need; with all who want work 0.71-0.79
+  A and B, high                           hours worked now 0.78-0.86 of the need; with all who want work 0.85-0.94
+
+EDGES  N=60,000 seed=7 age seeds (11, 12, 13, 14, 15) M=100 CAP=0.85 (assumed)
+
+== US control, no waste out: w 0.0%, wants cut from the top 0.0% | narrow basket 516-655 h, broad 826-965 h
+F=   2 h  1380.0 capacity   85.0% of wants | one-day 1.017 | cumulative mean 1.017 sd 0.0000 [''] | lower narrow 0.707-0.897 broad 1.132-1.322 | band narrow open, broad CLOSED to CLOSED
+F=   6 h  1380.0 capacity   85.0% of wants | one-day 0.485 | cumulative mean 0.485 sd 0.0000 [''] | lower narrow 0.236-0.299 broad 0.377-0.441 | band narrow open, broad open to open
+F=  10 h  1380.0 capacity   85.0% of wants | one-day 0.330 | cumulative mean 0.330 sd 0.0000 [''] | lower narrow 0.141-0.179 broad 0.226-0.264 | band narrow open, broad open to open
+F=  14 h  1380.0 capacity   85.0% of wants | one-day 0.253 | cumulative mean 0.253 sd 0.0000 [''] | lower narrow 0.101-0.128 broad 0.162-0.189 | band narrow open, broad open to open
+
+== A, low: w 2.5%, wants cut from the top 0.0% | narrow basket 488-627 h, broad 792-931 h
+F=   2 h  1345.4 capacity   87.2% of wants | one-day 1.083 | cumulative mean 1.083 sd 0.0000 [''] | lower narrow 0.669-0.859 broad 1.085-1.276 | band narrow open, broad CLOSED to CLOSED
+F=   6 h  1345.4 capacity   87.2% of wants | one-day 0.506 | cumulative mean 0.506 sd 0.0000 [''] | lower narrow 0.223-0.286 broad 0.362-0.425 | band narrow open, broad open to open
+F=  10 h  1345.4 capacity   87.2% of wants | one-day 0.343 | cumulative mean 0.343 sd 0.0000 [''] | lower narrow 0.134-0.172 broad 0.217-0.255 | band narrow open, broad open to open
+F=  14 h  1345.4 capacity   87.2% of wants | one-day 0.262 | cumulative mean 0.262 sd 0.0000 [''] | lower narrow 0.096-0.123 broad 0.155-0.182 | band narrow open, broad open to open
+
+== A and B, low: w 7.6%, wants cut from the top 0.0% | narrow basket 463-594 h, broad 751-882 h
+F=   2 h  1275.0 capacity   92.0% of wants | one-day 1.291 | cumulative mean 1.291 sd 0.0000 [''] | lower narrow 0.634-0.814 broad 1.028-1.209 | band narrow open, broad open to open
+F=   6 h  1275.0 capacity   92.0% of wants | one-day 0.573 | cumulative mean 0.573 sd 0.0000 [''] | lower narrow 0.211-0.271 broad 0.343-0.403 | band narrow open, broad open to open
+F=  10 h  1275.0 capacity   92.0% of wants | one-day 0.384 | cumulative mean 0.350 sd 0.0000 [''] | lower narrow 0.127-0.163 broad 0.206-0.242 | band narrow open, broad open to open
+F=  14 h  1275.0 capacity   92.0% of wants | one-day 0.292 | cumulative mean 0.251 sd 0.0000 [''] | lower narrow 0.091-0.116 broad 0.147-0.173 | band narrow open, broad open to open
+
+== A, B and C, low: w 9.0%, wants cut from the top 16.8% | narrow basket 463-594 h, broad 751-882 h
+F=   2 h  1255.9 capacity  112.3% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.634-0.814 broad 1.028-1.209 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+F=   6 h  1255.9 capacity  112.3% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.211-0.271 broad 0.343-0.403 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+F=  10 h  1255.9 capacity  112.3% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.127-0.163 broad 0.206-0.242 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+F=  14 h  1255.9 capacity  112.3% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.091-0.116 broad 0.147-0.173 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+
+== A and B, low, B on US hours only: w 5.2%, wants cut from the top 0.0% | narrow basket 475-610 h, broad 770-906 h
+F=   2 h  1308.5 capacity   89.6% of wants | one-day 1.176 | cumulative mean 1.176 sd 0.0000 [''] | lower narrow 0.651-0.836 broad 1.055-1.241 | band narrow open, broad open to CLOSED
+F=   6 h  1308.5 capacity   89.6% of wants | one-day 0.535 | cumulative mean 0.535 sd 0.0000 [''] | lower narrow 0.217-0.279 broad 0.352-0.414 | band narrow open, broad open to open
+F=  10 h  1308.5 capacity   89.6% of wants | one-day 0.361 | cumulative mean 0.359 sd 0.0000 [''] | lower narrow 0.130-0.167 broad 0.211-0.248 | band narrow open, broad open to open
+F=  14 h  1308.5 capacity   89.6% of wants | one-day 0.275 | cumulative mean 0.257 sd 0.0000 [''] | lower narrow 0.093-0.119 broad 0.151-0.177 | band narrow open, broad open to open
+
+== A, high: w 11.3%, wants cut from the top 0.0% | narrow basket 419-558 h, broad 702-841 h
+F=   2 h  1224.4 capacity   95.8% of wants | one-day 1.592 | cumulative mean 1.592 sd 0.0000 [''] | lower narrow 0.574-0.764 broad 0.961-1.152 | band narrow open, broad open to open
+F=   6 h  1224.4 capacity   95.8% of wants | one-day 0.675 | cumulative mean 0.563 sd 0.0001 [''] | lower narrow 0.191-0.255 broad 0.320-0.384 | band narrow open, broad open to open
+F=  10 h  1224.4 capacity   95.8% of wants | one-day 0.447 | cumulative mean 0.339 sd 0.0001 [''] | lower narrow 0.115-0.153 broad 0.192-0.230 | band narrow open, broad open to open
+F=  14 h  1224.4 capacity   95.8% of wants | one-day 0.339 | cumulative mean 0.243 sd 0.0000 [''] | lower narrow 0.082-0.109 broad 0.137-0.165 | band narrow open, broad open to open
+
+== A and B, high: w 22.2%, wants cut from the top 0.0% | narrow basket 367-489 h, broad 615-737 h
+F=   2 h  1073.5 capacity  109.3% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.503-0.670 broad 0.843-1.010 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+F=   6 h  1073.5 capacity  109.3% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.168-0.223 broad 0.281-0.337 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+F=  10 h  1073.5 capacity  109.3% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.101-0.134 broad 0.169-0.202 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+F=  14 h  1073.5 capacity  109.3% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.072-0.096 broad 0.120-0.144 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+
+== A, B and C, high: w 24.5%, wants cut from the top 27.7% | narrow basket 367-489 h, broad 615-737 h
+F=   2 h  1042.4 capacity  155.6% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.503-0.670 broad 0.843-1.010 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+F=   6 h  1042.4 capacity  155.6% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.168-0.223 broad 0.281-0.337 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+F=  10 h  1042.4 capacity  155.6% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.101-0.134 broad 0.169-0.202 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+F=  14 h  1042.4 capacity  155.6% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.072-0.096 broad 0.120-0.144 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+
+== A and B, high, B on US hours only: w 17.0%, wants cut from the top 0.0% | narrow basket 392-522 h, broad 656-786 h
+F=   2 h  1144.9 capacity  102.5% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.537-0.715 broad 0.899-1.077 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+F=   6 h  1144.9 capacity  102.5% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.179-0.238 broad 0.300-0.359 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+F=  10 h  1144.9 capacity  102.5% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.107-0.143 broad 0.180-0.215 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+F=  14 h  1144.9 capacity  102.5% of wants | one-day 4.000 (>=) | cumulative mean 4.000 sd 0.0000 ['censored'] | lower narrow 0.077-0.102 broad 0.128-0.154 | band narrow open (no upper edge), broad open (no upper edge) to open (no upper edge)
+
+wrote waste_by_sector_result.json
+
+real	2m3.697s
+user	0m0.000s
+sys	0m0.000s

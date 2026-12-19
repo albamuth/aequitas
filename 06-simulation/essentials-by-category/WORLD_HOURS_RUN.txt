@@ -1,0 +1,212 @@
+parsing EXIOBASE 3 (~2 min)...
+solving (I-A)^T m = e ...
+world hours worked :  7.625 trillion
+world hours bought :  7.625 trillion
+hours in cells with no output: 0.0000 trillion
+farm hours (products 1-14):  1.554 trillion = 20.4%
+buyers: ['Final consumption expenditure by households', 'Final consumption expenditure by non-profit organisations serving households (NPISH)', 'Final consumption expenditure by government', 'Gross fixed capital formation', 'Changes in inventories', 'Changes in valuables', 'Exports: Total (fob)']
+
+  # product                                                           worked    bought   (billion hours)
+  1 Paddy rice                                                         90.59     57.24
+  2 Wheat                                                              74.84     61.32
+  3 Cereal grains nec                                                  33.30      7.12
+  4 Vegetables, fruit, nuts                                           628.14    439.12
+  5 Oil seeds                                                          82.60     18.99
+  6 Sugar cane, sugar beet                                             21.88      3.65
+  7 Plant-based fibers                                                 63.55      0.95
+  8 Crops nec                                                          96.16     32.61
+  9 Cattle                                                             53.76      5.19
+ 10 Pigs                                                              105.71      6.45
+ 11 Poultry                                                           117.63     77.87
+ 12 Meat animals nec                                                   78.47     79.71
+ 13 Animal products nec                                                15.72     13.40
+ 14 Raw milk                                                           91.90     78.95
+ 15 Wool, silk-worm cocoons                                             2.63      0.59
+ 16 Manure (conventional treatment)                                     0.00      0.00
+ 17 Manure (biogas treatment)                                           0.00      0.00
+ 18 Products of forestry, logging and related services (02)            24.53      3.46
+ 19 Fish and other fishing products; services incidental of fish      277.40     68.84
+ 20 Anthracite                                                          0.71      0.22
+ 21 Coking Coal                                                         1.05      0.65
+ 22 Other Bituminous Coal                                               9.50      5.41
+ 23 Sub-Bituminous Coal                                                 0.85      0.55
+ 24 Patent Fuel                                                         0.01      0.01
+ 25 Lignite/Brown Coal                                                  0.16      0.02
+ 26 BKB/Peat Briquettes                                                 0.04      0.03
+ 27 Peat                                                                0.00      0.00
+ 28 Crude petroleum and services related to crude oil extraction       29.28      6.12
+ 29 Natural gas and services related to natural gas extraction,         9.47     10.76
+ 30 Natural Gas Liquids                                                 1.52      0.52
+ 31 Other Hydrocarbons                                                  0.35      0.00
+ 32 Uranium and thorium ores (12)                                       0.00      0.04
+ 33 Iron ores                                                           0.53      0.76
+ 34 Copper ores and concentrates                                        0.58      0.10
+ 35 Nickel ores and concentrates                                        0.09      0.48
+ 36 Aluminium ores and concentrates                                     0.07      0.00
+ 37 Precious metal ores and concentrates                                0.22      0.17
+ 38 Lead, zinc and tin ores and concentrates                            0.14      0.05
+ 39 Other non-ferrous metal ores and concentrates                       0.24      0.05
+ 40 Stone                                                               0.57      0.37
+ 41 Sand and clay                                                       0.67      0.28
+ 42 Chemical and fertilizer minerals, salt and other mining and         0.26      0.11
+ 43 Products of meat cattle                                             6.64     61.53
+ 44 Products of meat pigs                                               2.27     58.38
+ 45 Products of meat poultry                                           11.19     48.96
+ 46 Meat products nec                                                   9.78     23.43
+ 47 products of Vegetable oils and fats                                 2.65     11.23
+ 48 Dairy products                                                      3.68     21.22
+ 49 Processed rice                                                      6.73     39.24
+ 50 Sugar                                                               1.57      3.00
+ 51 Food products nec                                                  65.20    235.04
+ 52 Beverages                                                          12.46     50.77
+ 53 Fish products                                                      19.64    192.06
+ 54 Tobacco products (16)                                               2.97     19.27
+ 55 Textiles (17)                                                     108.15     92.52
+ 56 Wearing apparel; furs (18)                                         73.67    140.65
+ 57 Leather and leather products (19)                                  30.15     40.67
+ 58 Wood and products of wood and cork (except furniture); artic       23.21      8.42
+ 59 Wood material for treatment, Re-processing of secondary wood        0.00      0.00
+ 60 Pulp                                                                3.01      0.52
+ 61 Secondary paper for treatment, Re-processing of secondary pa        0.00      0.00
+ 62 Paper and paper products                                           27.67     19.64
+ 63 Printed matter and recorded media (22)                             38.56     34.63
+ 64 Coke Oven Coke                                                      0.81      0.03
+ 65 Gas Coke                                                            0.00      0.00
+ 66 Coal Tar                                                            0.11      0.01
+ 67 Motor Gasoline                                                      7.91     24.66
+ 68 Aviation Gasoline                                                   0.01      0.00
+ 69 Gasoline Type Jet Fuel                                              0.00      0.00
+ 70 Kerosene Type Jet Fuel                                              1.95      0.44
+ 71 Kerosene                                                            0.19      0.73
+ 72 Gas/Diesel Oil                                                      6.56      8.42
+ 73 Heavy Fuel Oil                                                      1.70      1.78
+ 74 Refinery Gas                                                        0.04      0.00
+ 75 Liquefied Petroleum Gases (LPG)                                     2.15      8.26
+ 76 Refinery Feedstocks                                                 0.07      0.08
+ 77 Ethane                                                              0.02      0.02
+ 78 Naphtha                                                             1.44      0.06
+ 79 White Spirit & SBP                                                  0.03      0.00
+ 80 Lubricants                                                          0.10      0.02
+ 81 Bitumen                                                             0.25      0.05
+ 82 Paraffin Waxes                                                      0.04      0.02
+ 83 Petroleum Coke                                                      0.06      0.05
+ 84 Non-specified Petroleum Products                                    0.37      0.04
+ 85 Nuclear fuel                                                        0.04      0.86
+ 86 Plastics, basic                                                    30.54     21.40
+ 87 Secondary plastic for treatment, Re-processing of secondary         0.00      0.00
+ 88 N-fertiliser                                                        0.75      1.30
+ 89 P- and other fertiliser                                             8.00     14.41
+ 90 Chemicals nec                                                      28.78     40.47
+ 91 Charcoal                                                            0.62      4.90
+ 92 Additives/Blending Components                                       0.06      0.04
+ 93 Biogasoline                                                         0.68      1.01
+ 94 Biodiesels                                                          0.85      0.60
+ 95 Other Liquid Biofuels                                               0.19      0.04
+ 96 Rubber and plastic products (25)                                   51.13     32.72
+ 97 Glass and glass products                                            8.27      2.37
+ 98 Secondary glass for treatment, Re-processing of secondary gl        0.00      0.00
+ 99 Ceramic goods                                                      13.37      5.09
+100 Bricks, tiles and construction products, in baked clay              1.38      0.11
+101 Cement, lime and plaster                                           15.54      0.86
+102 Ash for treatment, Re-processing of ash into clinker                0.00      0.00
+103 Other non-metallic mineral products                                 9.99      4.39
+104 Basic iron and steel and of ferro-alloys and first products        65.00      8.55
+105 Secondary steel for treatment, Re-processing of secondary st        0.00      0.00
+106 Precious metals                                                     2.11      2.79
+107 Secondary preciuos metals for treatment, Re-processing of se        0.00      0.00
+108 Aluminium and aluminium products                                    9.26      1.60
+109 Secondary aluminium for treatment, Re-processing of secondar        0.00      0.00
+110 Lead, zinc and tin and products thereof                             3.95      1.16
+111 Secondary lead for treatment, Re-processing of secondary lea        0.00      0.00
+112 Copper products                                                     7.57      2.07
+113 Secondary copper for treatment, Re-processing of secondary c        0.00      0.00
+114 Other non-ferrous metal products                                    5.55      0.62
+115 Secondary other non-ferrous metals for treatment, Re-process        0.00      0.00
+116 Foundry work services                                              11.34      6.23
+117 Fabricated metal products, except machinery and equipment (2       85.40     38.02
+118 Machinery and equipment n.e.c. (29)                                13.17     18.30
+119 Office machinery and computers (30)                                60.49     98.42
+120 Electrical machinery and apparatus n.e.c. (31)                     40.00     33.08
+121 Radio, television and communication equipment and apparatus        29.24     41.86
+122 Medical, precision and optical instruments, watches and cloc       10.83     13.14
+123 Motor vehicles, trailers and semi-trailers (34)                   106.52    209.91
+124 Other transport equipment (35)                                     33.03     36.67
+125 Furniture; other manufactured goods n.e.c. (36)                    54.85     95.35
+126 Secondary raw materials                                             0.53      0.01
+127 Bottles for treatment, Recycling of bottles by direct reuse         0.00      0.00
+128 Electricity by coal                                                14.19      6.83
+129 Electricity by gas                                                  7.40      6.64
+130 Electricity by nuclear                                              5.01      1.45
+131 Electricity by hydro                                                8.27      3.04
+132 Electricity by wind                                                 1.22      0.42
+133 Electricity by petroleum and other oil derivatives                  0.46      0.51
+134 Electricity by biomass and waste                                    0.13      0.07
+135 Electricity by solar photovoltaic                                   0.30      0.17
+136 Electricity by solar thermal                                        0.01      0.00
+137 Electricity by tide, wave, ocean                                    0.00      0.00
+138 Electricity by Geothermal                                           0.15      0.06
+139 Electricity nec                                                     0.02      0.01
+140 Transmission services of electricity                                4.80      1.76
+141 Distribution and trade services of electricity                     16.37     10.69
+142 Coke oven gas                                                       0.36      0.02
+143 Blast Furnace Gas                                                   1.02      0.01
+144 Oxygen Steel Furnace Gas                                            0.11      0.00
+145 Gas Works Gas                                                       0.07      0.02
+146 Biogas                                                              0.51      0.30
+147 Distribution services of gaseous fuels through mains                6.82      5.51
+148 Steam and hot water supply services                                 3.84      0.43
+149 Collected and purified water, distribution services of water        0.68      1.09
+150 Construction work (45)                                            692.18   1176.87
+151 Secondary construction material for treatment, Re-processing        0.00      0.00
+152 Sale, maintenance, repair of motor vehicles, motor vehicles       345.29    303.82
+153 Retail trade services of motor fuel                                60.72     14.47
+154 Wholesale trade and commission trade services, except of mot      299.51    143.17
+155 Retail  trade services, except of motor vehicles and motorcy      397.34    302.67
+156 Hotel and restaurant services (55)                                334.31    313.42
+157 Railway transportation services                                    57.05     36.93
+158 Other land transportation services                                181.90    190.14
+159 Transportation services via pipelines                               5.75      0.64
+160 Sea and coastal water transportation services                      68.77     23.04
+161 Inland water transportation services                                3.23      1.34
+162 Air transport services (62)                                        67.04     41.99
+163 Supporting and auxiliary transport services; travel agency s       86.93     40.22
+164 Post and telecommunication services (64)                          103.05     84.25
+165 Financial intermediation services, except insurance and pens       54.10     34.04
+166 Insurance and pension funding services, except compulsory so       43.69     58.42
+167 Services auxiliary to financial intermediation (67)                23.06     15.91
+168 Real estate services (70)                                          37.73    129.56
+169 Renting services of machinery and equipment without operator        4.64      2.52
+170 Computer and related services (72)                                 77.94     82.81
+171 Research and development services (73)                             77.63     68.51
+172 Other business services (74)                                      167.98     33.91
+173 Public administration and defence services; compulsory socia      278.64    516.90
+174 Education services (80)                                           346.64    408.24
+175 Health and social work services (85)                              278.72    401.06
+176 Food waste for treatment: incineration                              0.35      0.39
+177 Paper waste for treatment: incineration                             0.26      0.38
+178 Plastic waste for treatment: incineration                           0.32      0.38
+179 Intert/metal waste for treatment: incineration                      0.90      1.00
+180 Textiles waste for treatment: incineration                          0.10      0.08
+181 Wood waste for treatment: incineration                              0.20      0.25
+182 Oil/hazardous waste for treatment: incineration                     6.33      1.17
+183 Food waste for treatment: biogasification and land applicati        0.05      0.09
+184 Paper waste for treatment: biogasification and land applicat        0.02      0.01
+185 Sewage sludge for treatment: biogasification and land applic        0.73      0.41
+186 Food waste for treatment: composting and land application           0.61      0.46
+187 Paper and wood waste for treatment: composting and land appl        0.15      0.04
+188 Food waste for treatment: waste water treatment                     0.28      0.36
+189 Other waste for treatment: waste water treatment                    0.33      0.45
+190 Food waste for treatment: landfill                                  0.51      0.40
+191 Paper for treatment: landfill                                       0.45      0.26
+192 Plastic waste for treatment: landfill                               0.29      0.08
+193 Inert/metal/hazardous waste for treatment: landfill                 0.79      0.65
+194 Textiles waste for treatment: landfill                              0.16      0.06
+195 Wood waste for treatment: landfill                                  0.20      0.10
+196 Membership organisation services n.e.c. (91)                       44.07     31.38
+197 Recreational, cultural and sporting services (92)                  80.89     53.13
+198 Other services (93)                                               118.63    128.48
+199 Private households with employed persons (95)                     105.36     74.65
+200 Extra-territorial organizations and bodies                          0.00      0.00
+FAIL test_w1_world_total W1 fails: 7.625 trillion hours
+pass test_w2_bought_equals_worked
+pass test_w3_farm_share

@@ -1,0 +1,136 @@
+{
+ "water_km3": {
+  "Water Consumption Green - Agriculture": {
+   "industries": 7881.062850124283,
+   "final_buyers": 0.0,
+   "by_group": {
+    "Food: farms": 7856.600517006159,
+    "Clothing: fibres and wool": 24.46233311812306
+   }
+  },
+  "Water Consumption Blue - Agriculture": {
+   "industries": 1071.8118373391856,
+   "final_buyers": 0.0,
+   "by_group": {
+    "Food: farms": 1071.1452396093678,
+    "Clothing: fibres and wool": 0.6665977298180039
+   }
+  },
+  "Water Consumption Blue - Livestock": {
+   "industries": 0.15544787236453392,
+   "final_buyers": 0.0,
+   "by_group": {
+    "Food: farms": 0.15544787236453392
+   }
+  },
+  "Water Consumption Blue - Manufacturing": {
+   "industries": 70.69233816720897,
+   "final_buyers": 0.0,
+   "by_group": {
+    "Materials: paper, chemicals, plastics, glass, cement, metals": 49.37562335187124,
+    "Food: manufacture": 9.852724850152745,
+    "Machines, electronics, furniture, other goods": 5.515348359267213,
+    "Clothing: textiles, apparel, leather": 5.316503215497067,
+    "Tobacco; printed matter": 0.3887220750209235,
+    "Transport: vehicles made": 0.2434163153997864
+   }
+  },
+  "Water Consumption Blue - Electricity": {
+   "industries": 30.102352771458236,
+   "final_buyers": 0.0,
+   "by_group": {
+    "Energy: electricity, gas, heat": 30.102352771458232
+   }
+  },
+  "Water Consumption Blue - Domestic": {
+   "industries": 0.0,
+   "final_buyers": 0.0,
+   "by_group": {}
+  },
+  "Water Withdrawal Blue - Manufacturing": {
+   "industries": 318.9685931993268,
+   "final_buyers": 0.0,
+   "by_group": {
+    "Materials: paper, chemicals, plastics, glass, cement, metals": 212.73111769966602,
+    "Food: manufacture": 53.96368587657041,
+    "Clothing: textiles, apparel, leather": 26.188355809368677,
+    "Machines, electronics, furniture, other goods": 22.38161906203686,
+    "Tobacco; printed matter": 2.011658827798229,
+    "Transport: vehicles made": 1.6921559238865775
+   }
+  },
+  "Water Withdrawal Blue - Electricity": {
+   "industries": 1501.5813795282806,
+   "final_buyers": 0.0,
+   "by_group": {
+    "Energy: electricity, gas, heat": 1501.5813795282802
+   }
+  },
+  "Water Withdrawal Blue - Domestic": {
+   "industries": 0.0,
+   "final_buyers": 0.0,
+   "by_group": {}
+  }
+ },
+ "energy_EJ": {
+  "Energy use - Emission relevant": {
+   "industries": 0.0,
+   "final_buyers": 85.81382970716318,
+   "by_group": {}
+  },
+  "Energy use - Final": {
+   "industries": 0.0,
+   "final_buyers": 111.61518839350225,
+   "by_group": {}
+  },
+  "Energy use - Gross": {
+   "industries": 0.0,
+   "final_buyers": 122.97004722836814,
+   "by_group": {}
+  },
+  "Energy use - Net": {
+   "industries": 0.0,
+   "final_buyers": 85.82701856585967,
+   "by_group": {}
+  }
+ },
+ "materials_bn_t": {
+  "Primary Crops": 9.651596577231029,
+  "Crop residues": 8.049960835500944,
+  "Fodder crops (including biomass harvest from grassland)": 0.0,
+  "Grazed biomass": 6.41377738814192,
+  "Forestry": 2.490843300723132,
+  "Fishery": 0.07820196760774135,
+  "Fossil Fuels": 15.91573517362024,
+  "Metal Ores": 10.069433350245646,
+  "Non-Metallic Minerals": 47.032657879785674
+ },
+ "land_million_km2": {
+  "Artificial Surfaces": 0.6443985023432278,
+  "Cropland - cropped area - Cereal grains nec": 2.7782568620305965,
+  "Cropland - cropped area - Crops nec": 0.4316313948348787,
+  "Cropland - cropped area - Oil seeds": 2.424291310958302,
+  "Cropland - cropped area - Paddy rice": 1.1322819090662604,
+  "Cropland - cropped area - Plant-based fibers": 0.10607111608107422,
+  "Cropland - cropped area - Sugar cane, sugar beet": 0.22371072357213087,
+  "Cropland - cropped area - Vegetables, fruit, nuts": 2.482836670376552,
+  "Cropland - cropped area - Wheat": 1.9160381199690348,
+  "Cropland - fallowed area - Cereal grains nec": 0.5056096608731927,
+  "Cropland - fallowed area - Crops nec": 0.06089218450179529,
+  "Cropland - fallowed area - Oil seeds": 0.42840767314667455,
+  "Cropland - fallowed area - Paddy rice": 0.16057785255032295,
+  "Cropland - fallowed area - Plant-based fibers": 0.021581160172813377,
+  "Cropland - fallowed area - Sugar cane, sugar beet": 0.047283706359923454,
+  "Cropland - fallowed area - Vegetables, fruit, nuts": 0.4561397146464089,
+  "Cropland - fallowed area - Wheat": 0.4523195390473876,
+  "Cropland - fallowed area-Cattle": 0.9510134764485325,
+  "Cropland - fallowed area-Meat animals nec": 0.15860361591905697,
+  "Cropland - fallowed area-Pigs": 0.15245205335373543,
+  "Cropland - fallowed area-Poultry": 0.13128411252995043,
+  "Cropland - fallowed area-Raw milk": 0.5038082680482602,
+  "Forest": 40.34111943346359,
+  "Permanent pastures - Grazing-Cattle": 19.260184945259553,
+  "Permanent pastures - Grazing-Meat animals nec": 5.541096691653736,
+  "Permanent pastures - Grazing-Raw milk": 6.296529839952149
+ }
+}

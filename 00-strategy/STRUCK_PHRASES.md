@@ -1,7 +1,7 @@
 # Struck phrases — wordings that must not appear in a live document
 
-> **Version:** 0.20
-> **Date:** 2026-12-15
+> **Version:** 0.21
+> **Date:** 2026-12-18
 
 > **Read by [`bin/consistency.py`](../bin/consistency.py). The table below is the machine-readable part; everything else on this page is for people.**
 
@@ -158,3 +158,4 @@ That is not a hypothetical. **It happened three times in a single day, 2026-08-2
 | `reconstruction is a windfall, worked in` | 2026-10-29 | Same ruling, the §4.8 wording | As above — Foundations §4.8 |
 | `fourth screening question` | 2026-11-02 | **Author ruling 2026-11-02. There are three criteria and no fourth.** *"Does this need a Paul Glover?"* is the universality criterion asked of a mechanism's maintainer: a mechanism that depends on one person has a special case | **Three criteria: universality, decentralization, fecundity. Founder dependency fails universality** — Foundations §2.1, §5.6 |
 | `does this need an objective function` | 2026-11-02 | Same ruling. Presented as a test, the question was indecipherable. What it pointed at is the decentralization criterion: a rule that needs somebody to choose what is optimised hands that somebody a lever over every derived number | **A rule that needs an objective function fails decentralization and re-opens OP-10** — Foundations §2.1, Objections OA2, Strategy §6 |
+| `three numbers only ever rise` | 2026-12-18 | **Found on a read of Foundations 1.5; the author chose the repair on 2026-12-18.** Debit falls when a person hands a thing on: the material in the thing's record goes to the new holder (§2.2, §3.2). In the example of §4.7 a debit goes from 52,300 h to 46,300 h | **Credit and backing only rise, and nothing is spent. Debit rises with each thing a person takes or uses up, and it falls when they hand a thing on** — Foundations §2.5 |

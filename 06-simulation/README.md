@@ -1,7 +1,7 @@
 # 06-simulation — the code, and what it found
 
-> **Version:** 0.2
-> **Date:** 2026-12-15
+> **Version:** 0.4
+> **Date:** 2026-12-18
 
 > **You should be able to read this page and know where everything is without opening anything else.**
 > New here, and want the tour rather than the index? Read [`Simulations_in_Plain_Language.md`](Simulations_in_Plain_Language.md) — a sceptic's walk through every sim, asking of each one *could this have failed?*
@@ -69,6 +69,8 @@ Each folder's `README.md` has the command, and its `RESULTS.md` has the numbers 
 | [`span-generosity/`](span-generosity/README.md) | Do sellers stop a network that recruits people by adding years to their rebuilt lives? |
 | [`span-reading-cost/`](span-reading-cost/README.md) | How many published objects must a seller read to refuse a network for its rule on life spans? |
 | [`stock-gate-clearing/`](stock-gate-clearing/README.md) | Which debit tolerance clears the economy after a 30% loss, on the consumption gate that counts a whole life? |
+| [`waste-by-sector/`](waste-by-sector/README.md) | How much of the work behind a typical US life is waste, and how far does the band move with the waste out? **The author ruled on 2026-12-18 that it is not a serious test, because too many of its inputs are assumed. Quote no figure from it.** |
+| [`essentials-by-category/`](essentials-by-category/README.md) | How many hours of work does the world spend on each category of essentials (food, clothing, buildings, water, health, education, transport, energy, materials)? One measured table, no assumed share. `python world_hours.py` then `python categories.py`. One declared check failed: the world total is 7.6 trillion hours, above the 5.5 to 7.5 band. Food crops: the kilocalories one person needs in a year take 3 hours of work to grow in Canada and 187 in the rest of Africa, suppliers included; the crops grown hold 2.3 to 2.45 times the energy that 8 billion people need. Food balance 2022 (FAO): of 5,434 kilocalories of crops a person a day, 45% reach people as plant food, 27% are fed to animals, 13% go to fuel and industry, 5% are lost before the shop. In hours: 68% of crop hours are behind food for people, 17% behind feed and by-products, 6.5% behind crops lost before the shop, 5.5% behind fuel and industry; food above the need has 18% of all food hours behind it. A person in the United States gets 1,695 hours of paid work a year and the country works 972 for each person; India 892 and 1,036. Unpaid care and housework in ten large countries: 3,306 billion hours beside 4,296 billion paid. |
 | [`wants-follow-allowance/`](wants-follow-allowance/README.md) | What happens when people want more as their debit limit rises? At the German method output is 0.668 of wants at `F` = 10. Read the warning in its README first. |
 | [`whole-animal-consolidation/`](whole-animal-consolidation/README.md) | What does a two-adult household save when it buys one whole animal? |
 

@@ -1,0 +1,34 @@
+WATER, cubic kilometres a year
+  Water Consumption Green - Agriculture          7881  + used by final buyers       0
+  Water Consumption Blue - Agriculture           1072  + used by final buyers       0
+  Water Consumption Blue - Livestock                0  + used by final buyers       0
+  Water Consumption Blue - Manufacturing           71  + used by final buyers       0
+  Water Consumption Blue - Electricity             30  + used by final buyers       0
+  Water Consumption Blue - Domestic                 0  + used by final buyers       0
+  Water Withdrawal Blue - Manufacturing           319  + used by final buyers       0
+  Water Withdrawal Blue - Electricity            1502  + used by final buyers       0
+  Water Withdrawal Blue - Domestic                  0  + used by final buyers       0
+  blue withdrawal by group: {'Energy: electricity, gas, heat': 1502, 'Materials: paper, chemicals, plastics, glass, cement, metals': 213, 'Food: manufacture': 54, 'Clothing: textiles, apparel, leather': 26, 'Machines, electronics, furniture, other goods': 22, 'Tobacco; printed matter': 2, 'Transport: vehicles made': 2}
+  blue consumption by group: {'Food: farms': 1071, 'Materials: paper, chemicals, plastics, glass, cement, metals': 49, 'Energy: electricity, gas, heat': 30, 'Food: manufacture': 10, 'Machines, electronics, furniture, other goods': 6, 'Clothing: textiles, apparel, leather': 5, 'Clothing: fibres and wool': 1, 'Tobacco; printed matter': 0, 'Transport: vehicles made': 0}
+
+ENERGY, exajoules a year
+  Energy use - Emission relevant         0.0  + final buyers    85.8
+  Energy use - Final                     0.0  + final buyers   111.6
+  Energy use - Gross                     0.0  + final buyers   123.0
+  Energy use - Net                       0.0  + final buyers    85.8
+  final energy by using group, EJ and % (homes and private cars are 'final buyers'):
+    final buyers (homes, private cars)                              111.6 100.0
+
+MATERIALS EXTRACTED, billion tonnes a year
+  Primary Crops                                                  9.65
+  Crop residues                                                  8.05
+  Fodder crops (including biomass harvest from grassland)        0.00
+  Grazed biomass                                                 6.41
+  Forestry                                                       2.49
+  Fishery                                                        0.08
+  Fossil Fuels                                                  15.92
+  Metal Ores                                                    10.07
+  Non-Metallic Minerals                                         47.03
+  total                                                         99.70
+
+LAND, million square kilometres: cropped 11.50, fallow cropland 4.03, pasture 31.10, forest 40.34, built on 0.64

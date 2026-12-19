@@ -1,0 +1,93 @@
+{
+ "total": 1398.0747630159235,
+ "trade": 223.98483733321686,
+ "bought": {
+  "Food eaten at home": 130.9720617981087,
+  "Clothing and footwear": 121.28950772286899,
+  "Shelter services": 37.54773152819163,
+  "Health and social care": 252.7648082041694,
+  "Hotels and restaurants": 78.64789874047673,
+  "Vehicles": 35.702746795834145,
+  "Furnishings and equipment": 93.72305362788016,
+  "Public administration and defence": 115.71076731152186
+ },
+ "picked": {
+  "Food eaten at home": [
+   "1 Paddy rice",
+   "2 Wheat",
+   "3 Cereal grains nec",
+   "4 Vegetables, fruit, nuts",
+   "5 Oil seeds",
+   "6 Sugar cane, sugar beet",
+   "7 Plant-based fibers",
+   "8 Crops nec",
+   "9 Cattle",
+   "10 Pigs",
+   "11 Poultry",
+   "12 Meat animals nec",
+   "13 Animal products nec",
+   "14 Raw milk",
+   "19 Fish and other fishing products; services incidental of fishing (05)",
+   "43 Products of meat cattle",
+   "44 Products of meat pigs",
+   "45 Products of meat poultry",
+   "46 Meat products nec",
+   "47 products of Vegetable oils and fats",
+   "48 Dairy products",
+   "49 Processed rice",
+   "50 Sugar",
+   "51 Food products nec",
+   "52 Beverages",
+   "53 Fish products"
+  ],
+  "Clothing and footwear": [
+   "55 Textiles (17)",
+   "56 Wearing apparel; furs (18)",
+   "57 Leather and leather products (19)"
+  ],
+  "Shelter services": [
+   "168 Real estate services (70)"
+  ],
+  "Health and social care": [
+   "175 Health and social work services (85)"
+  ],
+  "Hotels and restaurants": [
+   "156 Hotel and restaurant services (55)"
+  ],
+  "Vehicles": [
+   "123 Motor vehicles, trailers and semi-trailers (34)"
+  ],
+  "Furnishings and equipment": [
+   "118 Machinery and equipment n.e.c. (29)",
+   "120 Electrical machinery and apparatus n.e.c. (31)",
+   "125 Furniture; other manufactured goods n.e.c. (36)"
+  ],
+  "Public administration and defence": [
+   "173 Public administration and defence services; compulsory social security services (75)"
+  ],
+  "WORKED Finance and insurance": [
+   "165 Financial intermediation services, except insurance and pension funding services (65)",
+   "166 Insurance and pension funding services, except compulsory social security services (66)",
+   "167 Services auxiliary to financial intermediation (67)"
+  ],
+  "WORKED Real estate and renting": [
+   "168 Real estate services (70)",
+   "169 Renting services of machinery and equipment without operator and of personal and household goods (71)"
+  ],
+  "WORKED Other business services": [
+   "172 Other business services (74)"
+  ]
+ },
+ "worked": {
+  "Finance and insurance": 52.894102953631084,
+  "Real estate and renting": 7.418722894554909,
+  "Other business services": 80.99018480978279
+ },
+ "worked_in_us": {
+  "Finance and insurance": 40.367314866606954,
+  "Real estate and renting": 6.724402870530347,
+  "Other business services": 53.54257496385537
+ },
+ "worked_total": 1398.074763015925,
+ "worked_in_us_total": 740.8416422195638
+}

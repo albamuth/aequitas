@@ -53,7 +53,7 @@ edges:
 **Three parts, and the first one is the one most often got wrong.**
 
 1. **The floor is credit, not backing.** Sleeping, eating, washing and bodily upkeep are activities a network may recognise as work. Where it recognises them, those hours credit at one hour for one hour, like any other recognised hours. **The evidence is proof of life, which is the strongest evidence in the system and costs almost nothing to check.**
-2. **The gate is a ratio, never a balance.** `C` and `D` both only ever rise. A purchase adds to `D` and takes nothing from `C`, because credit is not a currency and never moves ([non-fungibility](non-fungibility.md), A3). **There is no stored lump to draw down and nothing to run out of.**
+2. **The gate is a ratio, never a balance.** A purchase adds to `D` and takes nothing from `C`, because credit is not a currency and never moves ([non-fungibility](non-fungibility.md), A3). `C` only rises. `D` rises with each thing that a person takes or uses up, and it falls when they hand a thing on (Foundations §2.5). **There is no stored lump to draw down and nothing to run out of.**
 3. **A restriction reaches non-essentials only.** Where a person's standing does restrict them, essentials still flow. That backstop exists for measurement error, not for poverty. **And the provider is never made to means-test**: a counsellor is credited for the hours they worked, because credit is decided by the network's published evidence rule and never by the recipient's standing ([service-credit](service-credit.md)).
 
 ## Why the floor could never have been an allowance
@@ -77,7 +77,7 @@ edges:
 
 **The debit column is the upper case.** It counts 1,380 hours for every one of the 40 years. What a person was given as a child stays with whoever gave it, so a real ledger reads lower (Foundations §4.4, *What a rebuilt childhood holds*).
 
-**In plain words: neither person's numbers ever went down, and both sit far inside the gate.** A's extra work did not cancel A's consumption. It widened the gap between two figures that both only grow.
+**In plain words: neither person's numbers went down, and both sit far inside the gate.** Neither of them handed a thing on. A's extra work did not cancel A's consumption. It widened the gap between A's credit and A's debit.
 
 ## The floor has a bound at each end, and the band has been measured
 

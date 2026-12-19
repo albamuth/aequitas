@@ -1,8 +1,8 @@
 <!-- tag: fnd-aequitas-foundations-and-long-term -->
 # Aequitas — Foundations & Long-Term Strategy
 
-> **Version:** 1.5
-> **Date:** 2026-12-17
+> **Version:** 1.6
+> **Date:** 2026-12-18
 > **Audience:** the people who implement Aequitas, and readers who want its exact rules.
 > **What it is for:** it states the operating rules of Aequitas, so that a person can implement them. The simulations, the arguments and the history are in the other documents (§7).
 > **Companion:** [`Aequitas_Conformance.md`](Aequitas_Conformance.md) — what must be true for an implementation to *be* Aequitas.
@@ -660,7 +660,9 @@ A person has 146,000 h of credit. 300 people pledged 100 h each to her, so her b
 
 **Two things follow, and §3 depends on both.**
 
-**1. All three numbers only ever rise.** A purchase adds to `D` and takes nothing from `C`, because credit is not something you hand over (A3). A pledge adds to the recipient's `P` and is never taken back (A3, §2.4). There is no stored lump to draw down and nothing to run out of.
+**1. Credit and backing only rise, and nothing is spent.** A purchase adds to `D` and takes nothing from `C`, because credit is not something you hand over (A3). A pledge adds to the recipient's `P` and is never taken back (A3, §2.4). There is no stored lump to draw down and nothing to run out of.
+
+**Debit rises with each thing that a person takes or uses up. It falls when the person hands a thing on.** The material in the thing's record goes to the new holder (§2.2). A person who holds a ring with 10 g of gold has those 10 g in `D`. When they hand the ring on, the 10 g are in the new holder's `D`. What a person used up stays in their `D` permanently.
 
 **2. So credit balances debit as a ratio, and nobody holds a balance.** *Balances* is a verb here: credit stands against debit, up to a multiple the network sets. *A balance*, a stored number that could be drawn down, does not exist (A6). A trust network's consumption gate is:
 
@@ -684,7 +686,7 @@ Three people, all aged 40, in a network with a baseline credit of 10 hours a day
 | **B — stays alive, works nothing, consumes the same** | 40 × 3,650 = **146,000 h** | 0 | **55,200 h** | **120,000 h** |
 | **C — like B, and 300 people have pledged 100 h each to them** | **146,000 h** | **30,000 h** | **55,200 h** | **156,000 h** |
 
-**Nobody's numbers ever went down.** A's extra work did not cancel A's consumption. It widened the gap between figures that only grow. C's credit did not move either — three hundred people spent their own lifetime pledge budgets, permanently, and got nothing back (§4.6).
+**No number went down in this example, because nobody handed a thing on.** A's extra work did not cancel A's consumption. It widened the gap between A's credit and A's debit. C's credit did not move either — three hundred people spent their own lifetime pledge budgets, permanently, and got nothing back (§4.6).
 
 <!-- tag: fnd-s2-4 -->
 ### 2.6 Transactions and sales

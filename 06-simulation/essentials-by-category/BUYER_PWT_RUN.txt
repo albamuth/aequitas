@@ -1,0 +1,25 @@
+HOURS OF PAID WORK BEHIND WHAT ONE PERSON GETS IN A YEAR
+category                                 United States European Unio       Germany         Japan         China        Brazil     Indonesia         India Rest of Afric         World
+Food                                               107           168           160           172           235           109           263           339           272           224
+Hotels and restaurants                              70            65            58           106            35            59            51             0            30            38
+Clothing                                           106            79           116            53            40            43            14            36            12            38
+Buildings and construction                         203           127           140           217           295            93           137           191            71           159
+Water and sanitation                                 3            13            26             0             0             0             0             0             0             1
+Health and social work                             225            92           114           141            34            62            36            15            18            47
+Education                                           78            66            51            65            72            55            40            28            30            50
+Transport                                          169           186           174           206           138            84            62            78           153           117
+Energy                                              23            53            30            26            19            25            23            14            12            19
+Materials                                          108            76            90            17            23            68            11            26             8            33
+Household goods, machines, electronics             228            74           118           113            49            64            21            24            11            54
+Communication                                       42            49            87            27            20             6            20            10            16            20
+Public administration and defence                  104            78            88            89           112            68            47            16            31            64
+Finance, business services                          48            44            34            31            41            68             9            10            13            26
+Recreation and other services                       51            72            48           119            25            96            13            10            33            35
+ALL                                               1565          1242          1335          1380          1138           900           748           798           711           925
+worked in the region, for each person              875           727           681           886          1212           920           946           923           804           925
+gets / works                                      1.79          1.71          1.96          1.56          0.94          0.98          0.79          0.86          0.88          1.00
+share of it worked outside the region              49%           51%           64%           43%           12%           11%            9%            5%            5%            0%
+population, millions                               342           449            84           125          1425           210           279          1425          1217          7903
+pass P1: 7311.8 against 7311.8
+pass L5: United States gets / works 1.79
+pass L6: Germany gets / works 1.96

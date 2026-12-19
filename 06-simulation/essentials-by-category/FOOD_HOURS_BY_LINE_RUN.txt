@@ -1,0 +1,56 @@
+crop hours with suppliers, seven crop products: 1203.1 billion; FAO areas not mapped: []
+
+line                                      bn hours  % hours  % kcal  h a person
+food for people                              814.7     67.7    44.4       103.1
+animal feed                                  133.7     11.1    27.0        16.9
+by-products (mostly feed)                     72.4      6.0     7.4         9.2
+fuel and industry                             66.7      5.5    13.7         8.4
+lost before the shop                          77.8      6.5     4.8         9.8
+seed                                          29.4      2.4     2.3         3.7
+other (stocks, tourists, residuals)            8.4      0.7     0.3         1.1
+
+animal farm hours 463.2 bn; fishing 277.4 bn; fibre crops (not food) 69.0 bn
+
+BY CROP PRODUCT, billion hours
+                           food for pe animal feed by-products fuel and in lost before        seed other (stoc
+Paddy rice                       101.7         3.8        21.3         1.9         5.3         2.5         1.0
+Wheat                             69.4         7.4         7.3         1.1         4.9         3.0         0.1
+Cereal grains nec                  8.5        29.6         1.4         6.8         2.2         0.7         0.1
+Vegetables, fruit, nuts          495.5        83.4         9.0        24.4        54.3        20.9         6.2
+Oil seeds                         52.1         7.0         6.6        24.0         5.0         1.9         0.8
+Sugar cane, sugar beet            13.0         2.6         3.0         7.1         1.2         0.5         0.0
+Crops nec                         74.5         0.0        23.8         1.3         5.0         0.0         0.2
+
+BY REGION, billion hours (largest first)
+India                            283.6        23.3        27.3        10.6        19.2         9.1         2.1
+Rest of Africa                   204.3        35.0         9.6         9.9        30.0        13.8         5.2
+China                            127.3        38.0        15.7        18.8        11.0         1.8         0.0
+Rest of Asia and Pacific          79.8        16.1         5.1        11.6         7.6         1.7         0.1
+Indonesia                         42.3         1.6         6.6         7.1         2.8         0.2         0.4
+Rest of America                   18.6         4.6         1.6         2.2         2.0         0.5         0.1
+Rest of Middle East               16.2         1.7         0.4         0.3         1.5         0.3         0.4
+Brazil                             5.2         1.4         1.5         1.3         0.8         0.1         0.0
+Turkey                             5.7         1.5         0.4         0.2         0.5         0.2         0.0
+Mexico                             5.2         1.1         0.3         0.5         0.4         0.1         0.0
+Russia                             2.7         1.8         0.2         0.3         0.2         0.6         0.0
+United States                      2.2         1.0         0.8         0.7         0.2         0.1         0.0
+
+FOOD ABOVE THE NEED OF 2353, by buying region
+region                      supply  % above  food bn h  bn h above
+India                         2612      9.9      540.9        53.6
+Rest of Africa                2558      8.0      332.0        26.6
+China                         3473     32.3      326.0       105.1
+Rest of Asia and Pacific      2732     13.9      217.1        30.1
+Indonesia                     2907     19.1       77.6        14.8
+Rest of Middle East           2884     18.4       54.1        10.0
+United States                 3930     40.1       39.9        16.0
+Rest of America               2927     19.6       32.0         6.3
+Russia                        3502     32.8       23.8         7.8
+Japan                         2948     20.2       23.5         4.7
+Brazil                        3394     30.7       23.2         7.1
+Mexico                        3263     27.9       19.7         5.5
+Germany                       3601     34.7       14.5         5.0
+Turkey                        3825     38.5       12.0         4.6
+world: food hours bought 1849.9 bn; above the need 332.3 bn = 18.0%; hotels and restaurants 313.4 bn, above 76.5 bn
+
+H2 mapping check: {'CN': ('2.74e+15', '2.33e+15-3.90e+15', True), 'US': ('1.94e+15', '1.73e+15-2.65e+15', True), 'WA': ('1.55e+15', '1.42e+15-2.42e+15', True), 'IN': ('1.68e+15', '1.50e+15-2.27e+15', True), 'ID': ('6.75e+14', '6.99e+14-1.97e+15', True), 'WF': ('1.31e+15', '9.93e+14-1.70e+15', True)}

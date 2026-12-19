@@ -1,0 +1,210 @@
+
+World: 7,992.9 million people. Kilocalories a person a day.
+  FAO food supply, grand total: 3003   need: 2353
+  crops produced                                                 4757
+  crops: net exports                                             -101
+  crops: added to stocks                                           64
+  plant: food                                                    2468
+  plant: feed                                                    1298
+  plant: seed                                                     114
+  plant: losses                                                   230
+  plant: nonfood                                                  697
+  plant: tourist                                                    3
+  plant: residuals                                                 -9
+  plant: by-products of processing and conversion loss             -7
+  animal products produced                                        652
+  animal: food                                                    529
+  animal: net exports                                             -37
+  animal: other uses, losses, processing                          157
+  food supply, all items (this run's sum)                        3003
+  crops produced / need: 2.02
+  plant end uses, sum 4795; shares: food 51.5%, feed 27.1%, seed 2.4%, losses 4.8%, nonfood 14.5%, tourist 0.1%, residuals -0.2%, by-products -0.1%
+
+United States of America: 341.5 million people. Kilocalories a person a day.
+  FAO food supply, grand total: 3930   need: 2353
+  crops produced                                                11819
+  crops: net exports                                             1960
+  crops: added to stocks                                         -211
+  plant: food                                                    2827
+  plant: feed                                                    3376
+  plant: seed                                                     133
+  plant: losses                                                   466
+  plant: nonfood                                                 2867
+  plant: tourist                                                    0
+  plant: residuals                                                 -8
+  plant: by-products of processing and conversion loss            409
+  animal products produced                                       1650
+  animal: food                                                   1101
+  animal: net exports                                              44
+  animal: other uses, losses, processing                          502
+  food supply, all items (this run's sum)                        3930
+  crops produced / need: 5.02
+  plant end uses, sum 10070; shares: food 28.1%, feed 33.5%, seed 1.3%, losses 4.6%, nonfood 28.5%, tourist 0.0%, residuals -0.1%, by-products 4.1%
+
+China, mainland: 1,425.2 million people. Kilocalories a person a day.
+  FAO food supply, grand total: 3473   need: 2353
+  crops produced                                                 4899
+  crops: net exports                                            -1349
+  crops: added to stocks                                          -75
+  plant: food                                                    2801
+  plant: feed                                                    1895
+  plant: seed                                                      91
+  plant: losses                                                   234
+  plant: nonfood                                                  866
+  plant: tourist                                                    0
+  plant: residuals                                                 -2
+  plant: by-products of processing and conversion loss            437
+  animal products produced                                        663
+  animal: food                                                    655
+  animal: net exports                                             -88
+  animal: other uses, losses, processing                           93
+  food supply, all items (this run's sum)                        3473
+  crops produced / need: 2.08
+  plant end uses, sum 6323; shares: food 44.3%, feed 30.0%, seed 1.4%, losses 3.7%, nonfood 13.7%, tourist 0.0%, residuals -0.0%, by-products 6.9%
+
+India: 1,425.4 million people. Kilocalories a person a day.
+  FAO food supply, grand total: 2612   need: 2353
+  crops produced                                                 2942
+  crops: net exports                                               51
+  crops: added to stocks                                          -10
+  plant: food                                                    2236
+  plant: feed                                                     236
+  plant: seed                                                      73
+  plant: losses                                                   134
+  plant: nonfood                                                  245
+  plant: tourist                                                    0
+  plant: residuals                                                  6
+  plant: by-products of processing and conversion loss            -30
+  animal products produced                                        560
+  animal: food                                                    376
+  animal: net exports                                               6
+  animal: other uses, losses, processing                          177
+  food supply, all items (this run's sum)                        2612
+  crops produced / need: 1.25
+  plant end uses, sum 2901; shares: food 77.1%, feed 8.1%, seed 2.5%, losses 4.6%, nonfood 8.5%, tourist 0.0%, residuals 0.2%, by-products -1.0%
+
+Brazil: 210.3 million people. Kilocalories a person a day.
+  FAO food supply, grand total: 3394   need: 2353
+  crops produced                                                15623
+  crops: net exports                                             7151
+  crops: added to stocks                                          226
+  plant: food                                                    2507
+  plant: feed                                                    2396
+  plant: seed                                                     185
+  plant: losses                                                  1026
+  plant: nonfood                                                 1905
+  plant: tourist                                                    0
+  plant: residuals                                               -320
+  plant: by-products of processing and conversion loss            547
+  animal products produced                                       1254
+  animal: food                                                    886
+  animal: net exports                                             180
+  animal: other uses, losses, processing                          187
+  food supply, all items (this run's sum)                        3394
+  crops produced / need: 6.64
+  plant end uses, sum 8247; shares: food 30.4%, feed 29.0%, seed 2.2%, losses 12.4%, nonfood 23.1%, tourist 0.0%, residuals -3.9%, by-products 6.6%
+
+Indonesia: 278.8 million people. Kilocalories a person a day.
+  FAO food supply, grand total: 2907   need: 2353
+  crops produced                                                 2345
+  crops: net exports                                             2227
+  crops: added to stocks                                          163
+  plant: food                                                    2645
+  plant: feed                                                     132
+  plant: seed                                                       8
+  plant: losses                                                   111
+  plant: nonfood                                                 1467
+  plant: tourist                                                    0
+  plant: residuals                                                 15
+  plant: by-products of processing and conversion loss          -4423
+  animal products produced                                        260
+  animal: food                                                    262
+  animal: net exports                                             -44
+  animal: other uses, losses, processing                           42
+  food supply, all items (this run's sum)                        2907
+  crops produced / need: 1.00
+  plant end uses, sum -46; shares: food -5757.0%, feed -286.7%, seed -17.7%, losses -241.6%, nonfood -3192.4%, tourist -0.2%, residuals -32.2%, by-products 9627.8%
+
+Germany: 84.1 million people. Kilocalories a person a day.
+  FAO food supply, grand total: 3601   need: 2353
+  crops produced                                                 5297
+  crops: net exports                                            -1607
+  crops: added to stocks                                           60
+  plant: food                                                    2370
+  plant: feed                                                    2795
+  plant: seed                                                     112
+  plant: losses                                                   196
+  plant: nonfood                                                 1367
+  plant: tourist                                                    0
+  plant: residuals                                                -51
+  plant: by-products of processing and conversion loss             57
+  animal products produced                                       1899
+  animal: food                                                   1160
+  animal: net exports                                              -9
+  animal: other uses, losses, processing                          764
+  food supply, all items (this run's sum)                        3529
+  crops produced / need: 2.25
+  plant end uses, sum 6845; shares: food 34.6%, feed 40.8%, seed 1.6%, losses 2.9%, nonfood 20.0%, tourist 0.0%, residuals -0.7%, by-products 0.8%
+
+France: 66.3 million people. Kilocalories a person a day.
+  FAO food supply, grand total: 3543   need: 2353
+  crops produced                                                 8808
+  crops: net exports                                             3468
+  crops: added to stocks                                         -242
+  plant: food                                                    2274
+  plant: feed                                                    1985
+  plant: seed                                                     144
+  plant: losses                                                   249
+  plant: nonfood                                                 1113
+  plant: tourist                                                    0
+  plant: residuals                                               -103
+  plant: by-products of processing and conversion loss            -80
+  animal products produced                                       1579
+  animal: food                                                   1232
+  animal: net exports                                            -108
+  animal: other uses, losses, processing                          419
+  food supply, all items (this run's sum)                        3518
+  crops produced / need: 3.74
+  plant end uses, sum 5582; shares: food 40.7%, feed 35.6%, seed 2.6%, losses 4.5%, nonfood 19.9%, tourist 0.0%, residuals -1.8%, by-products -1.4%
+
+Russian Federation: 145.6 million people. Kilocalories a person a day.
+  FAO food supply, grand total: 3502   need: 2353
+  crops produced                                                10785
+  crops: net exports                                             1733
+  crops: added to stocks                                         2076
+  plant: food                                                    2542
+  plant: feed                                                    2701
+  plant: seed                                                     767
+  plant: losses                                                   215
+  plant: nonfood                                                  443
+  plant: tourist                                                    0
+  plant: residuals                                                 -6
+  plant: by-products of processing and conversion loss            315
+  animal products produced                                       1145
+  animal: food                                                    960
+  animal: net exports                                             -19
+  animal: other uses, losses, processing                          200
+  food supply, all items (this run's sum)                        3502
+  crops produced / need: 4.58
+  plant end uses, sum 6976; shares: food 36.4%, feed 38.7%, seed 11.0%, losses 3.1%, nonfood 6.4%, tourist 0.0%, residuals -0.1%, by-products 4.5%
+
+Nigeria: 223.2 million people. Kilocalories a person a day.
+  FAO food supply, grand total: 2507   need: 2353
+  crops produced                                                 3295
+  crops: net exports                                             -316
+  crops: added to stocks                                          -12
+  plant: food                                                    2430
+  plant: feed                                                     511
+  plant: seed                                                     246
+  plant: losses                                                   305
+  plant: nonfood                                                   69
+  plant: tourist                                                    0
+  plant: residuals                                                117
+  plant: by-products of processing and conversion loss            -54
+  animal products produced                                         66
+  animal: food                                                     75
+  animal: net exports                                             -14
+  animal: other uses, losses, processing                            4
+  food supply, all items (this run's sum)                        2507
+  crops produced / need: 1.40
+  plant end uses, sum 3623; shares: food 67.1%, feed 14.1%, seed 6.8%, losses 8.4%, nonfood 1.9%, tourist 0.0%, residuals 3.2%, by-products -1.5%

@@ -1,7 +1,7 @@
 # 00-strategy — what is in here, and what to read first
 
-> **Version:** 0.1
-> **Date:** 2026-09-16
+> **Version:** 0.2
+> **Date:** 2026-12-17
 
 **This folder holds the theory.** Nothing here is code, and nothing here is a plan for code.
 
@@ -87,7 +87,7 @@ Most are closed. The status line at the top of each file says which.
 | File | Holds |
 |---|---|
 | `C2_TrustNetworks.md` | Every settled ruling about trust networks, gathered in one place. They were decided across a dozen scattered sections. |
-| `Onboarding_the_wealthy.md` | What happens when a very rich person joins? 🟡 Ruled, not yet tested. |
+| `Onboarding_the_wealthy.md` | What the rules give when a wealthy person decides whether to join, and what an heir receives. |
 | `Shelf_life_and_custody.md` | When does holding a thing stop being your responsibility? 🟡 Two parts confirmed, one new. |
 | `Measurements.md` | **What the simulations found.** The reports that were in the body of Foundations until version 0.81: deployable hours, the rationing band by method and by pledge density, the clearing tolerance, the shares over the lock line. Foundations keeps one sentence and a footnote for each. |
 | `Joint_Production.md` | **The worked detail of joint production**, moved out of Foundations at version 1.0: the withdrawn rule, the cost of a re-weighting pass, the tests of a false step-passage claim. |

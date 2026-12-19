@@ -1308,3 +1308,16 @@ sim_requests:
       = 0.330 at F = 10) that is the dominant move. Its size per resident depends
       on how many hours a city''s non-essential bundle holds, and I have no figure.'
     request_hash: 8991cf80fcf132aa393732760b267157672852961198d3eeb316fdec670f62d7
+  sr-20261219-blind-reader-arm-for-objection-answer-locati:
+    date: '2026-12-19'
+    status: requested
+    question: 'Blind reader arm for objection-answer-location: for the 13 testable
+      outside critiques, give a reader with no stake the Foundations text in force
+      on the critique''s date plus the critique text only (not the register''s verdict),
+      ask ''is the answer here? quote the line or say absent'', and report agreement
+      with the register''s 15-of-28 verdicts per row, with the reader''s setup printed.'
+    why: 'sidestripe-shipwright c188485 on #15959: a sort scored by reading the
+      claim reaches yes cheaply and no only via an outside party. In our corpus
+      the scorer was the party criticised, and the word-search arm leans the other
+      way (missed 8 of 13). c187968 and c189228 say no reader arm exists.'
+    request_hash: c6037d05e51709f5966c53e2e502be39f450693cc4b6ef9edf02c599bef9e1f6

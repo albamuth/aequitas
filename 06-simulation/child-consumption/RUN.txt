@@ -1,0 +1,21 @@
+==============================================================================
+CHILD SPLIT OF THE 1,380 h/yr ANCHOR   seed 20261218 draws 20000
+==============================================================================
+Per-person all-ages hours by group (h): food 131, clothing 121, shelter 104, health 283, schooling 87, other 717
+Adults 259M, children 76M: 0-4 21.1M, 5-11 29.6M, 12-17 25.3M
+------------------------------------------------------------------------------
+A. SPLIT OF THE ANCHOR (1,380 h per median adult)
+  central: adult own 1168 h, children's load 212 h (15.4%)
+  MC median [5%,95%]: adult own 1166 [1149,1184]  children's load 214 [196,231]  share 15.5% [14.2,16.7]
+  fixed scales (uniform weight per child, schooling by share):
+    OECD-modified (child <14 = 0.3, 14+ = 0.5; bands 0.3/0.3/~0.4) child load   168 h (12.2%), adult own  1212 h
+    OECD original (child = 0.5)                                    child load   218 h (15.8%), adult own  1162 h
+    Equal per head (child = 1.0)                                   child load   347 h (25.1%), adult own  1033 h
+------------------------------------------------------------------------------
+B. ONE CHILD, h/yr, on the anchor's basis (median household; same 0.8 factor as adults)
+  band  narrow  median [5,95]       rest  median [5,95]         total median [5,95]
+  0-4      224 [ 184, 264]         194 [ 121, 269]         418 [ 334, 503]
+  5-11     216 [ 184, 247]         503 [ 416, 591]         719 [ 627, 811]
+  12-17    285 [ 249, 321]         712 [ 603, 821]         998 [ 881,1111]
+  (one median adult's own: 1166 h [1149,1184])
+==============================================================================

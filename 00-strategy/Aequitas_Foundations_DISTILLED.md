@@ -9,8 +9,8 @@
 >
 > **Regenerate with:** `python bin/distill.py`
 
-> **Source:** [`Aequitas_Foundations.md`](Aequitas_Foundations.md) · **version 1.5**
-> **Size:** 131,535 bytes, from 270,537 — **49% of the source**
+> **Source:** [`Aequitas_Foundations.md`](Aequitas_Foundations.md) · **version 1.6**
+> **Size:** 131,575 bytes, from 270,957 — **49% of the source**
 
 **What was kept:** section 1 (the axioms) word for word, every heading, every rule, every table, and
 the stated result of every worked example. **What was dropped:** the explanation prose between them.
@@ -388,7 +388,7 @@ These are the immutable core. Nothing in Aequitas may contradict them, and nothi
 | **A — stays alive, and works 1,000 h a year** | 40 × (3,650 + 1,000) = **186,000 h** | 0 | 40 × 1,380 = **55,200 h** | **168,000 h** |
 | **B — stays alive, works nothing, consumes the same** | 40 × 3,650 = **146,000 h** | 0 | **55,200 h** | **120,000 h** |
 | **C — like B, and 300 people have pledged 100 h each to them** | **146,000 h** | **30,000 h** | **55,200 h** | **156,000 h** |
-**Nobody's numbers ever went down.** A's extra work did not cancel A's consumption. It widened the gap between figures that only grow. C's credit did not move either — three hundred people spent their own lifetime pledge budgets, permanently, and got nothing back (§4.6).
+**No number went down in this example, because nobody handed a thing on.** A's extra work did not cancel A's consumption. It widened the gap between A's credit and A's debit. C's credit did not move either — three hundred people spent their own lifetime pledge budgets, permanently, and got nothing back (§4.6).
 ### 2.6 Transactions and sales
 > **A transaction is a hand-off. One person gives another a physical thing, and the debit riding with that thing goes too. That is a sale, and there is no other kind.**
 ##### An example, with the numbers

@@ -1,8 +1,8 @@
 <!-- tag: simroadmap-v0-2 -->
 # Aequitas — Simulation Roadmap
 
-> **Version:** 0.5
-> **Date:** 2026-11-07
+> **Version:** 0.6
+> **Date:** 2026-12-17
 > **Status:** Author ruling, 2026-08-23.
 > **Companions:** `Aequitas_Foundations.md` §2.9/§7 (scope, where the rest of the project lives), `Aequitas_Strategy.md` §2, `06-simulation/scenario-suite/scenario_suite_METHOD.md`.
 
@@ -37,7 +37,7 @@ These are the system. They are the same in every scenario, and a scenario that n
 - **Pledges** are permanent, drawn 1:1 from lifetime earned credit (IC-8), with surplus committing to whoever the criteria name (§4.6). *(Until 2026-09-18 the surplus became a non-spendable contingent reserve; that reserve is withdrawn.)*
 - **Pollution weight floats with the ambient stock** above the natural-remediation baseline (§3.6).
 - **Retroactive re-weighting**: improve a constant, and every affected record recomputes (§3.6).
-- **Coverage** is estimated over the unmeasured residual, `(N − Y) / Z`, never over the whole population (§4.4), and the leftover is charged to no account (§4.4).
+- **Coverage.** The leftover `R = N − Y` is published whole and divided by nothing. The estimate for a producer outside the books comes from a production model that is computed over the leftover, never over the whole population (§4.4). The leftover is charged to no account (§4.4).
 
 ### 1b. The dials — set per scenario, and per network within a scenario
 
