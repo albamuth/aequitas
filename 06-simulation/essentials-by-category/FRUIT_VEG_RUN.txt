@@ -1,0 +1,83 @@
+FAO food balance sheets, 2022, read from FoodBalanceSheets_E_All_Data_Normalized.zip: 21,065 rows for 11 areas.
+Vegetables = item group 2918 (Vegetables): items 2601 Tomatoes and products, 2602 Onions, 2605 Vegetables, other.
+Fruit = item group 2919 (Fruits - Excluding Wine): items 2611 Oranges, Mandarines, 2612 Lemons, Limes and products, 2613 Grapefruit and products, 2614 Citrus, Other, 2615 Bananas, 2616 Plantains, 2617 Apples and products, 2618 Pineapples and products, 2619 Dates, 2620 Grapes and products (excl wine), 2625 Fruits, other.
+Grams a person a day = element 645 (kg a person a year) x 1000 / 365.
+
+1. FRUIT AND VEGETABLES AT THE SHOP (FAO food supply), grams a person a day
+  area                          people, m  vegetables   fruit     sum  sum from food t
+  World                            7992.9         406     237     643              643
+  Africa                           1438.9         185     184     369              369
+  Eastern Africa                    470.7         112     170     282              282
+  Southern Asia                    2022.5         227     158     385              385
+  European Union (27)               449.1         376     290     666              666
+  United States of America          341.5         350     497     847              847
+  Germany                            84.1         502     253     755              755
+  China                            1456.8        1099     306    1404             1404
+  China, mainland                  1425.2        1115     307    1422             1422
+  India                            1425.4         262     174     435              435
+  'sum from food t' = food tonnes (element 5142) / population / 365, a check on element 645.
+  'China' (351) is the mainland with Hong Kong, Macao and Taiwan.
+  Worked example, world: vegetables 148.33 kg a year = 148.33 x 1000 / 365 = 406.4 g a day; fruit 86.37 kg = 236.6 g; sum 643.0 g.
+
+2. EUROPEAN UNION (27) AGAINST THE UNITED STATES, a person a day
+                                        EU-27       US  US - EU  US / EU
+  vegetables (g)                          376      350      -26     0.93
+  fruit (g)                               290      497      207     1.71
+  fruit and vegetables (g)                666      847      181     1.27
+  sugar and sweeteners (kcal)             397      594      197     1.50
+  vegetable oils (kcal)                   517      763      245     1.47
+  all food (kcal)                        3555     3930      374     1.11
+  kcal items: 2909 Sugar & Sweeteners; 2914 Vegetable Oils; 2901 Grand Total (element 664).
+
+3. PRODUCTION / DOMESTIC SUPPLY, tonnes (below 1: the area uses more than it grows)
+  area                          vegetables   fruit  oil crops
+  European Union (27)                 0.85    0.80       0.63
+  United States of America            0.68    0.29       1.69
+  Germany                             0.21    0.29       0.34
+  World                               0.98    0.97       1.00
+  The world is printed as a check: its trade nets out, so its ratios should be near 1.
+
+  The balance behind each ratio, million tonnes (oil crops = item group 2913, Oilcrops)
+  area                      group          grown      in     out  stock+    used  ratio
+  European Union (27)       vegetables      57.1    54.4    44.0     0.5    67.0   0.85
+  European Union (27)       fruit           61.8    53.8    38.6     0.1    77.0   0.80
+  European Union (27)       oil crops       42.0    41.9    16.5     1.1    66.3   0.63
+  United States of America  vegetables      31.7    21.4     6.2     0.0    46.9   0.68
+  United States of America  fruit           19.5    54.4     6.0     1.0    67.0   0.29
+  United States of America  oil crops      126.1     2.6    58.5    -4.6    74.8   1.69
+  Germany                   vegetables       3.4    15.9     2.7     0.2    16.4   0.21
+  Germany                   fruit            2.6     8.2     1.9    -0.0     8.9   0.29
+  Germany                   oil crops        4.6     9.9     0.4     0.5    13.6   0.34
+  Example, Germany's vegetables: 3.4 grown / 16.4 used = 0.21.
+
+  Germany's vegetables by item (printed for detail; not declared), thousand tonnes
+  item                         grown      in     out    used  g a day
+  Tomatoes and products          102    4418     226    4290      136
+  Onions                         638     213      63     788       23
+  Vegetables, other             2622   11254    2368   11282      343
+
+4. WHAT IS IN THE FRUIT GROUP, AND JUICE
+  item                               US g a day  US share  EU-27 g a day
+  2611 Oranges, Mandarines                  101     20.4%             73
+  2612 Lemons, Limes and products            47      9.4%             10
+  2613 Grapefruit and products                2      0.5%              3
+  2614 Citrus, Other                          1      0.1%              1
+  2615 Bananas                               30      6.0%             28
+  2616 Plantains                              3      0.6%              2
+  2617 Apples and products                  162     32.5%             49
+  2618 Pineapples and products               52     10.4%             20
+  2619 Dates                                  1      0.1%              1
+  2620 Grapes and products (excl wine)         20      4.0%             30
+  2625 Fruits, other                         80     16.0%             73
+  Items in the FAO item list of the food balance sheets: 124. Names that contain 'juice': none.
+  Brazil, 'Oranges, Mandarines', million tonnes: grown 18.0, sent abroad 10.6, used at home 7.5.
+  United States, 'Oranges, Mandarines', million tonnes: grown 3.8, brought in 10.3, sent abroad 1.1, used 13.0; at the shop 101 g a day.
+
+DECLARED OUTCOMES (DECLARED.md, 2026-12-22, later)
+  FV1: HELD: world 643.0 g
+  FV2: HELD: Africa 369 g, Eastern Africa 282 g, Southern Asia 385 g; lowest: Eastern Africa
+  FV3: HELD: 22 of 22 come back
+  FV4: HELD: Brazil 'Oranges, Mandarines' exports 10.55 million t
+  FV5: HELD: 124 items; names with 'juice': none
+  FV6: HELD: US oranges and apples 52.9% of fruit by weight
+  FV7: HELD: largest gap -0.01% (Eastern Africa, Oilcrops)

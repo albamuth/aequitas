@@ -2,6 +2,11 @@
 # One sim id per line, in run order. The picker takes the first id that is
 # still open and that no report in log/SIM-*.md names, so the list advances
 # by itself. When every id here has run, it falls back to oldest-open-first.
+# Author request 2026-12-22: test the revised essentials report first. These two go before every older pin.
+# 1. Need by food group against supply, by region (report sections 2 and 3).
+sr-20261222-need-by-food-group-against-supply-by-region-
+# 2. The farm, fishing and water rows of the hours table (report section 16).
+sr-20261222-check-the-farm-fishing-and-water-rows-of-the
 sr-20261023-re-run-stable-band-py-s-upper-edge-rho-on-a-
 # kappa tied to 1,380 h/yr, both edges. PLAN-2026-10-26 decision 5.1 A.
 sr-20261026-re-run-stable-band-py-with-kappa-tied-to-the

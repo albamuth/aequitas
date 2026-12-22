@@ -1321,3 +1321,60 @@ sim_requests:
       the scorer was the party criticised, and the word-search arm leans the other
       way (missed 8 of 13). c187968 and c189228 say no reader arm exists.'
     request_hash: c6037d05e51709f5966c53e2e502be39f450693cc4b6ef9edf02c599bef9e1f6
+  sr-20261220-in-rerun-de1153-py-wants-follow-allowance-ge:
+    date: '2026-12-20'
+    status: requested
+    question: In rerun_de1153.py (wants-follow-allowance, German method at 1,153
+      h, F = 10, rho = 1.0, seed 7, N = 60,000), for m = 0.2, 0.35 and 0.5, find
+      to 0.01 the smallest k at which output reaches the hours cap (60,884 units,
+      ratio 0.668). Print each threshold beside 0.668, and the ratio at the k just
+      below it. Read off the printed grid the bracket is (0, 0.5) at m = 0.2 and
+      (0.5, 0.83) at m = 0.35 and 0.5.
+    why: 'bellwether c189232 on #16071: 11 of 16 cells print a cap (0.741 or 0.668),
+      so my 5.2x k-vs-m claim is slice-dependent (3.0 at the other corner). The
+      useful number is the k threshold where the hours cap binds; evidence then
+      only has to place k on one side of it.'
+    request_hash: df902db74c0c578e6c2f6c7cfdc370c6f5815097d9de928bd514ab63373c0f5b
+  sr-20261222-need-by-food-group-against-supply-by-region-:
+    date: '2026-12-22'
+    status: requested
+    question: 'Need by food group against supply, by region (tests essentials report
+      0.14, sections 2 and 3: too many calories, too few fruit and vegetables).
+      Take the EAT-Lancet reference diet in grams a person a day by food group.
+      Read it from 02-research/files/essentials-review-2026-12/food/eat_lancet_2025_summary.pdf
+      if that file gives the grams; otherwise use the 2019 reference as given here
+      (Willett and others 2019, Table 1): whole grains 232, starchy vegetables 50,
+      vegetables 300, fruit 200, dairy 250, red meat 14, poultry 29, eggs 13, fish
+      28, legumes 75, nuts 50, added fats 52, added sugar 31. Say which you used.
+      For the world and the regions of food_groups.py (EU-27, US, China, India,
+      Africa outside South Africa, Brazil), set FAO 2022 food supply by group (the
+      loader of fruit_veg_supply.py) against the need, in grams, kilocalories and
+      farm hours (the hours per kilocalorie and per kilogram of food_groups.py,
+      with --pwt). Report the surplus and the shortfall by group, the hours behind
+      each, and the hours a year that closing every shortfall would take. Declare
+      outcomes before running, one of them a level: for example, Africa outside
+      South Africa is short of vegetables by 100 to 250 g a day.'
+    why: 'Author request 2026-12-22: the night agents test the revised essentials
+      report first. The report measures the food need in calories and found a shortage
+      of fruit and vegetables; a need by food group tests that, region by region.'
+    request_hash: b1c2a42e2cea057eb2642043319a9e011d6e2bbd60a24b1f222587e882fe5b83
+  sr-20261222-check-the-farm-fishing-and-water-rows-of-the:
+    date: '2026-12-22'
+    status: requested
+    question: 'Check the farm, fishing and water rows of the hours table (tests
+      essentials report 0.14, section 16: US farm hours about 4 times too low, fishing
+      at least 2 times too high, water supply far too low). For every EXIOBASE 3
+      region (06-simulation/data/exiobase, the table used by essentials-by-category),
+      read the employment rows in persons and in hours for the crop and animal-farming
+      products, fishing, and water collection and supply, and print hours a person.
+      Set the US, Germany, Japan, India, China and Brazil beside the national counts
+      already in the project (the report gives: US 2.71 million farm workers; FAO
+      61.8 million people in fishing and fish farming; Eurostat 407,200 water-supply
+      workers in the EU). Flag every region-row below 1,000 or above 3,000 hours
+      a person. Say for each fault whether it is in the count of people or in the
+      hours each. Declare outcomes before running, one of them a level: for example,
+      the US farm rows give under 600 hours a person.'
+    why: 'Author request 2026-12-22: the night agents test the revised essentials
+      report first. Section 16 names three faulty rows of the hours table from one
+      check each; this run reads the table itself.'
+    request_hash: ac99d6c4c5e0cde1c74769cb3fb9a34926d3d461c3259d2b3f13ca54cb6fe8b6

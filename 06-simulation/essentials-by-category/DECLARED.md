@@ -327,3 +327,137 @@ A crop that is processed (pressed, milled, brewed) is followed into the region's
 | L0 to L3, M1 | As before | as before | |
 
 **What it cannot show.** Whether the count of workers in the national accounts is the right one for each country. Whether the hours a worker are comparable between countries.
+
+## Declared before the run (2026-12-22): hours by food group, a range for the food above the need, hunger inside a region, and 400 g of fruit and vegetables
+
+**Written before `food_groups.py` printed any figure.** Seen before: every figure in the earlier transcripts of this folder. That includes the farm hours for each million kilocalories by crop product for the world (RESULTS.md: rice 40, wheat 29, other cereals 6, the lump of vegetables, fruit and nuts 339) and the table of food above the need by buying region. Checks that rest on those figures are marked *weak*.
+
+**Why.** The report sets the hours behind food above the need (323 billion, with paid leave taken out) beside the hours of the missing teachers and health workers. The author rejected the comparison. Three objections: (a) vegetables, fruit and herbs take far more work for each kilocalorie than grain, sugar and oil, so food above the need made of cheap calories has far fewer hours behind it; (b) farming in poor regions takes many hours, and a region's average hides hungry people; (c) US farm hours in the table are too low.
+
+**Terms used below.**
+
+- **Hours** are hours worked with paid leave taken out (the `--pwt` hours), with suppliers: the farm's own hours plus the hours of the people who made its fuel, fertiliser and machines.
+- **Need** is 2,353 kilocalories a person a day. **Supply** is the food that reaches the shop, from the FAO food balance sheets.
+- **Food above the need** in a region is supply minus need, for each person. It is the food that would be left if the food were shared out evenly inside the region.
+- **A group's hours for each kilocalorie** is the group's hours divided by the group's kilocalories.
+
+**What the run does.**
+
+1. **Hours by crop group, where the crop is grown.** It divides each region's crop hours by the tonnes and kilocalories that region grows, group by group. Regions: world, United States, the 27 countries of the European Union, China, India, Africa outside South Africa, Brazil.
+2. **A range for the hours behind food above the need, where the food is bought.** It splits each region's food hours into eleven food groups. It then counts the hours behind the region's food above the need in three ways: with today's convention (the food above the need has the mix of all food), with the cheapest calories first, and with the costliest calories first.
+3. **Hunger inside a region.** It tests whether a reserve for the people below the need changes today's figure. It then counts what is left above the need if a region must keep a reserve of R kilocalories a person a day because food is not shared evenly.
+4. **400 g of fruit and vegetables a day.** It counts the hours a person a year that 400 g a day takes at the region's hours for each kilogram, beside the hours behind the fruit and vegetables at the shop now.
+
+**Inputs.**
+
+| Input | Measured or assumed | Source |
+|---|---|---|
+| Crop hours with suppliers, by region and crop product; hours behind final purchases, by buying region and product; final spending in euros | Measured (with the faults named in RESULTS.md) | `world_hours_pwt_result.json` |
+| Food hours bought, supply and population by buying region | Measured, saved by an earlier run | `food_hours_by_line_pwt_result.json` |
+| Tonnes grown, tonnes and kilocalories at the shop, population, by country and item | Compiled by the FAO | `06-simulation/data/fao/fbs_2022.csv` |
+| Tonnes grown, by region and crop class (for the check of totals) | Measured, from FAO production figures | EXIOBASE 3 material account, `material/F.txt` in `IOT_2022_pxp.zip` |
+| Output in euros, by region and product (for a check of the table's split between crops) | Measured | EXIOBASE 3, `x.txt` |
+| Kilocalories in 100 g of each raw crop | Published | FAO Food Balance Sheets handbook, annex I (`RAW` in `food_balance.py`) |
+| The people who go hungry: 8.2% of the world in 2024; more than 20% in Africa | Published | WHO and four other UN agencies, 2025, as written in `02-research/Data_essentials-evidence-tables.md`. **No figure by region or depth of the food deficit is on this computer** |
+| 400 g of fruit and vegetables a person a day | Published (WHO) | Named in the request; not read from a file in this run |
+| A minimum of 1,800 kilocalories a person a day, below which a person counts as hungry | **Assumed.** A round figure near the FAO's minimum dietary energy requirement, which differs by country. Not read from a file |
+| How food is spread between the people of a region | **Assumed:** a log-normal spread, with a coefficient of variation (spread ÷ average) of 0.20 to 0.35 | A model, not a measurement |
+
+**The groups, where the crop is grown.**
+
+| Group | Products of the table | FAO items |
+|---|---|---|
+| Cereals | Paddy rice; Wheat; Cereal grains nec | Cereals (2511 to 2520, 2807) |
+| Roots, pulses, nuts, vegetables and fruit (**one product in the table**) | Vegetables, fruit, nuts | Starchy roots (2531 to 2535), pulses (2546 to 2549), tree nuts (2551), vegetables (2601 to 2605), fruit (2611 to 2625) |
+| Oil crops | Oil seeds | Oilcrops (2552 to 2570) |
+| Sugar crops | Sugar cane, sugar beet | Sugar cane, sugar beet (2536, 2537) |
+
+**The table has one product for roots, pulses, nuts, vegetables and fruit.** It cannot say how the hours split inside it. Two conventions are printed, and neither is a measurement:
+
+- **K:** inside the product, hours go with kilocalories. Every part has the same hours for each kilocalorie.
+- **T:** inside the product, hours go with tonnes. Every part has the same hours for each kilogram.
+
+**The groups, where the food is bought.** Cereals (products 1, 2, 3, 49); roots, pulses, nuts, vegetables and fruit (4); oil crops and oils (5, 47); sugar crops and sugar (6, 50); coffee, tea, cocoa and spices (8); meat (9 to 12, 43 to 46); eggs and other animal products (13); milk (14, 48); fish (19, 53); drinks (52, beside the FAO's alcoholic drinks); food products not named elsewhere (51, beside the FAO's "miscellaneous"). Shop and wholesale hours go to the groups by their share of spending on goods, as in the earlier runs.
+
+**Product 51 ("food products nec") is bread, flour, pasta, sweets, ready meals and more.** The FAO counts their kilocalories under the crop they came from. Two conventions, neither a measurement:
+
+- **Main:** product 51's hours are spread over the plant groups in proportion to their kilocalories.
+- **Variant:** all of product 51's hours go to cereals.
+
+A third variant splits the roots-to-fruit group by tonnes at the shop (convention T).
+
+**The three cases for the food above the need.** Each region keeps its own kilocalories above the need. Only the hours behind them change.
+
+- **Today's convention (the upper case of the request):** the food above the need has the mix of all the region's food.
+- **Cheapest first (the lower case):** the food above the need is the region's cheapest food in hours for each kilocalorie, group by group.
+- **Costliest first (printed for reference only):** the food above the need is the region's costliest food in hours for each kilocalorie.
+
+**The reserve.** R is the extra supply, in kilocalories a person a day, that a region keeps because food is not shared evenly. The share above the need becomes (supply − need − R) ÷ supply, or zero. R = 0, 200, 400, 600, 800 and 1,000. A model gives R: the supply at which no more than 2.5% of people get less than 1,800 kilocalories, minus the need.
+
+**The United States.** Printed twice: as in the table, and with its farm hours multiplied by 3.6 (the rough repair in RESULTS.md).
+
+**The check of totals, before a per-tonne figure is combined with a count from another source.** FAO tonnes grown against the table's tonnes grown, by group, for the world. If a group differs by more than 10%, its per-kilogram figures are printed from both sources and marked.
+
+| Id | Kind | Declaration | It fails if |
+|---|---|---|---|
+| FG1 | Identity | In every region the groups' hours add to the region's food hours bought, and the groups' kilocalories add to the region's food supply | either is more than 0.1% off |
+| FG2 | Identity | Today's convention, from the groups, gives the world 323.2 billion hours above the need | outside 322.7 to 323.7 |
+| FG3 | Input | FAO tonnes grown and the table's tonnes grown, world, for each of the four crop groups | any group more than 10% apart |
+| FG4 | Level, *weak* | World cereals: hours with suppliers for each million kilocalories | outside 15 to 45 |
+| FG5 | Level, *weak* | World roots-to-fruit product: hours for each million kilocalories; and that figure ÷ cereals | outside 250 to 500; ratio outside 5 to 20 |
+| FG6 | Level | The roots-to-fruit product takes at least 3 times the hours of cereals for each kilocalorie | true in fewer than 5 of the 6 named regions |
+| FG7 | **Level (size)** | Cheapest first, main convention, world: hours behind the food above the need | outside 80 to 200 billion (today's convention: 323) |
+| FG8 | Level | Cheapest first, China, as a share of China's 107.8 billion | outside 20% to 60% |
+| FG9 | Level | Costliest first, world | outside 450 to 900 billion |
+| FG10 | Identity | With a log-normal spread (CV 0.20 to 0.35), the food eaten above the need by the people above it, minus the shortfall of the people below it, equals supply minus need. So a reserve for the people below the need, taken from the others' surplus, leaves today's figure as it is | more than 0.5% of supply off, for any CV or supply tested |
+| FG11 | Level, *weak* | Reserve R = 400, today's mix: world hours above the need. It can be worked out by hand from the table in RESULTS.md | outside 100 to 170 billion |
+| FG12 | **Level (size)** | Reserve R = 400, cheapest first: world | outside 25 to 90 billion |
+| FG13 | Level (a check of the code) | At CV 0.30, the supply at which 2.5% get less than 1,800 kilocalories. By hand: 3,341 | outside 3,330 to 3,350 |
+| FG14 | **Level (size)** | 400 g of fruit and vegetables a day, hours a person a year: at India's hours per kilogram, under both K and T; at the European Union's, under both; at the world's, under T | India outside 25 to 120; EU 15 or more; world outside 15 to 80 |
+| FG15 | Level, *weak* for the world (two of its items were seen) | Fruit and vegetables at the shop, grams a person a day | Africa outside South Africa 400 or more; world below 400 |
+
+**What it cannot show.**
+
+- **How the hours split inside the roots-to-fruit product.** K and T are conventions. The truth can lie outside both: pulses, for example, can take more hours a tonne than vegetables.
+- **Whether the table's split of a region's farm hours between crop products is right.** RESULTS.md found it rough (China's wheat and Africa's other cereals). A diagnostic prints hours for each euro of output by crop product, so that a cell with almost no hours can be seen.
+- **Work that the labour statistics miss:** unpaid family farm work, and farm workers without papers. The US repair (× 3.6) is rough.
+- **How food is really spread inside a region.** No measured spread is on this computer. The log-normal spread and the 1,800 minimum are assumptions.
+- **What a healthy diet needs beside energy and 400 g of fruit and vegetables:** protein, fat, vitamins, freshness, variety.
+- **Food thrown away after the shop door**, and the inedible parts of fruit and vegetables in the shop weight.
+
+## Declared before the run (2026-12-22, later): fruit and vegetable supply
+
+**Why.** The research review `02-research/Report_essentials-counting-review.md` (section 1) quotes fruit and vegetable figures that an earlier helper worked out in scripts that were not kept. The review marks them as measured. So they must come from a script in this folder that anyone can run again: `fruit_veg_supply.py`.
+
+**Written before `fruit_veg_supply.py` was run.** Seen before: the earlier helper's figures (below), and the FAO group rows for the areas named here. Those rows were printed once while the item codes were looked up. So FV1 to FV3 check that the script gives the same numbers; they are not blind forecasts. FV4 to FV7 are about rows that were not printed.
+
+**Terms used below.**
+
+- **At the shop** is the FAO's *food supply*: the food that reaches shops and kitchens, before what people throw away at home. FAO element 645, kilograms a person a year, turned into grams a day by × 1,000 ÷ 365.
+- **Vegetables** is FAO item group 2918 (items 2601 tomatoes and products, 2602 onions, 2605 other vegetables). Potatoes and pulses are not in it.
+- **Fruit** is FAO item group 2919, "Fruits - Excluding Wine" (items 2611 to 2625). Plantains are in it.
+- **Production ÷ domestic supply** is tonnes grown in the area ÷ tonnes used in the area (FAO elements 5511 and 5301). Below 1, the area brings in more than it sends out.
+
+**Input.** The FAO food balance sheets, read straight from the bulk file `06-simulation/data/fao/FoodBalanceSheets_E_All_Data_Normalized.zip`, rows for 2022. Compiled by the FAO. Most rows carry flag E (estimated).
+
+**The earlier helper's figures.** Fruit and vegetables, grams a person a day: world 643, Africa 369, Eastern Africa 282, Southern Asia 385. The European Union (27) against the US: vegetables 376 and 350 g; fruit 290 and 497 g; sugar and sweeteners 397 and 594 kcal; vegetable oils 517 and 763 kcal; all food 3,555 and 3,930 kcal. Production ÷ domestic supply: EU 0.85 vegetables, 0.80 fruit, 0.63 oil crops; US 0.68, 0.29 and 1.69; Germany 0.21 vegetables, 0.29 fruit.
+
+| Id | Kind | Declaration | It fails if |
+|---|---|---|---|
+| FV1 | **Level (size)**, *weak* (seen) | World fruit and vegetables at the shop | outside 600 to 700 g a person a day |
+| FV2 | Level, *weak* (seen) | Africa, Eastern Africa and Southern Asia are each below 400 g; Eastern Africa is the lowest of the areas printed | any of the three is 400 g or more, or another area is lower than Eastern Africa |
+| FV3 | Reproduction, *weak* (seen) | Every one of the earlier helper's 22 figures comes back | any gram or kilocalorie figure more than 1 apart, or any ratio more than 0.01 apart |
+| FV4 | Level (not seen) | Brazil's "Oranges, Mandarines" exports are above 3 million tonnes. Brazil sells most of its oranges abroad as juice, so a figure this high means juice is counted at the weight of the fresh fruit it was pressed from | 3 million tonnes or less |
+| FV5 | Level (not seen) | No item of the food balance sheets is a juice: no item name in the FAO item list contains "juice" | any item name contains "juice" |
+| FV6 | **Level (size)** (not seen) | In the US, "Oranges, Mandarines" and "Apples and products" (the two items that hold most fruit juice) together are a share of all fruit by weight | outside 25% to 60% |
+| FV7 | Identity (not seen) | For vegetables, fruit and oil crops in every area printed: production + imports − exports − stock added = domestic supply | more than 1% off in any area and group |
+
+**Self-tests (`--test`), each of which can fail.** T1: the items add to the group, for vegetables and fruit, in every area (kilograms a person, production and domestic supply), within 0.5%. T2: grams from element 645 equal food tonnes (element 5142) ÷ population, within 1%. T3: the kilocalories of every single item add to the FAO "Grand Total" within 1%, for the world, the EU and the US. T4: plant products plus animal products equal the Grand Total within 1%. T5: the identity of FV7. T6: the conversion by hand: 36.5 kg a year is 100 g a day. T7: every 2022 row read from the bulk file equals the same row of `fbs_2022.csv`, the cut copy the other scripts read.
+
+**What it cannot show.**
+
+- **What people eat.** Food at the shop includes what is thrown away at home, and peel, stones and cores.
+- **How much of the fruit is juice.** The food balance sheets fold juice, tins and paste back into the fresh item. A separate juice figure needs the FAO's supply and use accounts, which are not on this computer.
+- **Where imports come from, or in which season.** A ratio below 1 says only that the area uses more than it grows.
+- **Hours.** These are tonnes and kilocalories. No hours are counted here.
+- **Who inside an area gets the food.** An area's figure is an average over all its people.

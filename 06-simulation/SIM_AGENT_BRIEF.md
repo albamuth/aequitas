@@ -1,8 +1,8 @@
 <!-- tag: sim-agent-brief -->
 # The nightly simulation agent — brief
 
-> **Version:** 0.3
-> **Date:** 2026-10-14
+> **Version:** 0.4
+> **Date:** 2026-12-21
 
 > **You run one simulation a night, and you write a report the author reads in the morning.** That is the whole job.
 
@@ -66,6 +66,8 @@ python 06-simulation/bin/pick_sim.py --list   # every open request, oldest first
 The pin is a single sim id in `06-simulation/PINNED_SIM.txt`. **Oldest-first is deliberate** — a picker that chooses "the most useful" drifts toward whatever is cheapest to code.
 
 **The requests are the outreach agent's.** When the outreach agent needs a number it cannot get, it files a request with `memory.py request-sim`, into the live index at `07-outreach/memory/index.yaml`. The picker reads that index directly on this machine. (`06-simulation/SIM_QUEUE.yaml` is a committed copy of the same requests for anyone reading the public mirror; the picker falls back to it only when the index is absent.) **If the picker exits 3, there is nothing to do: say so and stop.** That is the one night that owes no report.
+
+**Use ρ = 1.0 as the main setting, and vary `F`** (author ruling, 2026-11-23). ρ is the debit tolerance and `F` is the baseline credit in hours a day. ρ = 1.0 is above the upper edge in Foundations §5.3 at most values of `F`. That is intended, and it is not a reason to refuse or change a request. If a request names another ρ, run the ρ that it names.
 
 **`06-simulation/data/` is on this machine** (288 MB of source tables, never committed). Read it in place. A request that needs a table that is not there is **Blocked**; name the table, and leave what can be done without it.
 
@@ -213,4 +215,4 @@ When the three things in section 5 exist on disk, you are done. **Do not run git
 | Raw run transcripts | `06-simulation/log/runs/` |
 | The open requests | `07-outreach/memory/index.yaml`, via `python 06-simulation/bin/pick_sim.py --list` |
 | The theory | `00-strategy/` — **read-only to you** |
-| **The hours of a peer production method** | Germany and Japan take **0.836** of the US hours, which is **1,153 h** a year beside the US 1,380 h. France takes 0.858 and Sweden 0.873. These count every payer: [`anchor-peers/RESULTS.md`](anchor-peers/RESULTS.md). **Never use 883 h or 759 h.** Those count households only, and they were replaced on 2026-11-19. A run of 2026-12-05 used 883 h, and its German rows are not usable |
+| **The hours of a peer production method** | As a share of the US 1,380 h a year: Japan **0.804** (1,110 h), Germany **0.815** (1,125 h), France **0.849** (1,172 h), Sweden **0.860** (1,187 h). These count every payer, with paid leave taken out: [`Measurements.md`](../00-strategy/papers/Measurements.md). **Never use 883 h or 759 h**, which count households only. Runs before 2026-12-19 used 0.836 (1,153 h) for Germany and Japan. Say so when you compare with one |

@@ -1,0 +1,248 @@
+Hours: worked, paid leave taken out, with suppliers (world_hours_pwt_result.json). 2022.
+FAO tonnes grown with no energy factor (left out of kcal): 0.00 million t
+
+1. WHERE THE CROP IS GROWN: hours for each million kcal (h/M kcal) and minutes for each kg (min/kg)
+   check of totals: FAO tonnes grown / the table's tonnes grown
+
+World
+  group                               bn h   Mt FAO  FAO/tbl  h/M kcal   min/kg
+  Cereals                           261.43   3059.9     0.98      26.0     5.13
+  Roots to fruit (one product)      676.48   3130.8     1.01     362.0    12.96
+  Oil crops                          93.87   1104.9     1.01      31.2     5.10
+  Sugar crops                        26.73   2175.4     1.00      35.3     0.74
+  roots-to-fruit / cereals, h per M kcal: 13.9
+  inside the roots-to-fruit product:   K h/M kcal  K min/kg  T h/M kcal  T min/kg
+    Roots                                362.0     19.25       243.8     12.96
+    Pulses and nuts                      362.0     71.24        65.9     12.96
+    Vegetables                           362.0      4.79       979.6     12.96
+    Fruit                                362.0     10.35       453.3     12.96
+
+United States
+  group                               bn h   Mt FAO  FAO/tbl  h/M kcal   min/kg
+  Cereals                             1.84    409.2     0.88       1.3     0.27
+  Roots to fruit (one product)        1.17     76.6     0.99      25.3     0.92
+  Oil crops                           0.81    126.1     0.98       1.9     0.39
+  Sugar crops                         0.06     61.1     0.94       2.0     0.06
+  roots-to-fruit / cereals, h per M kcal: 19.8
+  inside the roots-to-fruit product:   K h/M kcal  K min/kg  T h/M kcal  T min/kg
+    Roots                                 25.3      1.04        22.3      0.92
+    Pulses and nuts                       25.3      4.54         5.1      0.92
+    Vegetables                            25.3      0.32        72.0      0.92
+    Fruit                                 25.3      0.67        34.9      0.92
+
+United States (farm hours x 3.6)
+  group                               bn h   Mt FAO  FAO/tbl  h/M kcal   min/kg
+  Cereals                             2.01    409.2     0.88       1.4     0.29
+  Roots to fruit (one product)        1.98     76.6     0.99      42.8     1.55
+  Oil crops                           0.92    126.1     0.98       2.2     0.44
+  Sugar crops                         0.08     61.1     0.94       2.5     0.07
+  roots-to-fruit / cereals, h per M kcal: 30.7
+  inside the roots-to-fruit product:   K h/M kcal  K min/kg  T h/M kcal  T min/kg
+    Roots                                 42.8      1.76        37.7      1.55
+    Pulses and nuts                       42.8      7.67         8.7      1.55
+    Vegetables                            42.8      0.55       121.5      1.55
+    Fruit                                 42.8      1.13        58.9      1.55
+
+European Union (27)
+  group                               bn h   Mt FAO  FAO/tbl  h/M kcal   min/kg
+  Cereals                             4.94    271.1     0.90       5.4     1.09
+  Roots to fruit (one product)        7.98    172.4     0.92      86.1     2.78
+  Oil crops                           1.51     42.0     0.91       9.9     2.16
+  Sugar crops                         0.35    103.5     0.90       4.9     0.20
+  roots-to-fruit / cereals, h per M kcal: 16.0
+  inside the roots-to-fruit product:   K h/M kcal  K min/kg  T h/M kcal  T min/kg
+    Roots                                 86.1      3.46        69.0      2.78
+    Pulses and nuts                       86.1     16.90        14.1      2.78
+    Vegetables                            86.1      1.12       214.0      2.78
+    Fruit                                 86.1      2.41        99.1      2.78
+
+China
+  group                               bn h   Mt FAO  FAO/tbl  h/M kcal   min/kg
+  Cereals                            37.64    633.3     0.98      18.2     3.57
+  Roots to fruit (one product)      143.81   1036.0     1.00     383.9     8.33
+  Oil crops                          15.96     69.6     1.21      60.5    13.77
+  Sugar crops                        11.67    112.3     0.96     313.1     6.23
+  roots-to-fruit / cereals, h per M kcal: 21.1
+  inside the roots-to-fruit product:   K h/M kcal  K min/kg  T h/M kcal  T min/kg
+    Roots                                383.9     17.80       179.7      8.33
+    Pulses and nuts                      383.9     71.51        44.7      8.33
+    Vegetables                           383.9      5.03       636.0      8.33
+    Fruit                                383.9     10.02       319.1      8.33
+
+India
+  group                               bn h   Mt FAO  FAO/tbl  h/M kcal   min/kg
+  Cereals                           134.46    353.8     0.95     123.8    22.80
+  Roots to fruit (one product)      146.68    354.9     1.01     597.6    24.80
+  Oil crops                          26.64     63.4     1.21     124.8    25.22
+  Sugar crops                         7.00    439.4     1.03      53.1     0.96
+  roots-to-fruit / cereals, h per M kcal: 4.8
+  inside the roots-to-fruit product:   K h/M kcal  K min/kg  T h/M kcal  T min/kg
+    Roots                                597.6     25.83       573.8     24.80
+    Pulses and nuts                      597.6    119.85       123.7     24.80
+    Vegetables                           597.6      8.31      1783.1     24.80
+    Fruit                                597.6     17.11       866.4     24.80
+
+Africa outside South Africa
+  group                               bn h   Mt FAO  FAO/tbl  h/M kcal   min/kg
+  Cereals                            11.67    176.4     1.00      19.8     3.97
+  Roots to fruit (one product)      245.39    563.8     1.04     468.5    26.11
+  Oil crops                          18.62     62.5     1.10     106.6    17.87
+  Sugar crops                         2.03     67.6     0.99      96.5     1.80
+  roots-to-fruit / cereals, h per M kcal: 23.7
+  inside the roots-to-fruit product:   K h/M kcal  K min/kg  T h/M kcal  T min/kg
+    Roots                                468.5     28.80       424.9     26.11
+    Pulses and nuts                      468.5     92.79       131.8     26.11
+    Vegetables                           468.5      6.26      1955.6     26.11
+    Fruit                                468.5     16.20       755.2     26.11
+
+Brazil
+  group                               bn h   Mt FAO  FAO/tbl  h/M kcal   min/kg
+  Cereals                             1.35    135.8     1.20       2.8     0.59
+  Roots to fruit (one product)        2.09     76.6     1.02      40.4     1.64
+  Oil crops                           3.37    132.0     0.92       7.8     1.53
+  Sugar crops                         0.22    726.1     1.01       1.0     0.02
+  roots-to-fruit / cereals, h per M kcal: 14.2
+  inside the roots-to-fruit product:   K h/M kcal  K min/kg  T h/M kcal  T min/kg
+    Roots                                 40.4      2.45        27.0      1.64
+    Pulses and nuts                       40.4      8.14         8.1      1.64
+    Vegetables                            40.4      0.52       126.2      1.64
+    Fruit                                 40.4      0.98        67.4      1.64
+
+THE TABLE'S SPLIT BETWEEN CROPS: farm hours (no suppliers) for each 1,000 euro of output; * = below 1/5 of the region's median
+  region                          Paddy rice         Wheat  Cereal grain  Vegetables,      Oil seeds  Sugar cane, 
+  United States                         0.6           1.0           0.3           3.8           0.7           1.1 
+  China                               147.4           0.0*        105.1         176.1         153.0         228.6 
+  India                               266.1         751.5         229.0         746.0         641.3         459.6 
+  Africa outside South Africa         375.2         492.9           7.6*        909.7         865.7         559.1 
+  Brazil                               32.3          63.5          28.9         154.2          79.1           9.8*
+  Germany                                n/a          7.8           6.9          14.4          45.4           9.2 
+  France                                0.4*         19.2           6.4           8.7          23.3          11.1 
+  Spain                                 1.6*         24.6          20.9          25.1          15.4          18.2 
+  Italy                                39.3          16.6          39.8          25.5          23.9          28.2 
+  Indonesia                          1103.8            n/a        125.6         262.3         371.2           0.0*
+
+NOT DECLARED (added after the run): each region's crop hours split between crop products by euros of output
+  region                       cereals h/M kcal  roots-to-fruit  ratio  oil crops  sugar crops
+  World                                    32.1           331.4   10.3       29.6         35.9
+  United States                             1.3            23.5   17.5        1.9          2.2
+  European Union (27)                       5.3            88.1   16.6        9.1          4.8
+  China                                    23.5           361.2   15.4       64.2        222.5
+  India                                   144.6           509.8    3.5      110.2         69.1
+  Africa outside South Africa              60.2           424.6    7.1       99.3        116.1
+  Brazil                                    4.4            22.3    5.1        7.8          2.0
+
+2. WHERE THE FOOD IS BOUGHT: hours behind food bought for each million kcal at the shop, main convention
+  region                           Cereals Roots to fr Oil crops a Sugar crops Coffee, tea        Meat Eggs, other        Milk        Fish      Drinks Food produc
+  World                                 83         368          66          47         477         459         116         210        2430         302          32
+  United States                         36         133          38          34          30          76          15          67         964         412          30
+  European Union (27)                   74         350          89          78         860         102          48          84         778         130          62
+  China                                 81         221          78          79         201         273           7          14        2481         138          71
+  India                                193         587         174          66          89         771        1237         481        7390        1581         n/a
+  Africa outside South Africa           11         630          27           5        1049        1706           2         585        3510          24           2
+  Brazil                                65          83          42          40         671         159           1         150        1166          68         n/a
+
+  HOURS BEHIND FOOD ABOVE THE NEED, billion hours (no reserve)
+  region                       supply % above   today   cheap cheap51c  cheapT cheap51all  costly costly51c costlyT costly51all
+  World                          3014    18.2   323.2    99.1     57.6    96.5       86.9   958.2     942.0  1031.9       987.4
+  United States                  3930    40.1    14.9     6.8      1.8     6.6        5.0    26.7      28.3    26.8        29.2
+  European Union (27)            3555    33.7    25.7    11.7      5.0    11.7        9.8    48.2      52.8    48.4        51.1
+  China                          3473    32.3   107.8    41.0     37.1    40.1       37.0   235.9     214.0   240.7       246.0
+  India                          2612     9.9    48.0    10.9      5.8    10.3       10.6   173.7     172.0   200.8       176.8
+  Africa outside South Africa    2558     8.0    26.6     0.6      0.5     0.6        0.6   121.5     121.4   154.4       121.6
+  Brazil                         3394    30.7     7.0     3.2      0.1     3.0        2.4    12.9      13.6    13.7        14.8
+  cheap = cheapest calories first (main convention); 51c = product 51 to cereals; T = roots to fruit split by tonnes;
+  51all = product 51 spread over all eleven groups by kcal (NOT DECLARED, added after the run)
+
+  Hours behind food bought for each million kcal, product 51 over all groups (NOT DECLARED)
+  region                           Cereals Roots to fr Oil crops a Sugar crops Coffee, tea        Meat Eggs, other        Milk        Fish      Drinks
+  World                                 74         360          56          38         504         495         155         240        2466         338
+  United States                         26         123          28          24          51          96          35          88         985         432
+  European Union (27)                   49         324          64          52         900         144          93         126         824         171
+  China                                 65         205          62          64         256         328          62          69        2536         193
+  India                                186         580         166          59         125         807        1273         517        7426        1617
+  Africa outside South Africa           11         630          27           4        1051        1708           4         587        3512          26
+  Brazil                                53          71          30          28         699         188          30         178        1194          96
+
+  Which groups fill the food above the need, cheapest first, main convention (share of the group's kcal used):
+   China: Eggs, other animal products 100%; Milk 100%; Food products nec 100%; Oil crops and oils 100%; Sugar crops and sugar 100%; Cereals 32%
+   India: Sugar crops and sugar 100%; Coffee, tea, cocoa, spices 100%; Oil crops and oils 11%
+   Africa outside South Africa: Eggs, other animal products 100%; Food products nec 100%; Sugar crops and sugar 100%; Cereals 6%
+   United States: Eggs, other animal products 100%; Coffee, tea, cocoa, spices 100%; Food products nec 100%; Sugar crops and sugar 100%; Cereals 100%; Oil crops and oils 7%
+   Brazil: Eggs, other animal products 100%; Sugar crops and sugar 100%; Oil crops and oils 88%
+   European Union (Germany shown): Eggs, other animal products 100%; Milk 100%; Sugar crops and sugar 100%; Cereals 31%
+  The same, product 51 over all groups (NOT DECLARED):
+   China: Food products nec 100%; Eggs, other animal products 100%; Oil crops and oils 100%; Sugar crops and sugar 100%; Cereals 36%
+   India: Sugar crops and sugar 100%; Coffee, tea, cocoa, spices 100%; Oil crops and oils 11%
+   Africa outside South Africa: Food products nec 100%; Eggs, other animal products 100%; Sugar crops and sugar 100%; Cereals 6%
+   United States: Food products nec 100%; Sugar crops and sugar 100%; Cereals 100%; Oil crops and oils 19%
+   Brazil: Sugar crops and sugar 100%; Eggs, other animal products 100%; Oil crops and oils 88%
+   Germany: Sugar crops and sugar 100%; Cereals 100%; Oil crops and oils 7%
+
+3. HUNGER INSIDE A REGION
+  Identity: food eaten above the need by those above it, minus the shortfall of those below it (kcal a person a day)
+    supply    CV    above    short      net  supply-need
+      2400  0.20    211.9    164.9     47.0         47.0
+      2400  0.35    344.8    297.8     47.0         47.0
+      2612  0.20    351.8     92.8    259.0        259.0
+      2612  0.35    480.1    221.1    259.0        259.0
+      3003  0.20    677.6     27.6    650.0        650.0
+      3003  0.35    774.3    124.3    650.0        650.0
+      3473  0.20   1125.2      5.2   1120.0       1120.0
+      3473  0.35   1180.3     60.3   1120.0       1120.0
+      3930  0.20   1577.9      0.9   1577.0       1577.0
+      3930  0.35   1606.4     29.4   1577.0       1577.0
+  Log-normal model: supply at which 2.5% of people get less than 1800 kcal (assumed minimum)
+    CV 0.20: supply   2706; reserve above the need R =   353
+    CV 0.25: supply   3006; reserve above the need R =   653
+    CV 0.30: supply   3341; reserve above the need R =   988
+    CV 0.35: supply   3713; reserve above the need R =  1360
+  CV that puts 8.2% below 1800 at a supply of 3014: 0.340  (world)
+  CV that puts 20.0% below 1800 at a supply of 2558: 0.357  (Africa outside South Africa)
+
+  Share of food hours above the need, today's mix, by reserve R (kcal a person a day)
+  region                       supply <1800 at CV .30     R=0   R=200   R=400   R=600   R=800  R=1000
+  World                          3014            5.4%   18.2%   11.2%    7.2%    4.9%    3.1%    1.4%
+  United States                  3930            0.6%   40.1%   35.0%   29.9%   24.9%   19.8%   14.7%
+  European Union (27)            3555            1.5%   33.7%   28.0%   22.4%   16.8%   11.2%    5.7%
+  China                          3473            1.8%   32.3%   26.5%   20.7%   15.0%    9.2%    3.5%
+  India                          2612           13.1%    9.9%    2.3%    0.0%    0.0%    0.0%    0.0%
+  Africa outside South Africa    2558           14.7%    8.0%    0.2%    0.0%    0.0%    0.0%    0.0%
+  Brazil                         3394            2.2%   30.7%   24.8%   18.9%   13.0%    7.1%    1.2%
+
+  World hours above the need by reserve R, billion
+       R    today    cheap  cheap51c   cheapT cheap51all   costly
+       0    323.2     99.1      57.6     96.5       86.9    958.2
+     200    199.5     69.3      32.4     67.3       61.1    657.1
+     400    128.9     47.6      14.5     45.6       43.6    365.2
+     600     87.0     31.3       4.2     29.4       30.1    269.2
+     800     55.3     17.5       2.4     15.8       19.1    217.0
+    1000     24.5      5.3       1.0      5.2        8.5    159.2
+
+4. FRUIT AND VEGETABLES, 400 g A DAY (146 kg a year), at the region's hours for each kg of the roots-to-fruit product
+  region                                   g/day now  h/kg T  h/kg K  400g T  400g K   now T   now K
+  World                                          646   0.216   0.114    31.5    16.6    51.0    26.9
+  United States                                  847   0.015   0.009     2.2     1.3     4.7     2.7
+  United States (farm hours x 3.6)               847   0.026   0.015     3.8     2.2     8.0     4.6
+  European Union (27)                            666   0.046   0.028     6.8     4.1    11.3     6.8
+  China                                         1422   0.139   0.102    20.3    14.9    72.1    52.8
+  India                                          435   0.413   0.197    60.4    28.8    65.7    31.3
+  Africa outside South Africa                    360   0.435   0.190    63.5    27.7    57.1    24.9
+  Brazil                                         427   0.027   0.014     4.0     2.0     4.3     2.2
+  hours a person a year; T = hours go with tonnes inside the product; K = hours go with kilocalories
+
+DECLARED OUTCOMES (DECLARED.md, 2026-12-22)
+  FG1: HELD: regions off: hours [], kcal []
+  FG2: HELD: 323.16 billion
+  FG3: HELD: Cereals: 0.982, Roots to fruit (one product): 1.005, Oil crops: 1.006, Sugar crops: 1.004
+  FG4: HELD: 26.0
+  FG5: HELD: 362.0; ratio 13.9
+  FG6: HELD: United States 19.8, European Union (27) 16.0, China 21.1, India 4.8, Africa outside South Africa 23.7, Brazil 14.2
+  FG7: HELD: 99.1 billion
+  FG8: HELD: 41.0 of 107.8 = 38%
+  FG9: FAILED: 958.2 billion
+  FG10: HELD: largest gap 0.0000% of supply
+  FG11: HELD: 128.9 billion
+  FG12: HELD: 47.6 billion
+  FG13: HELD: 3341
+  FG14: HELD: India T 60.4, K 28.8; EU T 6.8, K 4.1; world T 31.5
+  FG15: HELD: Africa outside South Africa 360 g; world 646 g

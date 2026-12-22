@@ -21,6 +21,8 @@
 | `hours_per_worker.py` | Takes paid leave and holidays out of the hours of the 44 named countries, with the hours a worker a year of the national accounts (Penn World Table) |
 | `per_person_per_day.py` | Turns the saved results into figures for one person and one day. It measures nothing new |
 | `check_report_sums.py` | Re-adds 56 sums that the report states, from the inputs the report gives |
+| `food_groups.py` | Hours by food group (where grown and where bought), a range for the hours behind food above the need, hunger inside a region, and 400 g of fruit and vegetables. Uses the hours with paid leave taken out. Output `FOOD_GROUPS_RUN.txt` |
+| `fruit_veg_supply.py` | Fruit and vegetables at the shop in grams a person a day, the EU against the US, and production ÷ domestic supply, from the FAO food balance sheets for 2022 (read straight from the bulk file). Whether the fruit figure holds juice. Output `FRUIT_VEG_RUN.txt` |
 | `--pwt` | An option of `categories.py`, the three food-hours scripts, `unpaid_work.py` and `hours_by_buyer.py`: use the hours with paid leave taken out |
 | [RESULTS.md](RESULTS.md) | The result, with the failed check W1 |
 | [CHANGELOG.md](CHANGELOG.md) | Changes |
