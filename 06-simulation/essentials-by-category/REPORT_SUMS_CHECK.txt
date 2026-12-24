@@ -28,6 +28,16 @@ pass  section  8  15 M missing x 2,000 h / world hours                         0
 pass  section  9  44 M teachers x 2,000 h / world hours                         0.01198  report: 0.012
 pass  section  2  55 M missing workers x 2,000 h / world hours                  0.01498  report: 0.015
 pass  section  2  55 M of 3,430 M workers: 1 in                                   62.36  report: 62
+pass  section  2  hours a person: 7,344 bn / 7,993 M                              918.8  report: 919
+pass  section  2  minutes a day: 919 x 60 / 365                                   151.1  report: 151
+pass  section  2  the ten shares, %                                               78.41  report: 78.4
+pass  section  2  ten essentials: 5,760 / 7,344                                  0.7843  report: 0.784
+pass  section  2  46 weeks: 1,410 / 46                                            30.65  report: 30.7
+pass  section  2  46 weeks: 1,679 / 46                                             36.5  report: 36.5
+pass  section 11  energy bought, %: 156.4 / 7,344                                  2.13  report: 2.1
+pass  section 12  materials bought, %: 272.5 / 7,344                              3.711  report: 3.7
+pass  section 16  US farming + fishing + forestry, M                              2.708  report: 2.71
+pass  section 16  extra fishing hours, bn: (130.1 - 61.8) M x 2,133               145.7  report: 146
 pass  section 10  transport hours: 317 + 305 + 309                                  931  report: 931
 pass  section 10  seat in use: 1.5 / 5 x 4%                                       0.012  report: 0.012
 pass  section 10  people for each vehicle made: people / 92.7 M                    86.3  report: 86
@@ -55,4 +65,4 @@ pass  section 16  US farms: 1.1 bn h / 2.71 M                                   
 pass  section 16  fishing: 277 bn h / 61.8 M                                       4482  report: 4480
 pass  section  3  food waste a person a day, grams: 1.05 bn t                     359.6  report: 360
 pass  section  3  thrown away, share of the energy above the need: 2.6 / 5.5     0.4727  report: 0.47
-57 of 57 sums hold
+67 of 67 sums hold

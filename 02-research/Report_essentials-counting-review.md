@@ -1,7 +1,7 @@
 # Review: did counting in hours oversimplify the essentials?
 
-**Version:** 0.2
-**Date:** 2026-12-22
+**Version:** 0.3
+**Date:** 2026-12-24
 **Type:** review of [Report: the essentials of life](Report_essentials-produced-needed-lost.md) (version 0.13) and [The work behind the essentials of life](Report_essentials-for-readers.md) (version 0.5), with a plan for revising both
 **Method:** seven helpers each took a part of the report and asked one question. One of them measured food by food group from the tables on disk. The other six searched published sources. Ten of their key figures were then opened again and checked. The new run is `food_groups.py` in [`06-simulation/essentials-by-category/`](../06-simulation/essentials-by-category/RESULTS.md).
 
@@ -82,7 +82,7 @@ The low end is too low for China and Africa, where the table's split between cro
 
 ### Supply
 
-- **US farm hours are too low.** 42% of hired US crop workers who are not on guest visas had no work authorisation in 2021–22. In 2024, about 680,000 of 1.93 million hired farm workers had none, and 203,000 guest workers were outside the main count of payroll jobs (R✓, [Congressional Research Service, IF12979](https://www.everycrsreport.com/reports/IF12979.html)).
+- **US farm hours are too low.** 42% of hired US crop workers who are not on guest visas had no work authorisation in 2021–22. In 2024, about 680,000 of 1.93 million hired farm workers had none, and 203,000 guest workers were outside the main count of payroll jobs (R✓, [Congressional Research Service, IF12979](https://www.everycrsreport.com/reports/IF12979.html)). That is a gap in the count of workers. The low US farm row in the hours table probably has a different cause: many farm workers are filed in the forestry row ([the report](Report_essentials-produced-needed-lost.md), section 16).
 - **Worldwide, farm work is mostly informal, and it is inside the employment count** (R, [ILO](https://www.ilo.org/resource/news/more-60-cent-worlds-employed-population-are-informal-economy)). Growing food for one's own family is not counted as employment, by the labour standards of 2013 (R, [ILO, own-use production work](https://www.ilo.org/resource/own-use-production-work)). 138 million children worked in 2024, 61% of them in farming (R, [ILO](https://www.ilo.org/resource/other/2024-global-estimates-child-labour-figures)). **So food hours in poor regions are probably too low, not too high.**
 - **Fertiliser:** making ammonia uses about 2% of the world's final energy (S). Its supplier hours are in the table. The report should say that the input is fossil fuel.
 

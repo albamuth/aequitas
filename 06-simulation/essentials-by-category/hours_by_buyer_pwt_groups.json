@@ -207,26 +207,26 @@
   }
  },
  "World": {
-  "population": 7902855780.0,
-  "gets": 929.2505906010599,
-  "works": 929.2505899683772,
+  "population": 7992935200,
+  "gets": 918.7780480192058,
+  "works": 918.7780473936533,
   "worked_outside": 0.0,
   "per_person": {
-   "Food": 225.0100767296244,
-   "Hotels and restaurants": 38.46141919598588,
-   "Clothing": 38.20437428078221,
-   "Buildings and construction": 159.21882633672456,
-   "Water and sanitation": 0.9346117444150857,
-   "Health and social work": 47.36088844582205,
-   "Education": 49.9062456635138,
-   "Transport": 117.52186530146673,
-   "Energy": 19.438758239257535,
-   "Materials": 33.63635456846925,
-   "Household goods, machines, electronics": 53.90841108398681,
-   "Communication": 20.13240573143801,
-   "Public administration and defence": 64.08269264911222,
-   "Finance, business services": 26.168156519237403,
-   "Recreation and other services": 35.265504111223954
+   "Food": 222.47424018162383,
+   "Hotels and restaurants": 38.02796361967253,
+   "Clothing": 37.77381556980007,
+   "Buildings and construction": 157.42444928116018,
+   "Water and sanitation": 0.924078782273456,
+   "Health and social work": 46.827136919613714,
+   "Education": 49.34380826708066,
+   "Transport": 116.19740799025591,
+   "Energy": 19.219685767894006,
+   "Materials": 33.25727689116717,
+   "Household goods, machines, electronics": 53.30086976380107,
+   "Communication": 19.90551593612319,
+   "Public administration and defence": 63.36048839730366,
+   "Finance, business services": 25.873244537250848,
+   "Recreation and other services": 34.86806611418544
   }
  }
 }

@@ -188,11 +188,11 @@ Declared checks ([DECLARED.md](DECLARED.md)):
 | P3 (level) | Clothing hours a person: United States at least 2 times India | Passes. 111 against 41 |
 | P4 (level) | Population of all regions within 1% of 7,993 million | **Fails. 7,903 million** |
 
-**On P4.** The FAO food balance sheets have no row for some countries. Their 90 million people (1.1%) are in the world row and in no country row. So the hours a person for the "rest of" regions are a few percent too high. The named countries are not affected.
+**On P4.** The FAO food balance sheets have no row for some countries. Their 90 million people (1.1%) are in the world row (7,993 million) and in no country row. The world's hours a person divide by the world row, because the hours cover the whole world. The regions divide by the sums of their own rows. So the hours a person for the "rest of" regions are a few percent too high. The named countries are not affected.
 
 Unpaid work: the ten countries have 3,306 billion unpaid hours and 4,296 billion paid hours a year (ratio 0.77). An adult does 766 (Brazil) to 1,310 (Mexico) unpaid hours a year. The country table is in `UNPAID_RUN.txt`.
 
-Paid hours behind what one person gets in a year: United States 1,695; Japan 1,582; Germany 1,538; European Union 1,377; China 1,109; world 965; Brazil 914; India 892; Indonesia 790; Africa outside South Africa 712. Hours worked for each person: United States 972, Germany 900, India 1,036. The table by category is in `BUYER_RUN.txt`.
+Paid hours behind what one person gets in a year: United States 1,695; Japan 1,582; Germany 1,538; European Union 1,377; China 1,109; world 954; Brazil 914; India 892; Indonesia 790; Africa outside South Africa 712. Hours worked for each person: United States 972, Germany 900, India 1,036. The table by category is in `BUYER_RUN.txt`.
 
 ## The hours table with paid leave taken out
 
@@ -225,7 +225,7 @@ Declared checks ([DECLARED.md](DECLARED.md)):
 | Indonesia | 790 → 748 | 1,001 → 946 | 0.79 → 0.79 | 9% |
 | India | 892 → 798 | 1,036 → 923 | 0.86 → 0.86 | 5% |
 | Africa outside South Africa | 712 → 711 | 804 → 804 | 0.89 → 0.88 | 5% |
-| World | 965 → 925 | 965 → 925 | 1.00 | |
+| World | 954 → 915 | 954 → 915 | 1.00 | |
 
 The table by category is in `BUYER_PWT_RUN.txt`.
 
@@ -260,7 +260,7 @@ The table by category is in `BUYER_PWT_RUN.txt`.
 |---|--:|--:|--:|
 | World hours, billion | 7,346 | 7,312 | 7,625 |
 | The 44 named countries, billion | 4,804 | 4,769 | 5,082 |
-| Hours for each person a year | 930 | 925 | 965 |
+| Hours for each person a year | 919 | 915 | 954 |
 | United States: gets, works, ratio | 1,585; 875; 1.81 | 1,565; 875; 1.79 | 1,695; 972; 1.74 |
 | Germany: gets, works, ratio | 1,336; 681; 1.96 | 1,335; 681; 1.96 | 1,538; 900; 1.71 |
 | Crop hours with suppliers, billion | 1,161 | not run | 1,203 |
@@ -324,8 +324,8 @@ The table by category is in `BUYER_PWT_RUN.txt`.
 
 | Figure | Result |
 |---|---|
-| World paid work, for each person each day | 2 h 33 min (929 hours a year) |
-| Of it, the ten essentials | 2 h 00 min, 78.5% |
+| World paid work, for each person each day | 2 h 31 min (919 hours a year) |
+| Of it, the ten essentials | 1 h 59 min, 78.5% |
 | For each person in work | 2,141 hours a year, 41 a week |
 | Germany: gets and works, each person each day | 3 h 45 min and 2 h 00 min |
 | India: gets and works | 2 h 11 min and 2 h 32 min |
@@ -338,13 +338,28 @@ The full output is `PER_DAY_RUN.txt`. The paper that uses it is `02-research/Rep
 
 **A limit.** The paid hours for each adult use the paid-leave factors. Mexico's factor uses the OECD figure.
 
+## Farming, fishing and forestry against the national count
+
+`agriculture_rows.py` adds the three rows of the table as it is (paid leave not taken out). The national count (ILO, 2022) holds the three together, so only the sum can be compared with it. No outcome was declared before this run.
+
+| Millions of people | Farming | Fishing | Forestry | Sum | National count | Sum ÷ count |
+|---|--:|--:|--:|--:|--:|--:|
+| United States | 0.517 | 0.315 | 1.876 | 2.71 | 2.71 | 1.00 |
+| India | 188.0 | 40.0 | 3.5 | 231.5 | 232.2 | 1.00 |
+| China | 130.1 | 36.9 | 1.1 | 168.1 | 177.8 | 0.95 |
+| World | 752.4 | 130.1 | 11.2 | 893.7 | 922.9 | 0.97 |
+
+**In plain words: the table has about the right number of people, and probably puts many of them in the wrong row.** US forestry has 3.6 people for each person in farming; Canada has 0.3 and Germany 0.05. The US forestry row holds 4.0 billion hours.
+
+**What it does not show.** That the extra people in forestry and fishing are farm workers. Whether the match is independent: the table's makers probably used the same labour statistics. Whether the national count is complete.
+
 ## What it does not show
 
 1. **Hours needed, as one figure.** The run gives hours for each kilocalorie by region. The hours that the needed food takes depend on which method is used.
 6. **Animal products, fish, and everything after the farm gate** are outside the kilocalorie count.
 2. **Homes.** Construction is one row for homes, offices, roads and factories.
 3. **Unpaid work.** Carrying water, cooking, and care at home are outside the table.
-4. **Two rows that look wrong and are not checked.** Fishing (277 billion hours) looks too high. Water supply (0.7 billion hours) looks too low.
+4. **Two rows that are wrong.** Fishing (277 billion hours) is at least 2 times too high. Water supply (0.7 billion hours) is far too low for the world. The check is the run `employment-rows-check`.
 5. **The level of the world total.** See W1.
 
 ## Command and seed

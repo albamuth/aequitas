@@ -1,7 +1,7 @@
 # Data: the work behind essentials, category by category
 
-**Version:** 0.7
-**Which hours:** this note gives the hours table as it is (7,625 billion hours in the world). The report uses the hours with paid leave taken out (7,346 billion). No category's share differs by more than 0.2 percentage points between the two.
+**Version:** 0.8
+**Which hours:** this note gives the hours table as it is (7,625 billion hours in the world). The report uses the hours with paid leave taken out (7,344 billion). No category's share differs by more than 0.2 percentage points between the two.
 **Type:** dataset note
 **Retrieved:** 2026-12-18
 **Read:** Opened and read whole: [Cassidy and others 2013](https://iopscience.iop.org/article/10.1088/1748-9326/8/3/034015) (the article page), the [FAO food balance sheets release for 2022](https://www.fao.org/statistics/highlights-archive/highlights-detail/food-balance-sheets-2010-2022-global-regional-and-country-trends/en), the [FAO statement on jobs in food systems](https://www.fao.org/newsroom/detail/almost-half-the-world-s-population-lives-in-households-linked-to-agrifood-systems/en). Opened as a data table: [Our World in Data, minimum daily requirement of calories](https://ourworldindata.org/grapher/minimum-requirement-calories) (FAO figures by country; it has no row for the world). **Not opened:** [Berners-Lee and others 2018](https://eprints.lancs.ac.uk/id/eprint/126752) (the journal site refused; only the abstract was read), the FAO report on farm employment in 2022.
@@ -67,7 +67,7 @@ The categories the author named: food, housing, clothing, water (drinking, sanit
 **Doubts about the hours.**
 
 - **The world total is higher than the figure the project used before.** Earlier runs used about 6.5 trillion hours. The table gives 7.6 trillion. The check declared before the run (5.5 to 7.5 trillion) failed by 0.1 trillion. The source of the 6.5 figure is not written in the older files. One cross-check agrees with the table: the FAO counts 857 million people in primary farm production (2019), and the table has 1,859 billion hours in farms, fibres, fishing and forestry. That is 2,170 hours a worker a year, or about 42 hours a week.
-- **Fishing looks too high.** The table has 277 billion fishing hours, which is 19% as many as all food farm hours. This row is not checked against a second source.
+- **Fishing looks too high.** The table has 277 billion fishing hours, which is 19% as many as all food farm hours. The FAO counts 61.8 million people in fishing and the table has 130.1 million, so the row is at least 2 times too high. The extra hours are probably farm work.
 - **Water looks too low.** 0.7 billion hours for all the world's water supply is about 350,000 full-time workers. Much water work is probably filed under construction, public administration, or unpaid carrying of water by households. Not checked.
 - **Construction is one row.** The table does not separate homes from offices, roads and factories.
 
@@ -172,7 +172,7 @@ So the 388 and 580 figures show the size of the question. They are not a result.
 **Rows that are repaired or not used.**
 
 - **United States.** Its kilocalories are in every total above: the United States grows 12.7% of the world's crop kilocalories, second after China (16.2%). Its hours in the table above are a repaired figure, because the source table has too few farm hours for it. Two things are true at once.
-  - **The table is wrong for US farms.** It gives them 0.33% of US work hours. The US Department of Agriculture counts 2.6 million jobs on farms in 2022, which is 1.2% of US jobs ([USDA Economic Research Service](https://ers.usda.gov/data-products/chart-gallery/chart-detail?chartId=58282); read in a search summary only, the site did not answer). So the table has about a quarter of the real farm work. For the other rich countries the table's farm share is as expected: Canada 1.1%, United Kingdom 1.1%, Germany 1.3%, Australia 2.2%, France 2.7%.
+  - **The table is wrong for US farms.** It gives them 0.33% of US work hours. The US Department of Agriculture counts 2.6 million jobs on farms in 2022, which is 1.2% of US jobs ([USDA Economic Research Service](https://ers.usda.gov/data-products/chart-gallery/chart-detail?chartId=58282); read in a search summary only, the site did not answer). So the table has about a quarter of the real farm work. The missing workers are probably in the table's US forestry row, which has 1.88 million people against 0.52 million in farming. Farming, fishing and forestry together have 2.71 million, the same as the national count (`agriculture_rows.py`). For the other rich countries the table's farm share is as expected: Canada 1.1%, United Kingdom 1.1%, Germany 1.3%, Australia 2.2%, France 2.7%.
   - **US farms do use few hours.** Most of the hours behind US crops are supplier hours, and the table has those: 3.76 billion. A rough repair: multiply the farm hours by 1.2 ÷ 0.33 = 3.6. Then 0.49 × 3.6 + 3.76 = 5.5 billion hours for 2.13 × 10^15 kilocalories. That is 2.6 hours for each million kilocalories, or 2.2 hours to grow one person's need for a year. Canada is 3.1 and Australia 3.5. The repair treats a share of jobs as a share of hours, so it is a rough figure and not a measurement.
 - **One crop inside one region.** The table splits a region's farm hours between crops in a way that gives odd results (cereals in Indonesia: 131 hours; cereals in the rest of Africa: 12). Only the sum over all food crops is used for a region.
 

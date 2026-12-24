@@ -10,6 +10,7 @@ import sys
 
 P = 8.0e9          # people, as the report uses for physical figures
 D = 365
+W = 7992.9352e6  # people, 2022, the world row of the FAO food balance sheets
 C = [  # (section, what, computed, stated, allowed relative gap)
     ("4", "fibre a person, kg: 132 Mt / people", 132e9 / P, 16.5, 0.01),
     ("4", "polyester share: 78 / 132", 78 / 132, 0.59, 0.01),
@@ -41,6 +42,16 @@ C = [  # (section, what, computed, stated, allowed relative gap)
     ("9", "44 M teachers x 2,000 h / world hours", 44e6 * 2000 / 7344e9, 0.012, 0.01),
     ("2", "55 M missing workers x 2,000 h / world hours", 55e6 * 2000 / 7344e9, 0.015, 0.01),
     ("2", "55 M of 3,430 M workers: 1 in", 3430 / 55, 62, 0.01),
+    ("2", "hours a person: 7,344 bn / 7,993 M", 7344e9 / W, 919, 0.001),
+    ("2", "minutes a day: 919 x 60 / 365", 919 * 60 / D, 151, 0.001),
+    ("2", "the ten shares, %", 28.1 + 4.1 + 17.1 + 0.03 + 0.08 + 5.1 + 5.4 + 12.7 + 2.1 + 3.7, 78.4, 0.001),
+    ("2", "ten essentials: 5,760 / 7,344", 5760 / 7344, 0.784, 0.001),
+    ("2", "46 weeks: 1,410 / 46", 1410 / 46, 30.7, 0.002),
+    ("2", "46 weeks: 1,679 / 46", 1679 / 46, 36.5, 0.001),
+    ("11", "energy bought, %: 156.4 / 7,344", 156.4 / 73.44, 2.1, 0.02),
+    ("12", "materials bought, %: 272.5 / 7,344", 272.5 / 73.44, 3.7, 0.01),
+    ("16", "US farming + fishing + forestry, M", 0.517 + 0.315 + 1.876, 2.71, 0.001),
+    ("16", "extra fishing hours, bn: (130.1 - 61.8) M x 2,133", (130.1 - 61.8) * 2.133, 146, 0.01),
     ("10", "transport hours: 317 + 305 + 309", 317 + 305 + 309, 931, 0.001),
     ("10", "seat in use: 1.5 / 5 x 4%", 1.5 / 5 * 0.04, 0.012, 0.01),
     ("10", "people for each vehicle made: people / 92.7 M", P / 92.7e6, 86, 0.01),

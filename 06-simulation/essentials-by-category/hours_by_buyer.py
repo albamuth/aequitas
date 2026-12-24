@@ -43,6 +43,11 @@ CATS = {
     "Manure": [16, 17],
 }
 TRADE = [154, 155]
+# World population in 2022: the "World" row of the FAO food balance sheets (item 2501,
+# https://www.fao.org/faostat/en/#data/FBS). The rows that give each region its
+# population add to 7,903 million, because the FAO has no row for some countries.
+# The hours cover the whole world, so the world column divides by the whole world.
+WORLD_PEOPLE = 7992935200
 GOODS = set(R(1, 149))
 EU27 = ["AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "HR", "HU", "IE", "IT",
         "LT", "LU", "LV", "MT", "NL", "PL", "PT", "RO", "SE", "SI", "SK"]
@@ -71,6 +76,8 @@ def run():
 
 def group(o, regs):
     pop = sum(o["regions"][r]["population"] for r in regs)
+    if len(regs) == len(o["regions"]):
+        pop = WORLD_PEOPLE
     h = {c: sum(o["regions"][r]["hours"][c] for r in regs) for c in o["cats"]}
     return pop, h
 
@@ -131,7 +138,8 @@ def test(o):
     b = ind["hours"]["Clothing"] / ind["population"]
     chk("P3", a >= 2 * b, f"United States {a:.0f}, India {b:.0f}")
     pop = sum(r["population"] for r in o["regions"].values())
-    chk("P4", abs(pop - 7993e6) / 7993e6 <= 0.01, f"{pop / 1e6:.0f} million")
+    chk("P4", abs(pop - WORLD_PEOPLE) / WORLD_PEOPLE <= 0.01,
+        f"{pop / 1e6:.0f} million in the regions' rows, {WORLD_PEOPLE / 1e6:.0f} million in the world row")
     return bad
 
 

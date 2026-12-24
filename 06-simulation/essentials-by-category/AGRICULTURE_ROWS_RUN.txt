@@ -1,0 +1,13 @@
+MILLIONS OF PEOPLE (and billion hours a year)
+                         farming          fishing         forestry              sum  national  ratio  h each
+United States      0.517 (  1.1)    0.315 (  0.7)    1.876 (  4.0)    2.707 (    6)      2.71   1.00    2125
+India            187.966 (486.0)   40.043 (103.5)    3.506 (  9.1)  231.514 (  599)    232.20   1.00    2585
+China            130.075 (264.5)   36.920 ( 75.1)    1.071 (  2.2)  168.066 (  342)    177.80   0.95    2033
+World            752.423 (1556.9)  130.051 (277.4)   11.200 ( 24.5)  893.674 ( 1859)    922.90   0.97    2080
+
+People in forestry for each person in farming:
+   US  3.63
+   CA  0.31
+   JP  0.20
+   FR  0.12
+   DE  0.05

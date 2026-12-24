@@ -2,8 +2,8 @@
 
 **What people need, what the world makes, and what is lost, counted for one person and one day**
 
-**Version:** 0.6
-**Date:** 2026-12-22
+**Version:** 0.7
+**Date:** 2026-12-24
 **Type:** research paper for general readers
 **Full record:** [Report: the essentials of life](Report_essentials-produced-needed-lost.md) has every figure with its source, its year and a mark for how well it was checked. The figures for one person and one day are computed by `per_person_per_day.py` in [`06-simulation/essentials-by-category/`](../06-simulation/essentials-by-category/RESULTS.md).
 
@@ -11,7 +11,7 @@
 
 This paper counts the work that the world does to provide the essentials of life: food, clothing, housing, water, sanitation, medical care, education, transport, energy and materials. For each essential it sets the amount a person needs beside the amount the world makes, the amount that is lost or unused, and the number of people who go without. It counts in physical units and in hours of work. It does not use money.
 
-The world does 2 hours 33 minutes of paid work a day for each person alive. About 2 hours of that are behind the ten essentials. The world grows 2.3 times the food energy that people need, and yet the countries with enough fruit and vegetables hold only about half of the world's people. About 4 people in 10 still have inadequate housing, 4 in 10 have no safe toilet, and almost 6 in 10 are not covered by essential health services. The teachers and health workers that the world lacks are a small share of its work, and a large share of the work in the poor regions where they are lacking. A rich region gets 1.5 to 1.9 hours of work for each hour that it works. Unpaid care and housework adds 2 hours 48 minutes a day for each adult in ten large countries, and fetching water and firewood is unpaid work on top of that. A count in hours misses three things: the mix inside a need, the work people do for their own households, and the distance between a surplus in one place and a need in another. The study cannot yet give one total for the hours that the essentials need.
+The world does 2 hours 31 minutes of paid work a day for each person alive, not counting unpaid work such as housework, care at home and fetching water. About 2 hours of that are behind the ten essentials. The world grows 2.3 times the food energy that people need, and yet the countries with enough fruit and vegetables hold only about half of the world's people. About 4 people in 10 still have inadequate housing, 4 in 10 have no safe toilet, and almost 6 in 10 are not covered by essential health services. The teachers and health workers that the world lacks are a small share of its work, and a large share of the work in the poor regions where they are lacking. A rich region gets 1.5 to 1.9 hours of work for each hour that it works. Unpaid care and housework adds 2 hours 48 minutes a day for each adult in ten large countries, and fetching water and firewood is unpaid work on top of that. A count in hours misses three things: the mix inside a need, the work people do for their own households, and the distance between a surplus in one place and a need in another. The study cannot yet give one total for the hours that the essentials need.
 
 ## 1. Introduction
 
@@ -29,7 +29,7 @@ The paper counts in two units. The first is the physical unit of each essential:
 
 The hour is the unit of Aequitas, the accounting system that this study serves. Aequitas records the time a person spends working, and it counts the cost of a thing as all the work that was used up to make it. A study of what the essentials cost in Aequitas is therefore a study in hours.
 
-**One person, one day.** World totals are hard to picture. The world's paid work is 7,344 billion hours a year, and few readers can see what that means. So this paper divides each total by the number of people and by the 365 days of a year. 7,344 billion hours, divided by 7.9 billion people, is 929 hours for each person each year. Divided by 365 days, that is 2 hours 33 minutes a day. Most figures below are given in that form.
+**One person, one day.** World totals are hard to picture. The world's paid work is 7,344 billion hours a year, and few readers can see what that means. So this paper divides each total by the number of people and by the 365 days of a year. 7,344 billion hours, divided by 7,993 million people ([FAO](https://www.fao.org/faostat/en/#data/FBS), for 2022), is 919 hours for each person each year. Divided by 365 days, that is 2 hours 31 minutes a day. Most figures below are given in that form.
 
 ## 2. Data and method
 
@@ -72,22 +72,22 @@ So a decent life in these studies is a minimum that the authors chose. It is not
 
 ### 3.1 The world's working day
 
-Spread over every person alive, the world's paid work is 2 hours 33 minutes a day. The figure is small beside a working day because babies, schoolchildren and old people are in the count. For each person in work it is 41 hours a week.
+Spread over every person alive, the world's paid work is 2 hours 31 minutes a day. That leaves out unpaid work, which section 3.10 counts. The figure is small beside a working day because babies, schoolchildren and old people are in the count. For each person in work it is 41 hours a week.
 
 **Spread over the people who can work.** The same 7,344 billion hours, shared out in four ways:
 
 | Shared among | People, 2022 | Hours a year each | Hours a week each |
 |---|--:|--:|--:|
-| Every person alive | 7.9 billion | 929 | 18 |
+| Every person alive | 8.0 billion | 919 | 18 |
 | Every person aged 15 to 64 | 5.2 billion | 1,410 | 27 |
 | The same, less 1 in 6 with a significant disability | 4.4 billion | 1,679 | 32 |
 | Every person in paid work now | 3.4 billion | 2,141 | 41 |
 
-The ages are from the [UN population estimates, on Our World in Data](https://ourworldindata.org/grapher/population-young-working-elderly). The share with a significant disability, 16%, is the [WHO](https://www.who.int/news-room/fact-sheets/detail/disability-and-health)'s figure for all people. The third row treats all of them as unable to work, which is too many, because many people with a disability work. So the hours of an able-bodied adult aged 15 to 64 lie between 27 and 32 a week. The weeks are all 52 weeks of the year, with holidays already taken out of the hours.
+The ages are from the [UN population estimates, on Our World in Data](https://ourworldindata.org/grapher/population-young-working-elderly). The share with a significant disability, 16%, is the [WHO](https://www.who.int/news-room/fact-sheets/detail/disability-and-health)'s figure for all people. The third row treats all of them as unable to work, which is too many, because many people with a disability work. So the hours of an able-bodied adult aged 15 to 64 lie between 27 and 32 a week. The weeks are all 52 weeks of the year, with holidays already taken out of the hours. In a year of 46 working weeks, with 6 weeks of holidays, the 27 and 32 hours become 30.7 and 36.5 hours a week.
 
 **How many full-time workers that is.** A worker on 32 hours a week for 52 weeks does 1,664 hours a year. 7,344 billion ÷ 1,664 = 4.4 billion workers, which is 85% of the people aged 15 to 64. With 6 weeks of holidays, a year has 46 working weeks of 32 hours, which is 1,472 hours, and the same work takes 5.0 billion workers, 96% of them. **The ten essentials alone take 3.5 to 3.9 billion such workers, two thirds to three quarters of the people aged 15 to 64.** These are paid hours by today's methods of production. The unpaid work in section 3.10 is extra.
 
-The table shows where those 153 minutes go. Each line is the paid work behind what one average person gets in a day, with the work of all suppliers included.
+The table shows where those 151 minutes go. Each line is the paid work behind what one average person gets in a day, with the work of all suppliers included.
 
 | Paid work behind | Minutes a day, for each person |
 |---|--:|
@@ -98,21 +98,21 @@ The table shows where those 153 minutes go. Each line is the paid work behind wh
 | Health and social work | 8 |
 | Hotels and restaurants | 6 |
 | Clothing | 6 |
-| Materials | 6 |
+| Materials | 5 |
 | Energy | 3 |
 | Water and sanitation | under 1 |
-| **The ten essentials** | **2 hours** |
-| Public administration and defence | 11 |
+| **The ten essentials** | **1 hour 59 minutes** |
+| Public administration and defence | 10 |
 | Household goods, machines and electronics | 9 |
 | Recreation and other services | 6 |
 | Finance and business services | 4 |
 | Communication | 3 |
-| **Everything else** | **33 minutes** |
-| **All paid work** | **2 hours 33 minutes** |
+| **Everything else** | **32 minutes** |
+| **All paid work** | **2 hours 31 minutes** |
 
 The lines are rounded, so they add to a minute less than the totals.
 
-Food takes the most work. Buildings come second and transport third, and these three together have 82 of the 153 minutes. The ten essentials have almost four fifths of all paid work behind them.
+Food takes the most work. Buildings come second and transport third, and these three together have 82 of the 151 minutes. The ten essentials have almost four fifths of all paid work behind them.
 
 ### 3.2 Food
 
@@ -141,7 +141,9 @@ Part of the food above the need is thrown away, and part is eaten. Shops, restau
 
 The work to grow food differs greatly with the method. Growing one person's food energy for a year takes 3 hours of work in Canada and 186 hours in Africa outside South Africa. Food is 56 minutes of the day for a person in India and 26 minutes for a person in Germany. The person in India does not get more food. The farms that feed that person use few machines.
 
-**Some farm work is not counted at all.** Growing food for one's own family is not paid work, and 138 million children were in child labour in 2024, 61% of them in farming ([ILO](https://www.ilo.org/resource/other/2024-global-estimates-child-labour-figures)). So the work behind food in poor regions is probably larger than these figures. In the United States about 680,000 of 1.93 million hired farm workers had no work authorisation in 2024 ([Congressional Research Service](https://www.everycrsreport.com/reports/IF12979.html)), and the US farm hours in the table are about 4 times too low.
+**Some farm work is not counted at all.** Growing food for one's own family is not paid work, and 138 million children were in child labour in 2024, 61% of them in farming ([ILO](https://www.ilo.org/resource/other/2024-global-estimates-child-labour-figures)). So the work behind food in poor regions is probably larger than these figures. In the United States about 680,000 of 1.93 million hired farm workers had no work authorisation in 2024 ([Congressional Research Service](https://www.everycrsreport.com/reports/IF12979.html)).
+
+**Some farm work is probably filed in the wrong row.** The US farm hours in the table are about 4 times too low, and many US farm workers are probably filed under forestry. The table has 0.52 million people in US farming and 1.88 million in US forestry. With fishing, the three together match the national count of 2.71 million (this study, `agriculture_rows.py`).
 
 ### 3.3 Housing
 
@@ -226,7 +228,7 @@ A large part of the supply does no useful work. In the United States in 2024, 66
 
 Materials are everything that is mined, quarried, pumped, cut or harvested. The world takes 39 kilograms for each person each day, up from 23 in 1970 ([United Nations Environment Programme](https://www.unep.org/news-and-stories/press-release/rich-countries-use-six-times-more-resources-generate-10-times)). The Freiburg decent-life study sets the need at about 6 tonnes a person a year, which is 16 kilograms a day. The same study puts Germany at 197 kilograms a day and the United States at 233. Nearly half of all material goes into buildings and construction. 6.9% of the materials that enter the economy are recycled ones ([Circularity Gap Report](https://circularity-gap.world/)).
 
-Energy and materials are small in paid work. Energy has 3 minutes of the working day behind it, and materials have 6. Industrial mining of all ores, stone and minerals takes about 4 seconds. **But much of this work is outside the table.** At least 44.75 million people make their living in small-scale mining, and one estimate puts their work at 70.5 billion hours a year, about 23 times the industrial mining in the table ([World Bank and Delve, 2020](https://documents1.worldbank.org/curated/en/884541630559615834/pdf/Delve-2020-State-of-the-Artisanal-and-Small-Scale-Mining-Sector.pdf)). An estimated 15 to 20 million informal waste pickers collect much of the plastic that is recycled ([WIEGO](https://www.wiego.org/waste-pickers)).
+Energy and materials are small in paid work. Energy has 3 minutes of the working day behind it, and materials have 5. Those minutes are for the energy and materials that people buy directly. The energy and materials inside a house or a car are counted with the house or the car. Industrial mining of all ores, stone and minerals takes about 4 seconds. **But much of this work is outside the table.** At least 44.75 million people make their living in small-scale mining, and one estimate puts their work at 70.5 billion hours a year, about 23 times the industrial mining in the table ([World Bank and Delve, 2020](https://documents1.worldbank.org/curated/en/884541630559615834/pdf/Delve-2020-State-of-the-Artisanal-and-Small-Scale-Mining-Sector.pdf)). An estimated 15 to 20 million informal waste pickers collect much of the plastic that is recycled ([WIEGO](https://www.wiego.org/waste-pickers)).
 
 ### 3.8 Transport
 
@@ -256,7 +258,7 @@ The work behind what a person gets is not all done where the person lives. Goods
 | China | 3 h 07 min | 3 h 19 min | 0.94 | 12% |
 | India | 2 h 11 min | 2 h 32 min | 0.86 | 5% |
 | Africa outside South Africa | 1 h 57 min | 2 h 12 min | 0.88 | 5% |
-| World | 2 h 33 min | 2 h 33 min | 1.00 | |
+| World | 2 h 31 min | 2 h 31 min | 1.00 | |
 
 Germany works 2 hours a day for each of its people and gets 3 hours 45 minutes. About three fifths of the work behind what a person in Germany gets is done outside Germany. India works 2 hours 32 minutes for each person and gets 2 hours 11 minutes.
 
@@ -310,7 +312,7 @@ Fetching water and firewood, growing food for one's own family and repairing one
 - **Work for one's own household is not in the table.** Fetching water and firewood, growing one's own food and repairing one's own home are left out, and so is most small-scale mining.
 - **"A decent life" is a minimum that the studies chose.** Section 2 lists what is in it. A reader who sets the line higher will find a smaller surplus. Studies with similar lists differ by a factor of three in the energy they find.
 - **The needs are of different kinds.** An average requirement, a staffing threshold and a model study are not the same kind of standard. The energy, material and floor needs each rest on one study.
-- **The hours table has known faults.** Farm hours in the United States are about 4 times too low. Fishing hours are at least 2 times too high. Water supply hours are far too low. All construction is one line, so homes cannot be separated from offices, roads and factories.
+- **The hours table has known faults.** Farm hours in the United States are about 4 times too low, and the missing workers are probably filed under forestry. Fishing hours are at least 2 times too high, and the extra hours are probably farm work, so the food total stays the same. Water supply hours are far too low for the world: 20 of the 49 regions have nobody in that row. All construction is one line, so homes cannot be separated from offices, roads and factories.
 - **The national-accounts hours are not made for comparing countries.** The OECD says that its hours figures are for comparing years, and that they are unsuitable for comparing the level between countries in one year, because the sources and methods differ. The paid-leave step compares levels between countries.
 - **The count of workers.** The step uses the number of workers that the national accounts count. A first version used the table's own count, and took too much out for most European countries. Two official sources also differ on the hours a worker for some countries: Sweden 1,436 at the OECD and 1,584 at Eurostat.
 - **The paid-leave step uses one factor for a whole country.** Five groups of countries have no single national-accounts figure and keep the table's hours. They hold 2,542 of the 7,344 billion hours. Mexico's hours a worker come from the OECD, because the Penn World Table figure for Mexico is 27% below it. Seven large countries, with China and India among them, have one source only.
@@ -319,6 +321,7 @@ Fetching water and firewood, growing food for one's own family and repairing one
 - **Transport has no world totals.** World travel distance and the number of vehicles in use were not found on a page that could be read.
 - **Unpaid work is counted for ten countries.** The surveys are from different years and do not all count the same tasks. Care that is given while a person does something else is often not counted.
 - **An hour is not the same amount of product everywhere.** The tables count hours and not product.
+- **Hours are not interchangeable between trades.** A farm worker's hour cannot replace a nurse's hour, because a nurse trains for years first. Hours that are freed in one trade do not fill a shortage in another without training.
 - **Every figure is an average.** A place with a high average still has people below the need.
 
 ## 6. Conclusion
