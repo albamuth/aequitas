@@ -1,6 +1,7 @@
+import os
 import zipfile
 import numpy as np
-z = zipfile.ZipFile('<project>/06-simulation/data/exiobase/IOT_2022_pxp.zip')
+z = zipfile.ZipFile(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'exiobase', 'IOT_2022_pxp.zip'))
 with z.open('energy/F.txt') as f:
     reg = f.readline().rstrip(b'\n').split(b'\t')
     f.readline(); f.readline()
